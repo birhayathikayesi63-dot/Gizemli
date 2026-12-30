@@ -19,13 +19,15 @@ jobs:
           from kokoro_onnx import Kokoro
 
           METIN = (
-              "This machine is over two thousand years old. And it could predict eclipses. "
-              "In nineteen oh one, divers pulled a corroded lump of bronze from a Greek shipwreck. "
-              "Hidden inside were dozens of tiny gears. "
-              "Turn a handle, and it tracked the Sun, the Moon, and the timing of future eclipses. "
-              "It even counted down to the Olympic Games. "
-              "Nothing this complex is known again for more than a thousand years. "
-              "So who built it? We still don't know."
+              "Romans left over a hundred of these across Europe. "
+              "And nobody knows what they were for. "
+              "Twelve sides. Twelve holes. A knob on every corner. "
+              "Some were buried with coins, like treasure. "
+              "Yet no known Roman text ever mentions them. "
+              "A candle holder? A measuring tool? A device for knitting gloves? "
+              "No theory has been proven. "
+              "And strangest of all, almost none come from Italy. "
+              "So what was it for? It's still unknown."
           )
 
           k = Kokoro("kokoro-v1.0.onnx", "voices-v1.0.bin")
