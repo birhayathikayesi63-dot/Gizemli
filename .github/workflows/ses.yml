@@ -1,10 +1,18 @@
 name: Seslendirme
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "metinler/**"
+      - "ses.py"
+permissions:
+  contents: write
+concurrency: ses-${{ github.ref }}
 jobs:
   ses:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -13,32 +21,13 @@ jobs:
           B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
           curl -fL --retry 3 -O $B/kokoro-v1.0.onnx
           curl -fL --retry 3 -O $B/voices-v1.0.bin
-      - run: |
-          cat > ses.py <<'PY'
-          import soundfile as sf
-          from kokoro_onnx import Kokoro
-
-          METIN = (
-              "Romans left over a hundred of these across Europe. "
-              "And nobody knows what they were for. "
-              "Twelve sides. Twelve holes. A knob on every corner. "
-              "Some were buried with coins, like treasure. "
-              "Yet no known Roman text ever mentions them. "
-              "A candle holder? A measuring tool? A device for knitting gloves? "
-              "No theory has been proven. "
-              "And strangest of all, almost none come from Italy. "
-              "So what was it for? It's still unknown."
-          )
-
-          k = Kokoro("kokoro-v1.0.onnx", "voices-v1.0.bin")
-          ses, hiz = k.create(METIN, voice="am_michael", speed=1.0, lang="en-us")
-          sure = len(ses) / hiz
-          assert 20 < sure < 60, f"Beklenmeyen sure: {sure:.1f} sn"
-          sf.write("seslendirme.wav", ses, hiz)
-          print(f"Tamam: {sure:.1f} saniye")
-          PY
-          python ses.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: seslendirme
-          path: seslendirme.wav
+      - run: python ses.py
+      - name: Sesleri depoya kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sesler
+          git diff --cached --quiet && exit 0
+          git commit -m "Yeni seslendirme"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
