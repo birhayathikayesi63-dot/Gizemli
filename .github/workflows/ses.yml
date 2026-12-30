@@ -1,0 +1,42 @@
+name: Seslendirme
+on:
+  workflow_dispatch:
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install kokoro-onnx soundfile
+      - run: |
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -fL --retry 3 -O $B/kokoro-v1.0.onnx
+          curl -fL --retry 3 -O $B/voices-v1.0.bin
+      - run: |
+          cat > ses.py <<'PY'
+          import soundfile as sf
+          from kokoro_onnx import Kokoro
+
+          METIN = (
+              "This machine is over two thousand years old. And it could predict eclipses. "
+              "In nineteen oh one, divers pulled a corroded lump of bronze from a Greek shipwreck. "
+              "Hidden inside were dozens of tiny gears. "
+              "Turn a handle, and it tracked the Sun, the Moon, and the timing of future eclipses. "
+              "It even counted down to the Olympic Games. "
+              "Nothing this complex is known again for more than a thousand years. "
+              "So who built it? We still don't know."
+          )
+
+          k = Kokoro("kokoro-v1.0.onnx", "voices-v1.0.bin")
+          ses, hiz = k.create(METIN, voice="am_michael", speed=1.0, lang="en-us")
+          sure = len(ses) / hiz
+          assert 20 < sure < 60, f"Beklenmeyen sure: {sure:.1f} sn"
+          sf.write("seslendirme.wav", ses, hiz)
+          print(f"Tamam: {sure:.1f} saniye")
+          PY
+          python ses.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seslendirme
+          path: seslendirme.wav
