@@ -19,10 +19,11 @@ jobs:
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q chatterbox-tts faster-whisper "setuptools<81"
       - run: python cocuk/cocuk.py
-      - run: |
+      - if: always()
+        run: |
           python - <<'PY'
           import sys; sys.path.insert(0, ".")
           import kaydet, subprocess
-          kaydet.kimlik(); subprocess.run("git add -f cocuk/cikti/*.mp4", shell=True, check=True)
-          kaydet.dala_yaz(["cocuk/kontrol"], "Cocuk denemesi videosu")
+          kaydet.kimlik(); subprocess.run("git rm -rq --cached cocuk/cikti; git add -f cocuk/cikti/*.mp4 cocuk/ses", shell=True)
+          import pathlib; pathlib.Path("cocuk/kontrol").mkdir(exist_ok=True); pathlib.Path("cocuk/kontrol/.gitkeep").touch(); kaydet.dala_yaz(["cocuk/kontrol"], "Cocuk denemesi videosu")
           PY
