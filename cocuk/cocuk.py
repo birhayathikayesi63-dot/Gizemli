@@ -112,7 +112,8 @@ def muzik(n, tohum, kesimler):
 u.muzik = muzik
 
 if not u.SAHTE:
-    import torch
+    import functools, torch
+    torch.load = functools.partial(torch.load, map_location="cpu")  # kütüphane ekran kartı arıyor
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
     from faster_whisper import WhisperModel
     tts, kulak = ChatterboxMultilingualTTS.from_pretrained(device=torch.device("cpu")), WhisperModel("small", device="cpu", compute_type="int8")
