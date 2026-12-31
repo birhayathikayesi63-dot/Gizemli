@@ -1,13 +1,13 @@
 {
- "ozet": "96043c35f5",
- "video": "001-flamingo-96043c35f5.mp4",
- "sure": 40.0,
- "lufs": -15.2,
+ "ozet": "80790ebcf8",
+ "video": "001-flamingo-80790ebcf8.mp4",
+ "sure": 36.7,
+ "lufs": -14.9,
  "ses": "aac",
  "kunye": [
   {
    "sahne": 1,
-   "soz": "Flamingolar doğduklarında pembe değildir!",
+   "soz": "Bu gri kuş, büyüyünce pembe olacak!",
    "bas": 0,
    "dosya": "File:Baby flamingo (2908083188).jpg",
    "lisans_ad": "CC BY 2.0",
@@ -17,8 +17,8 @@
   },
   {
    "sahne": 2,
-   "soz": "Yavru bir flamingo, gri ve pofuduktur.",
-   "bas": 3.82,
+   "soz": "Sence neden? Güneş mi, yağmur mu, yoksa yemek mi?",
+   "bas": 3.57,
    "dosya": "File:Baby flamingo (2962085652).jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "belgianchocolate from antwerpen, belgium , België , Belgique",
@@ -27,18 +27,8 @@
   },
   {
    "sahne": 3,
-   "soz": "Peki, bu kuş nasıl pembe oluyor?",
-   "bas": 7.57,
-   "dosya": "File:Phoenicopterus ruber (greater flamingo) 3.jpg",
-   "lisans_ad": "CC BY 2.0",
-   "yazar": "James St. John",
-   "sayfa": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_(greater_flamingo)_3.jpg",
-   "adaylar": []
-  },
-  {
-   "sahne": 4,
-   "soz": "Cevap, yediği yemekte saklı!",
-   "bas": 9.39,
+   "soz": "Doğru cevap, yemek!",
+   "bas": 8.51,
    "dosya": "File:Phoenicopterus ruber (greater flamingo) 5.jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "James St. John",
@@ -46,9 +36,9 @@
    "adaylar": []
   },
   {
-   "sahne": 5,
-   "soz": "Flamingolar suda minik karidesler ve su yosunları arar.",
-   "bas": 11.13,
+   "sahne": 4,
+   "soz": "Flamingolar, minik karidesleri çok sever.",
+   "bas": 9.94,
    "dosya": "File:Artemia monica.jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "djpmapleferryman",
@@ -56,9 +46,9 @@
    "adaylar": []
   },
   {
-   "sahne": 6,
-   "soz": "Bu yiyeceklerin içinde doğal bir boya var. Adı, karotenoit.",
-   "bas": 15.91,
+   "sahne": 5,
+   "soz": "Bu karideslerin içinde, doğal bir boya var.",
+   "bas": 14.44,
    "dosya": "File:Artemia monica swarm.jpg",
    "lisans_ad": "CC BY 4.0",
    "yazar": "Cricket Raspet (chilipossum)",
@@ -66,9 +56,9 @@
    "adaylar": []
   },
   {
-   "sahne": 7,
-   "soz": "Flamingo yedikçe, bu boya tüylerine geçer.",
-   "bas": 21.12,
+   "sahne": 6,
+   "soz": "Flamingolar bunları yedikçe, yavaş yavaş pembeleşir.",
+   "bas": 18.99,
    "dosya": "File:American Flamingo JG.jpg",
    "lisans_ad": "CC BY 4.0",
    "yazar": "JeffreyGammon",
@@ -76,9 +66,9 @@
    "adaylar": []
   },
   {
-   "sahne": 8,
-   "soz": "Tamamen pembeleşmesi, iki üç yıl sürebilir.",
-   "bas": 24.24,
+   "sahne": 7,
+   "soz": "Ama sabırlı olmaları gerekir. Bu iş, iki üç yıl sürebilir!",
+   "bas": 22.88,
    "dosya": "File:American flamingo (Phoenicopterus ruber) (43886515490).jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "Andrew Cannizzaro",
@@ -86,19 +76,19 @@
    "adaylar": []
   },
   {
-   "sahne": 9,
-   "soz": "Yemek yerken gagasını suya baş aşağı sokar, suyu süzer.",
-   "bas": 30.01,
-   "dosya": "File:Phoenicopterus roseus (15363005454).jpg",
+   "sahne": 8,
+   "soz": "Peki, bu yemekleri hiç yemezse ne olur? Rengi yeniden solar!",
+   "bas": 26.49,
+   "dosya": "File:Phoenicopterus ruber (greater flamingo) 3.jpg",
    "lisans_ad": "CC BY 2.0",
-   "yazar": "Donald Hobern from Copenhagen, Denmark",
-   "sayfa": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_roseus_(15363005454).jpg",
+   "yazar": "James St. John",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_(greater_flamingo)_3.jpg",
    "adaylar": []
   },
   {
-   "sahne": 10,
-   "soz": "Sen en çok hangi hayvanı merak ediyorsun?",
-   "bas": 34.99,
+   "sahne": 9,
+   "soz": "Yani flamingolar, rengini yemekten alır!",
+   "bas": 32.16,
    "dosya": "File:Phoenicopterus ruber (4110787763).jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "Maximilian Paradiz from Amsterdam, Netherlands",
