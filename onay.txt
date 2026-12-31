@@ -1,1 +1,4 @@
 # slug ozet  (izlenip onaylanan sürümler)
+002-dodecahedron 315b4378d5
+003-tunguska 2e282fa7d9
+004-voynich b6534b4722
