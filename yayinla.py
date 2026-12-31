@@ -59,6 +59,8 @@ def main():
     if pathlib.Path("DUR").exists():
         return print("::notice::DUR dosyası var, yayın kapalı.")
     if not ANAHTAR:
+        for f in sorted(pathlib.Path("kontrol").glob("*.json")):  # bağlantı denemesi
+            video_adresi(json.loads(f.read_text(encoding="utf-8"))["video"])
         return print("::notice::ZERNIO_API_KEY henüz eklenmemiş, yayın yapılmadı.")
     durum = json.loads(DURUM.read_text(encoding="utf-8")) if DURUM.exists() else {}
     yaz = lambda: DURUM.write_text(json.dumps(durum, ensure_ascii=False, indent=1), encoding="utf-8")
