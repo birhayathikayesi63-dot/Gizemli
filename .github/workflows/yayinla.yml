@@ -1,0 +1,24 @@
+name: Yayinla
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 5,13,17,21 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: yayinla
+jobs:
+  yayinla:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 yayinla.py
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          SAATLER: ${{ vars.SAATLER }}
+      - if: always()
+        run: |
+          [ -f durum.json ] || exit 0
+          python3 -c "import kaydet; kaydet.kimlik(); kaydet.dala_yaz(['durum.json'], 'Yayin durumu')"

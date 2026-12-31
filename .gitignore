@@ -1,0 +1,4 @@
+cikti/
+*.onnx
+*.bin
+__pycache__/
