@@ -1,17 +1,54 @@
 {
  "baslik": "Romans Made Over 100 of These. Nobody Knows Why.",
  "aciklama": "Hollow bronze, twelve sides, a knob on every corner. Roman dodecahedra keep turning up in the northwestern provinces, yet no known ancient text explains them. What do you think they were for?",
- "etiketler": ["roman dodecahedron", "ancient rome", "archaeology", "history mystery", "shorts"],
- "kaynaklar": ["https://en.wikipedia.org/wiki/Roman_dodecahedron"],
+ "etiketler": [
+  "roman dodecahedron",
+  "ancient rome",
+  "archaeology",
+  "history mystery",
+  "shorts"
+ ],
+ "kaynaklar": [
+  "https://en.wikipedia.org/wiki/Roman_dodecahedron"
+ ],
  "sahneler": [
-  {"soz": "Romans left over a hundred of these across Europe.", "ara": "Roman dodecahedron", "vurgu": "100+"},
-  {"soz": "And nobody knows what they were for.", "ara": "Gallo-Roman dodecahedron bronze"},
-  {"soz": "Twelve sides. Twelve holes. A knob on every corner.", "ara": "dodecaedre gallo-romain", "vurgu": "12"},
-  {"soz": "Some were buried with coins, like treasure.", "ara": "Roman coin hoard"},
-  {"soz": "Yet no known Roman text ever mentions them.", "ara": "Roman papyrus Latin text"},
-  {"soz": "A candle holder? A measuring tool?", "ara": "Dodekaeder römisch museum"},
-  {"soz": "A device for knitting gloves? No theory has been proven.", "ara": "Roman dodecahedron museum"},
-  {"soz": "And strangest of all, almost none come from Italy.", "ara": "Roman Empire map 1900 atlas"},
-  {"soz": "So what was it for? It's still unknown.", "ara": "pentagonal dodecahedron roman bronze"}
+  {
+   "soz": "Romans left over a hundred of these across Europe.",
+   "ara": "Roman dodecahedron",
+   "vurgu": "100+"
+  },
+  {
+   "soz": "And nobody knows what they were for.",
+   "ara": "Gallo-Roman dodecahedron bronze"
+  },
+  {
+   "soz": "Twelve sides. Twelve holes. A knob on every corner.",
+   "ara": "dodecaedre gallo-romain",
+   "vurgu": "12"
+  },
+  {
+   "soz": "Some were buried with coins, like treasure.",
+   "ara": "Roman coin hoard"
+  },
+  {
+   "soz": "Yet no known Roman text ever mentions them.",
+   "ara": "Roman papyrus"
+  },
+  {
+   "soz": "A candle holder? A measuring tool?",
+   "ara": "Roman dodecahedron"
+  },
+  {
+   "soz": "A device for knitting gloves? No theory has been proven.",
+   "ara": "dodecaedre gallo-romain"
+  },
+  {
+   "soz": "And strangest of all, almost none come from Italy.",
+   "ara": "Roman Empire map"
+  },
+  {
+   "soz": "So what was it for? It's still unknown.",
+   "ara": "Gallo-Roman dodecahedron bronze"
+  }
  ]
 }

@@ -1,17 +1,55 @@
 {
  "baslik": "It Flattened 80 Million Trees and Left No Crater",
  "aciklama": "Siberia, June 30, 1908. Something exploded in the sky with the force of a nuclear bomb. Most scientists point to an asteroid or comet that burst in the air, but no confirmed piece of it has been found. Asteroid or comet: what is your guess?",
- "etiketler": ["tunguska event", "asteroid", "siberia", "science mystery", "shorts"],
- "kaynaklar": ["https://en.wikipedia.org/wiki/Tunguska_event"],
+ "etiketler": [
+  "tunguska event",
+  "asteroid",
+  "siberia",
+  "science mystery",
+  "shorts"
+ ],
+ "kaynaklar": [
+  "https://en.wikipedia.org/wiki/Tunguska_event"
+ ],
  "sahneler": [
-  {"soz": "In 1908, the sky over Siberia exploded.", "ara": "Tunguska event", "vurgu": "1908"},
-  {"soz": "Around eighty million trees went down.", "ara": "Tunguska Kulik fallen trees", "vurgu": "80,000,000"},
-  {"soz": "People felt the heat about forty miles away.", "ara": "Evenki Siberia 1900s"},
-  {"soz": "But when scientists finally reached the site, nineteen years later,", "ara": "Leonid Kulik expedition"},
-  {"soz": "there was no crater.", "ara": "Tunguska swamp", "vurgu": "NO CRATER"},
-  {"soz": "At the center, trees were still standing, stripped bare like poles.", "ara": "Tunguska trees 1927"},
-  {"soz": "The best answer? A space rock that burst in midair, miles above the ground.", "ara": "Chelyabinsk meteor trail"},
-  {"soz": "But no confirmed piece of it has ever been found.", "ara": "asteroid NASA surface Bennu"},
-  {"soz": "Asteroid, or comet? That part is still unknown.", "ara": "comet NASA nucleus"}
+  {
+   "soz": "In 1908, the sky over Siberia exploded.",
+   "ara": "Tunguska event",
+   "vurgu": "1908"
+  },
+  {
+   "soz": "Around eighty million trees went down.",
+   "ara": "Tunguska fallen trees",
+   "vurgu": "80,000,000"
+  },
+  {
+   "soz": "People felt the heat about forty miles away.",
+   "ara": "Evenki people Siberia"
+  },
+  {
+   "soz": "But when scientists finally reached the site, nineteen years later,",
+   "ara": "Leonid Kulik"
+  },
+  {
+   "soz": "there was no crater.",
+   "ara": "Siberia taiga swamp",
+   "vurgu": "NO CRATER"
+  },
+  {
+   "soz": "At the center, trees were still standing, stripped bare like poles.",
+   "ara": "dead tree trunks forest"
+  },
+  {
+   "soz": "The best answer? A space rock that burst in midair, miles above the ground.",
+   "ara": "Chelyabinsk meteor"
+  },
+  {
+   "soz": "But no confirmed piece of it has ever been found.",
+   "ara": "asteroid Bennu"
+  },
+  {
+   "soz": "Asteroid, or comet? That part is still unknown.",
+   "ara": "comet 67P nucleus"
+  }
  ]
 }

@@ -1,17 +1,54 @@
 {
  "baslik": "The Book No One Has Ever Read",
  "aciklama": "The Voynich manuscript: about 240 pages of an unknown script, plants nobody can identify, and vellum carbon-dated to the early 1400s. Codebreakers have tried for a century. Real language, code, or hoax?",
- "etiketler": ["voynich manuscript", "unsolved mystery", "codebreaking", "medieval history", "shorts"],
- "kaynaklar": ["https://en.wikipedia.org/wiki/Voynich_manuscript"],
+ "etiketler": [
+  "voynich manuscript",
+  "unsolved mystery",
+  "codebreaking",
+  "medieval history",
+  "shorts"
+ ],
+ "kaynaklar": [
+  "https://en.wikipedia.org/wiki/Voynich_manuscript"
+ ],
  "sahneler": [
-  {"soz": "This book is six hundred years old, and no one has ever read it.", "ara": "Voynich manuscript", "vurgu": "600 YEARS"},
-  {"soz": "Its alphabet appears nowhere else on Earth.", "ara": "Voynich manuscript text page"},
-  {"soz": "It is full of plants nobody can identify,", "ara": "Voynich manuscript herbal plant"},
-  {"soz": "strange star charts,", "ara": "Voynich manuscript astronomical zodiac"},
-  {"soz": "and tiny women bathing in green pools.", "ara": "Voynich manuscript balneological bathing"},
-  {"soz": "Codebreakers from both World Wars tried to crack it. They failed.", "ara": "William Friedman cryptologist"},
-  {"soz": "Is it a hoax? Maybe. But the words follow patterns, much like a real language.", "ara": "Voynich manuscript folio"},
-  {"soz": "And carbon dating puts the pages in the early fourteen hundreds.", "ara": "Voynich manuscript rosettes foldout", "vurgu": "1404 - 1438"},
-  {"soz": "A language, a code, or a joke? It's still unknown.", "ara": "Voynich manuscript flower"}
+  {
+   "soz": "This book is six hundred years old, and no one has ever read it.",
+   "ara": "Voynich manuscript",
+   "vurgu": "600 YEARS"
+  },
+  {
+   "soz": "Its alphabet appears nowhere else on Earth.",
+   "ara": "Voynich manuscript"
+  },
+  {
+   "soz": "It is full of plants nobody can identify,",
+   "ara": "Voynich manuscript"
+  },
+  {
+   "soz": "strange star charts,",
+   "ara": "Voynich manuscript"
+  },
+  {
+   "soz": "and tiny women bathing in green pools.",
+   "ara": "Voynich manuscript"
+  },
+  {
+   "soz": "Codebreakers from both World Wars tried to crack it. They failed.",
+   "ara": "William Friedman cryptologist"
+  },
+  {
+   "soz": "Is it a hoax? Maybe. But the words follow patterns, much like a real language.",
+   "ara": "Voynich manuscript"
+  },
+  {
+   "soz": "And carbon dating puts the pages in the early fourteen hundreds.",
+   "ara": "Voynich manuscript",
+   "vurgu": "1404 - 1438"
+  },
+  {
+   "soz": "A language, a code, or a joke? It's still unknown.",
+   "ara": "Voynich manuscript"
+  }
  ]
 }

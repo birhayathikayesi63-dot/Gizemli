@@ -41,11 +41,11 @@ def lisans_uygun(kod):
 def commons(**p):
     p = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
          "iiurlwidth": 1920, "maxlag": 5, **p}
-    for i in range(6):
+    for i in range(4):
         d = json.loads(indir("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p)))
         if "error" not in d:
             break
-        print("  Commons:", str(d["error"])[:200])
+        print("  Commons:", d["error"].get("code"))
         time.sleep(5 * (i + 1))
     else:
         raise RuntimeError("Wikimedia Commons cevap vermiyor")
@@ -62,11 +62,44 @@ def commons(**p):
     return out
 
 
+def openverse(sorgu):
+    """Commons araması meşgulken ikinci kaynak (yalnızca CC0, kamu malı, CC BY)."""
+    q = urllib.parse.urlencode({"q": sorgu, "license": "cc0,pdm,by", "page_size": 20, "mature": "false"})
+    out = []
+    for r in json.loads(indir("https://api.openverse.org/v1/images/?" + q))["results"]:
+        lis, ver = r["license"], r.get("license_version") or ""
+        out.append({"dosya": f"{r['title'] or 'Untitled'} [{r['id'][:8]}]", "url": r["url"], "w": r.get("width") or 0, "h": r.get("height") or 0,
+                    "mime": "image/jpeg", "lisans": {"cc0": "cc0", "pdm": "pd"}.get(lis, f"cc-by-{ver}"),
+                    "lisans_ad": {"cc0": "CC0", "pdm": "Public domain"}.get(lis, f"CC BY {ver}"),
+                    "yazar": (r.get("creator") or "Unknown")[:80], "sayfa": r["foreign_landing_url"]})
+    return out
+
+
+ARAMA = KOK / "kontrol" / "arama.json"  # bulunan adaylar; aynı arama tekrar yapılmaz
+
+
 def adaylar(sorgu):
-    ham = commons(generator="search", gsrnamespace=6, gsrlimit=50, gsrsearch=sorgu + " filetype:bitmap")
-    print(f"  '{sorgu}': {len(ham)} sonuç, lisanslar {sorted({a['lisans'] for a in ham})}")
-    return [a for a in ham if lisans_uygun(a["lisans"]) and min(a["w"], a["h"]) >= 600
-            and a["mime"] in ("image/jpeg", "image/png", "image/tiff")][:6]
+    bellek = json.loads(ARAMA.read_text(encoding="utf-8")) if ARAMA.exists() else {}
+    if sorgu not in bellek:
+        uygun = lambda l: [a for a in l if lisans_uygun(a["lisans"]) and min(a["w"], a["h"]) >= 600
+                           and a["mime"] in ("image/jpeg", "image/png", "image/tiff")]
+        liste = []
+        for ad, kaynak in (("commons", lambda: commons(generator="search", gsrnamespace=6, gsrlimit=50, gsrsearch=sorgu + " filetype:bitmap")),
+                           ("openverse", lambda: openverse(sorgu))):
+            try:
+                ham = kaynak()
+                liste += uygun(ham)
+                print(f"  '{sorgu}' {ad}: {len(ham)} sonuç")
+            except (RuntimeError, OSError, KeyError) as e:
+                print(f"  '{sorgu}' {ad} olmadı: {e}")
+            if len(liste) >= 6:
+                break
+        if not liste:
+            return []
+        bellek[sorgu] = liste[:12]
+        ARAMA.parent.mkdir(exist_ok=True)
+        ARAMA.write_text(json.dumps(bellek, ensure_ascii=False, indent=0), encoding="utf-8")
+    return bellek[sorgu]
 
 
 def resim_ac(b):
@@ -83,7 +116,7 @@ def gorsel_bul(sahne, kullanilan):
         return r, {"dosya": f"deneme{n}", "lisans_ad": "-", "yazar": "-", "sayfa": "-", "lisans": "cc0"}, []
     liste = adaylar(sahne["ara"]) if sahne.get("ara") else []
     if sahne.get("dosya"):
-        sec = commons(titles=sahne["dosya"])
+        sec = [a for a in liste if a["dosya"] == sahne["dosya"]] or commons(titles=sahne["dosya"])
         if not sec or not lisans_uygun(sec[0]["lisans"]):
             raise SystemExit(f"Kullanılamaz görsel/lisans: {sahne['dosya']} {sec and sec[0]['lisans']}")
     else:
@@ -273,6 +306,9 @@ def uret(yol):
         assert ic.get(a), f"{slug}: {a} eksik"
     assert len(ic["baslik"]) <= 100 and not set("<>") & set(ic["baslik"])
     CIKTI.mkdir(exist_ok=True)
+    eksik = [s["ara"] for s in ic["sahneler"] if not SAHTE and s.get("ara") and not adaylar(s["ara"])]
+    if eksik:  # bulunanlar önbellekte kalır, sonraki çalışmada yalnızca bunlar aranır
+        raise SystemExit(f"Fotoğraf bulunamadı, aramayı değiştir: {eksik}")
     kullanilan, gor, parca, t = set(), [], [np.zeros(int(.1 * HZ), np.float32)], .1
     for i, s in enumerate(ic["sahneler"]):
         r, bilgi, liste = gorsel_bul(s, kullanilan)
@@ -338,7 +374,7 @@ def uret(yol):
         ss.paste(r, (i % 6 * 270, i // 6 * 480))
     ss.save(KOK / "kontrol" / f"{slug}.jpg", quality=80)
     if any(g["liste"] for g in gor):  # her sahne için diğer aday fotoğraflar
-        ad = Image.new("RGB", (6 * 240, len(gor) * 200), (20, 20, 20))
+        ad = Image.new("RGB", (12 * 240, len(gor) * 200), (20, 20, 20))
         d = ImageDraw.Draw(ad)
         for i, g in enumerate(gor):
             for j, a in enumerate(g["liste"]):
@@ -347,7 +383,7 @@ def uret(yol):
                     k.thumbnail((236, 176)); ad.paste(k, (j * 240, i * 200 + 20))
                 except (OSError, ValueError):
                     pass
-                d.text((j * 240 + 2, i * 200 + 4), f"{i+1}.{j+1} {a['dosya'][5:38]}".encode("ascii", "replace").decode(), fill=(255, 255, 0))
+                d.text((j * 240 + 2, i * 200 + 4), f"{i+1}.{j+1} {a['dosya'].removeprefix('File:')[:33]}".encode("ascii", "replace").decode(), fill=(255, 255, 0))
         ad.save(KOK / "kontrol" / f"{slug}-adaylar.jpg", quality=75)
     kunye = [{"sahne": i + 1, "soz": g["s"]["soz"], "bas": round(g["bas"], 2), **{a: g["bilgi"][a] for a in ("dosya", "lisans_ad", "yazar", "sayfa")},
               "adaylar": [a["dosya"] for a in g["liste"]]} for i, g in enumerate(gor)]
