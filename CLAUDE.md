@@ -31,4 +31,4 @@ Rakamları `soz` içinde yazıyla yaz ("nineteen oh eight" gibi okunuş gerekiyo
 Fotoğraf sözle uyuşuyor mu, yanlış nesne/kişi/yer yok mu; yazılar okunuyor ve taşmıyor mu; aynı fotoğraf üst üste gelmiyor mu; fotoğrafın içinde filigran veya rahatsız edici görüntü yok mu.
 
 ## Fotoğraf seçimi
-Commons araması GitHub'dan sık sık "meşgul" döner. Belirli bir konu için `galeri.txt` dosyasına kategori veya dosya adı başlangıcı yazıp gönder; `kontrol/galeri-N.jpg` içinden bakıp `galeri.json` listesindeki tam adı sahnenin `dosya` alanına yaz. En güvenilir yol budur.
+Commons araması GitHub'dan sık sık "meşgul" döner. Belirli bir konu için `galeri.txt` dosyasına kategori veya dosya adı başlangıcı yazıp gönder; `fotograf/galeri-N.jpg` içinden bakıp `galeri.json` listesindeki tam adı sahnenin `dosya` alanına yaz. En güvenilir yol budur.

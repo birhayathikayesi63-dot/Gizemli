@@ -76,7 +76,7 @@ def openverse(sorgu):
     return out
 
 
-ARAMA = KOK / "kontrol" / "arama.json"  # bulunan adaylar; aynı arama tekrar yapılmaz
+ARAMA = KOK / "fotograf" / "arama.json"  # bulunan adaylar; aynı arama tekrar yapılmaz
 
 
 def adaylar(sorgu):

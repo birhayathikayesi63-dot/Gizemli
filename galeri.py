@@ -1,5 +1,5 @@
 """galeri.txt satırlarındaki Commons kategorisi ("kategori:Category:X") veya dosya adı başlangıcı ("ilk:X") için
-serbest lisanslı fotoğrafların küçük resimlerini kontrol/galeri-N.jpg ve listesini galeri.json yapar (arama sınırına takılmaz)."""
+serbest lisanslı fotoğrafların küçük resimlerini fotograf/galeri-N.jpg ve listesini galeri.json yapar (arama sınırına takılmaz)."""
 import json, re
 from PIL import Image, ImageDraw
 from uret import KOK, commons, lisans_uygun, resim_indir
@@ -22,5 +22,5 @@ for n, s in enumerate(filter(None, map(str.strip, (KOK / "galeri.txt").read_text
         except Exception as e:
             print(a["dosya"], e)
         d.text((x + 2, y + 1), f"{i} {a['dosya'][5:32]}".encode("ascii", "replace").decode(), fill=(255, 255, 0))
-    im.save(KOK / "kontrol" / f"galeri-{n}.jpg", quality=80)
-(KOK / "kontrol" / "galeri.json").write_text(json.dumps(kayit, ensure_ascii=False, indent=1), encoding="utf-8")
+    im.save(KOK / "fotograf" / f"galeri-{n}.jpg", quality=80)
+(KOK / "fotograf" / "galeri.json").write_text(json.dumps(kayit, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -32,7 +32,8 @@ def kimlik():
 if __name__ == "__main__":
     kimlik()
     pathlib.Path("kontrol").mkdir(exist_ok=True)
-    pathlib.Path("kontrol/.gitkeep").touch()
+    pathlib.Path("fotograf").mkdir(exist_ok=True)
+    pathlib.Path("kontrol/.gitkeep").touch(); pathlib.Path("fotograf/.gitkeep").touch()
     yeni = sorted(pathlib.Path("cikti").glob("*.mp4"))
     if yeni:
         t = pathlib.Path(os.environ["RUNNER_TEMP"]) / "videolar"
@@ -53,4 +54,4 @@ if __name__ == "__main__":
                 git("update-index", "--add", "--cacheinfo", "100644," + git("hash-object", "-w", v) + "," + v.name, env=e)
         c = git("commit-tree", git("write-tree", env=e), "-m", "Hazir videolar")
         git("push", "-q", "-f", "origin", f"{c}:refs/heads/videolar")
-    dala_yaz(["kontrol"], "Kontrol sayfalari")
+    dala_yaz(["kontrol", "fotograf"], "Kontrol sayfalari")

@@ -1,0 +1,59 @@
+{
+ "baslik": "It Flattened 80 Million Trees and Left No Crater",
+ "aciklama": "Siberia, June 30, 1908. Something exploded in the sky with the force of a nuclear bomb. Most scientists point to an asteroid or comet that burst in the air, but no confirmed piece of it has been found. Asteroid or comet: what is your guess?",
+ "etiketler": [
+  "tunguska event",
+  "asteroid",
+  "siberia",
+  "science mystery",
+  "shorts"
+ ],
+ "kaynaklar": [
+  "https://en.wikipedia.org/wiki/Tunguska_event"
+ ],
+ "sahneler": [
+  {
+   "soz": "More than a century ago, the sky over Siberia exploded.",
+   "dosya": "File:1958 CPA 2196.jpg",
+   "mod": "kart"
+  },
+  {
+   "soz": "Around eighty million trees went down.",
+   "dosya": "File:Tunguska Ereignis-1.jpg",
+   "vurgu": "80,000,000"
+  },
+  {
+   "soz": "People felt the heat about forty miles away.",
+   "dosya": "File:Moscow State University Tunguska event 2014-01 1389528722.JPG"
+  },
+  {
+   "soz": "It took scientists nineteen years to reach the site. They expected a giant hole.",
+   "dosya": "File:Тунгус метеорит Картосхема места падения ВС1931.JPG",
+   "mod": "kart"
+  },
+  {
+   "soz": "There was no crater.",
+   "dosya": "File:A Cosmic Explosion Over Siberia (154488 - russia tunguskablast oli 20240706).jpg",
+   "vurgu": "NO CRATER"
+  },
+  {
+   "soz": "Right at the center, trees were still standing, stripped bare like poles.",
+   "dosya": "File:Tunguska Ereignis-1.jpg",
+   "mod": "kart"
+  },
+  {
+   "soz": "The best answer? A space rock that burst in midair, miles above the ground.",
+   "dosya": "File:BennuAsteroid.jpg",
+   "mod": "kart"
+  },
+  {
+   "soz": "But no confirmed piece of it has ever been found in those swamps.",
+   "dosya": "File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG"
+  },
+  {
+   "soz": "So some researchers still ask: was it an asteroid, or a comet?",
+   "dosya": "File:Halley's Comet - May 29 1910.jpg"
+  }
+ ],
+ "ses": "am_fenrir"
+}

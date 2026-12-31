@@ -14,41 +14,43 @@
  "sahneler": [
   {
    "soz": "This book is six hundred years old, and no one has ever read it.",
-   "ara": "Voynich manuscript",
+   "dosya": "File:Voynich Manuscript (110).jpg",
    "vurgu": "600 YEARS"
   },
   {
-   "soz": "Its alphabet appears nowhere else on Earth.",
-   "ara": "Voynich manuscript"
+   "soz": "Its alphabet appears in no other known book.",
+   "dosya": "File:Voynich Manuscript (137).jpg"
   },
   {
    "soz": "It is full of plants nobody can identify,",
-   "ara": "Voynich manuscript"
+   "dosya": "File:Voynich Manuscript (117).jpg"
   },
   {
    "soz": "strange star charts,",
-   "ara": "Voynich manuscript"
+   "dosya": "File:Voynich Manuscript (121).jpg",
+   "mod": "kart"
   },
   {
    "soz": "and tiny women bathing in green pools.",
-   "ara": "Voynich manuscript"
+   "dosya": "File:Voynich Manuscript (141).jpg"
   },
   {
-   "soz": "Codebreakers from both World Wars tried to crack it. They failed.",
-   "ara": "William Friedman cryptologist"
+   "soz": "William Friedman broke enemy codes for the United States. This one beat him.",
+   "dosya": "File:William-Friedman.jpg"
   },
   {
    "soz": "Is it a hoax? Maybe. But the words follow patterns, much like a real language.",
-   "ara": "Voynich manuscript"
+   "dosya": "File:Voynich Manuscript (138).jpg"
   },
   {
    "soz": "And carbon dating puts the pages in the early fourteen hundreds.",
-   "ara": "Voynich manuscript",
+   "dosya": "File:Voynich Manuscript (1).jpg",
    "vurgu": "1404 - 1438"
   },
   {
-   "soz": "A language, a code, or a joke? It's still unknown.",
-   "ara": "Voynich manuscript"
+   "soz": "A language, a code, or a very old joke? What's your guess?",
+   "dosya": "File:Voynich Manuscript (100).jpg"
   }
- ]
+ ],
+ "ses": "bm_george"
 }
