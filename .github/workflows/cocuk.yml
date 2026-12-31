@@ -1,0 +1,28 @@
+name: Cocuk denemesi
+on:
+  push:
+    branches: [cocuk-deneme]
+    paths: ["cocuk/cocuk.py", "cocuk/icerik/**", ".github/workflows/cocuk.yml"]
+permissions:
+  contents: write
+jobs:
+  cocuk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts faster-whisper "setuptools<81"
+      - run: python cocuk/cocuk.py
+      - run: |
+          python - <<'PY'
+          import sys; sys.path.insert(0, ".")
+          import kaydet, subprocess
+          kaydet.kimlik(); subprocess.run("git add -f cocuk/cikti/*.mp4", shell=True, check=True)
+          kaydet.dala_yaz(["cocuk/kontrol"], "Cocuk denemesi videosu")
+          PY

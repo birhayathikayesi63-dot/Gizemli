@@ -1,0 +1,18 @@
+{
+ "baslik": "Flamingolar Neden Pembe?",
+ "aciklama": "Flamingolar gri doğar! Peki nasıl pembe olurlar? Cevap yedikleri yemekte saklı.",
+ "etiketler": ["flamingo", "çocuklar için bilim", "hayvanlar", "meraklı sorular"],
+ "kaynaklar": ["https://www.livescience.com/32968-why-are-flamingos-pink.html", "https://www.scienceabc.com/nature/animals/why-are-flamingos-pink.html"],
+ "sahneler": [
+  {"soz": "Flamingolar doğduklarında pembe değildir!", "dosya": "File:Baby flamingo (2908083188).jpg", "mod": "tam"},
+  {"soz": "Yavru bir flamingo, gri ve pofuduktur.", "dosya": "File:Baby flamingo (2962085652).jpg", "mod": "tam"},
+  {"soz": "Peki, bu kuş nasıl pembe oluyor?", "dosya": "File:Phoenicopterus ruber (greater flamingo) 3.jpg", "mod": "tam"},
+  {"soz": "Cevap, yediği yemekte saklı!", "dosya": "File:Phoenicopterus ruber (greater flamingo) 5.jpg", "mod": "kart"},
+  {"soz": "Flamingolar suda minik karidesler ve su yosunları arar.", "dosya": "File:Artemia monica.jpg", "mod": "kart"},
+  {"soz": "Bu yiyeceklerin içinde doğal bir boya var. Adı, karotenoit.", "dosya": "File:Artemia monica swarm.jpg", "mod": "tam", "vurgu": "KAROTENOİT"},
+  {"soz": "Flamingo yedikçe, bu boya tüylerine geçer.", "dosya": "File:American Flamingo JG.jpg", "mod": "tam"},
+  {"soz": "Tamamen pembeleşmesi, iki üç yıl sürebilir.", "dosya": "File:American flamingo (Phoenicopterus ruber) (43886515490).jpg", "mod": "tam", "vurgu": "2-3 YIL"},
+  {"soz": "Yemek yerken gagasını suya baş aşağı sokar, suyu süzer.", "dosya": "File:Phoenicopterus roseus (15363005454).jpg", "mod": "kart"},
+  {"soz": "Sen en çok hangi hayvanı merak ediyorsun?", "dosya": "File:Phoenicopterus ruber (4110787763).jpg", "mod": "kart"}
+ ]
+}
