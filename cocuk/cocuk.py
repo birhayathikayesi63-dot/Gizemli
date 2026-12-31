@@ -112,11 +112,12 @@ def muzik(n, tohum, kesimler):
 u.muzik = muzik
 
 if not u.SAHTE:
-    import functools, torch
-    torch.load = functools.partial(torch.load, map_location="cpu")  # kütüphane ekran kartı arıyor
+    import torch
+    _yukle = torch.load
+    torch.load = lambda *a, **k: _yukle(*a, **{**k, "map_location": "cpu"})  # kütüphane ekran kartı arıyor
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
     from faster_whisper import WhisperModel
-    tts, kulak = ChatterboxMultilingualTTS.from_pretrained(device=torch.device("cpu")), WhisperModel("small", device="cpu", compute_type="int8")
+    tts, kulak = ChatterboxMultilingualTTS.from_pretrained(device="cpu"), WhisperModel("small", device="cpu", compute_type="int8")
     sade = lambda s: re.sub(r"[^\w ]", "", s.replace("I", "ı").replace("İ", "i").lower())
 
     def seslendir(metin, ses, hiz):
