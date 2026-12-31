@@ -41,7 +41,14 @@ def lisans_uygun(kod):
 def commons(**p):
     p = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
          "iiurlwidth": 1920, "maxlag": 5, **p}
-    d = json.loads(indir("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p)))
+    for i in range(6):
+        d = json.loads(indir("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p)))
+        if "error" not in d:
+            break
+        print("  Commons:", str(d["error"])[:200])
+        time.sleep(5 * (i + 1))
+    else:
+        raise RuntimeError("Wikimedia Commons cevap vermiyor")
     out = []
     for s in sorted(d.get("query", {}).get("pages", {}).values(), key=lambda s: s.get("index", 0)):
         i = (s.get("imageinfo") or [None])[0]
@@ -56,7 +63,8 @@ def commons(**p):
 
 
 def adaylar(sorgu):
-    ham = commons(generator="search", gsrnamespace=6, gsrlimit=40, gsrsearch=sorgu + " filetype:bitmap")
+    ham = commons(generator="search", gsrnamespace=6, gsrlimit=50, gsrsearch=sorgu + " filetype:bitmap")
+    print(f"  '{sorgu}': {len(ham)} sonuç, lisanslar {sorted({a['lisans'] for a in ham})}")
     return [a for a in ham if lisans_uygun(a["lisans"]) and min(a["w"], a["h"]) >= 600
             and a["mime"] in ("image/jpeg", "image/png", "image/tiff")][:6]
 

@@ -31,6 +31,8 @@ def kimlik():
 
 if __name__ == "__main__":
     kimlik()
+    pathlib.Path("kontrol").mkdir(exist_ok=True)
+    pathlib.Path("kontrol/.gitkeep").touch()
     yeni = sorted(pathlib.Path("cikti").glob("*.mp4"))
     if yeni:
         t = pathlib.Path(os.environ["RUNNER_TEMP"]) / "videolar"
