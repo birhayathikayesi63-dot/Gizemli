@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   analiz:
     runs-on: ubuntu-latest
@@ -11,3 +13,4 @@ jobs:
       - run: python3 analiz.py
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - run: python3 -c "import kaydet; kaydet.kimlik(); kaydet.dala_yaz(['rapor'], 'Trend raporu')"

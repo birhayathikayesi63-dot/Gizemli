@@ -24,7 +24,7 @@ def indir(url):
             with urllib.request.urlopen(r, timeout=60) as c:
                 return c.read()
         except OSError as e:
-            if i == 4 or getattr(e, "code", 0) == 404:
+            if i == 4 or getattr(e, "code", 0) in (403, 404, 410):
                 raise
             time.sleep(6 * (i + 1))
 
@@ -71,7 +71,8 @@ def openverse(sorgu):
         out.append({"dosya": f"{r['title'] or 'Untitled'} [{r['id'][:8]}]", "url": r["url"], "w": r.get("width") or 0, "h": r.get("height") or 0,
                     "mime": "image/jpeg", "lisans": {"cc0": "cc0", "pdm": "pd"}.get(lis, f"cc-by-{ver}"),
                     "lisans_ad": {"cc0": "CC0", "pdm": "Public domain"}.get(lis, f"CC BY {ver}"),
-                    "yazar": (r.get("creator") or "Unknown")[:80], "sayfa": r["foreign_landing_url"]})
+                    "yazar": (r.get("creator") or "Unknown")[:80], "sayfa": r["foreign_landing_url"],
+                    "yedek": f"https://api.openverse.org/v1/images/{r['id']}/thumb/?full_size=true&compressed=false"})
     return out
 
 
@@ -102,6 +103,15 @@ def adaylar(sorgu):
     return bellek[sorgu]
 
 
+def resim_indir(a):
+    try:
+        return resim_ac(indir(a["url"]))
+    except OSError:
+        if not a.get("yedek"):
+            raise
+        return resim_ac(indir(a["yedek"]))
+
+
 def resim_ac(b):
     return ImageOps.exif_transpose(Image.open(io.BytesIO(b))).convert("RGB")
 
@@ -123,8 +133,14 @@ def gorsel_bul(sahne, kullanilan):
         sec = [a for a in liste if a["dosya"] not in kullanilan] or liste
         if not sec:
             raise SystemExit(f"Serbest lisanslı görsel yok: {sahne['ara']}")
-    kullanilan.add(sec[0]["dosya"])
-    return resim_ac(indir(sec[0]["url"])), sec[0], liste
+    for i, a in enumerate(sec):
+        try:
+            r = resim_indir(a)
+            kullanilan.add(a["dosya"])
+            return r, a, liste
+        except OSError as e:  # bozuk dosya: sıradaki aday
+            print(f"  indirilemedi: {a['dosya']}: {e}")
+    raise SystemExit(f"Hiçbir aday indirilemedi: {sahne}")
 
 
 # ---------- ses ----------
@@ -379,7 +395,7 @@ def uret(yol):
         for i, g in enumerate(gor):
             for j, a in enumerate(g["liste"]):
                 try:
-                    k = resim_ac(indir(re.sub(r"/\d+px-", "/250px-", a["url"])))
+                    k = resim_indir({**a, "url": re.sub(r"/\d+px-", "/250px-", a["url"])})
                     k.thumbnail((236, 176)); ad.paste(k, (j * 240, i * 200 + 20))
                 except (OSError, ValueError):
                     pass

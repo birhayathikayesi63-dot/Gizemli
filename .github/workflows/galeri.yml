@@ -1,0 +1,15 @@
+name: Fotograf galerisi
+on:
+  push:
+    paths: ["galeri.txt"]
+permissions:
+  contents: write
+jobs:
+  galeri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow numpy
+      - run: python3 galeri.py
+      - run: python3 -c "import kaydet; kaydet.kimlik(); kaydet.dala_yaz(['kontrol'], 'Fotograf galerisi')"

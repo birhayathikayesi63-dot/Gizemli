@@ -33,8 +33,23 @@ for konu in KONULAR:
         izlenme = int(v["statistics"].get("viewCount", 0))
         satirlar.append(f"- {izlenme:,} izlenme: [{v['snippet']['title']}](https://youtu.be/{v['id']})")
 
+# kendi kanalımız: hangi videolar tutuyor?
+try:
+    k = api("channels", part="statistics,contentDetails", forHandle="StillUnknownshorts")["items"][0]
+    st = k["statistics"]
+    satirlar.append(f"\n# Still Unknown: {st.get('subscriberCount')} abone, {st.get('viewCount')} izlenme, {st.get('videoCount')} video")
+    liste = api("playlistItems", part="contentDetails", maxResults=50, playlistId=k["contentDetails"]["relatedPlaylists"]["uploads"])
+    ids = ",".join(x["contentDetails"]["videoId"] for x in liste["items"])
+    for v in api("videos", part="snippet,statistics", id=ids)["items"] if ids else []:
+        satirlar.append(f"- {v['statistics'].get('viewCount', 0)} izlenme, {v['statistics'].get('likeCount', 0)} beğeni: {v['snippet']['title']} (https://youtu.be/{v['id']})")
+except (OSError, KeyError, IndexError) as e:
+    satirlar.append(f"\nKanal verisi alınamadı: {type(e).__name__}")
+
 rapor = "\n".join(satirlar)
 print(rapor)
 if os.environ.get("GITHUB_STEP_SUMMARY"):
     with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
         f.write(rapor)
+os.makedirs("rapor", exist_ok=True)
+with open("rapor/trend.md", "w", encoding="utf-8") as f:
+    f.write(rapor + "\n")

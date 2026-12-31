@@ -1,0 +1,34 @@
+# Still Unknown: otomatik YouTube Shorts sistemi
+
+Kanal: Still Unknown (@StillUnknownshorts), İngilizce. Konular: gizem, bilim, tarih, keşif, teknoloji.
+Sahibi Türkçe konuşur, telefondan bağlanır; ona kısa ve sade Türkçe yaz.
+
+## Akış
+1. `icerik/NNN-slug.json` eklenip gönderilince **Video uret** çalışır: Kokoro sesi, serbest lisanslı gerçek fotoğraf, altyazı, müzik, ölçüm.
+2. Çıktı: videolar `videolar` dalında; `kontrol/slug.jpg` (her sahneden kare), `kontrol/slug-adaylar.jpg` (diğer fotoğraflar, satır = sahne), `kontrol/slug.json` (künye, özet).
+3. Kareler İZLENİR. Uygunsa `onay.txt` dosyasına `slug ozet` satırı eklenir. Onaysız hiçbir şey yayınlanmaz.
+4. **Yayinla** onaylıları sabit saatlere planlar: 15:00, 19:00, 23:00 UTC. Sonuç `durum.json` içinde. Durdurmak için `DUR` adlı dosya ekle.
+
+## Günlük iş
+1. `durum.json` ve son çalışmaları kontrol et (`gh run list`); hata varsa nedenini düzelt.
+2. `rapor/trend.md` oku: hangi açılış ve konular tutuyor? Kendi videolarımızdan tutanlara benzer açılar seç. Başkasının metnini, başlığını kopyalama.
+3. Onaylı ve yayınlanmamış stok 6'nın altındaysa 3 yeni video yaz. Konular `icerik/` içindekileri ve Antikythera düzeneğini (yayınlandı) tekrar etmesin.
+4. Üretimi bekle, kareleri tek tek incele, yanlış fotoğrafı düzelt (`"dosya"` alanına künyedeki `adaylar` listesinden birini yaz), yeniden üret, sonra onayla.
+5. Değişiklikleri `main` dalına gönder.
+
+## Senaryo kuralları
+- 70-95 kelime, 7-10 sahne, 25-40 saniye. İlk cümle doğrudan merak uyandırır; selamlama yok.
+- Her bilgi en az iki güvenilir kaynaktan web'de doğrulanır; kaynak adresleri `kaynaklar` alanına yazılır. Emin olunmayan bilgi yazılmaz. Efsane ile kanıt ayrılır; bilimin en iyi cevabı söylenir.
+- Her videonun kendi açısı, yapısı ve sonu olsun. YouTube tekrar eden, şablon ve seri üretim videoları paraya kapatıyor: cümle kalıbını, sahne sayısını, `ses` (am_michael, am_fenrir, bm_george, af_heart) ve `mod` seçimini değiştir. Hep "still unknown" ile bitirme.
+- Gerçek kişileri kötüleyen, güncel siyaset, sağlık tavsiyesi, vahşet, komplo teorisi yok.
+- Kalite yetişmiyorsa az video yayınla; doldurmak için zayıf video onaylama.
+
+## İçerik alanları
+`baslik` (en çok 100 karakter), `aciklama`, `etiketler`, `kaynaklar`, isteğe bağlı `ses`, `hiz`, `yapay_gorsel`; `sahneler`: `soz`, `ara` (İngilizce kısa fotoğraf araması), isteğe bağlı `dosya`, `vurgu` (üstte büyük yazı), `mod` (`tam` veya `kart`), `bosluk`.
+Rakamları `soz` içinde yazıyla yaz ("nineteen oh eight" gibi okunuş gerekiyorsa).
+
+## Onay kontrol listesi
+Fotoğraf sözle uyuşuyor mu, yanlış nesne/kişi/yer yok mu; yazılar okunuyor ve taşmıyor mu; aynı fotoğraf üst üste gelmiyor mu; fotoğrafın içinde filigran veya rahatsız edici görüntü yok mu.
+
+## Fotoğraf seçimi
+Commons araması GitHub'dan sık sık "meşgul" döner. Belirli bir konu için `galeri.txt` dosyasına kategori veya dosya adı başlangıcı yazıp gönder; `kontrol/galeri-N.jpg` içinden bakıp `galeri.json` listesindeki tam adı sahnenin `dosya` alanına yaz. En güvenilir yol budur.
