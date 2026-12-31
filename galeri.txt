@@ -1,8 +1,10 @@
-kategori:Category:Phoenicopterus roseus
-kategori:Category:Phoenicopterus ruber
-kategori:Category:Phoenicopteridae (chicks)
-kategori:Category:Juvenile Phoenicopteridae
-kategori:Category:Artemia salina
-ilk:Flamingo
-ilk:Flamingos
-ilk:Artemia
+ilk:Flamingo chick
+ilk:Baby flamingo
+ilk:Flamingo baby
+ilk:Juvenile flamingo
+ilk:Young flamingo
+ilk:Flamingo with chick
+ilk:Phoenicopterus roseus
+ilk:Phoenicopterus ruber
+ilk:Flamingo feeding
+ilk:Phoeniconaias minor
