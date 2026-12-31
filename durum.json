@@ -1,0 +1,17 @@
+{
+ "002-dodecahedron": {
+  "durum": "planlandi",
+  "slot": "2026-12-31T23:00:00Z",
+  "post_id": "6b36b3a71a4c1796ccee427f"
+ },
+ "003-tunguska": {
+  "durum": "planlandi",
+  "slot": "2027-01-01T15:00:00Z",
+  "post_id": "6b36b3aa0e7a4112fea9d3a4"
+ },
+ "004-voynich": {
+  "durum": "planlandi",
+  "slot": "2027-01-01T19:00:00Z",
+  "post_id": "6b36b3ae735a777d0bc56011"
+ }
+}
