@@ -1,0 +1,12 @@
+{
+ "001-flamingo": {
+  "durum": "planlandi",
+  "slot": "2027-01-01T16:30:00Z",
+  "post_id": "6b37ad7be00753cde7b02aca"
+ },
+ "002-ahtapot": {
+  "durum": "planlandi",
+  "slot": "2027-01-02T08:00:00Z",
+  "post_id": "6b37ad7ca91db4fc859ecbfa"
+ }
+}
