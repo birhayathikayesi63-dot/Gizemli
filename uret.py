@@ -5,6 +5,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 W, H, FPS, HZ = 1080, 1920, 30, 24000
+SON = 1.9  # kapanış ekranı, sn
 SAHTE = os.environ.get("SAHTE") == "1"
 KOK = pathlib.Path(__file__).parent
 CIKTI = KOK / "cikti"
@@ -337,9 +338,9 @@ def uret(yol):
         gor[-1]["bit"] = t - .08
         print(f"  {i+1}. {bilgi['dosya']} [{bilgi['lisans_ad']}]")
     kap = t
-    t += 1.9
+    t += SON
     gor[-1]["bit"] = t
-    parca.append(np.zeros(int(1.9 * HZ), np.float32))
+    parca.append(np.zeros(int(SON * HZ), np.float32))
     x = np.concatenate(parca)
     m = muzik(len(x), int(ozet, 16) % 2 ** 32, [g["bas"] for g in gor[1:]] + [kap])
     import wave

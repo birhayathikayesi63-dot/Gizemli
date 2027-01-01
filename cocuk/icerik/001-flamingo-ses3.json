@@ -1,0 +1,91 @@
+{
+ "baslik": "Flamingolar Neden Pembe?",
+ "aciklama": "Flamingolar gri doğar! Peki nasıl pembe olurlar? Cevabı bulabilecek misin?",
+ "etiketler": [
+  "flamingo",
+  "çocuklar için bilim",
+  "hayvanlar",
+  "meraklı sorular"
+ ],
+ "kaynaklar": [
+  "https://www.livescience.com/32968-why-are-flamingos-pink.html",
+  "https://www.scienceabc.com/nature/animals/why-are-flamingos-pink.html",
+  "https://utmsi.utexas.edu/science-and-the-sea/radio-program/seeing-red/"
+ ],
+ "siradaki": "Ahtapotun neden 3 kalbi var?",
+ "sahneler": [
+  {
+   "soz": "Bu gri kuş, büyüyünce pembe olacak!",
+   "dosya": "File:Baby flamingo (2908083188).jpg",
+   "mod": "tam",
+   "odak": 0.4,
+   "bosluk": 0.06,
+   "ikinci": "File:Phoenicopterus ruber (greater flamingo) 4.jpg",
+   "odak2": 0.6,
+   "donus": "pembe"
+  },
+  {
+   "soz": "Sence neden? Güneş mi, yağmur mu, yoksa yemek mi?",
+   "dosya": "File:Baby flamingo (2962085652).jpg",
+   "mod": "soru",
+   "bosluk": 1.1
+  },
+  {
+   "soz": "Doğru cevap, yemek!",
+   "dosya": "File:Phoenicopterus ruber (greater flamingo) 5.jpg",
+   "mod": "kart",
+   "bosluk": 0.06,
+   "parla": [
+    "YEMEK!",
+    "yemek"
+   ]
+  },
+  {
+   "soz": "Flamingolar, minik karidesleri çok sever.",
+   "dosya": "File:Artemia monica.jpg",
+   "mod": "kart",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Bu karideslerin içinde, doğal bir boya var.",
+   "dosya": "File:Artemia monica swarm.jpg",
+   "mod": "tam",
+   "bosluk": 0.06,
+   "parla": [
+    "DOĞAL BOYA",
+    "doğal"
+   ]
+  },
+  {
+   "soz": "Flamingolar bunları yedikçe, yavaş yavaş pembeleşir.",
+   "dosya": "File:American Flamingo JG.jpg",
+   "mod": "kart",
+   "efekt": "pembe",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Ama sabırlı olmaları gerekir. Bu iş, iki üç yıl sürebilir!",
+   "dosya": "File:American flamingo (Phoenicopterus ruber) (43886515490).jpg",
+   "mod": "tam",
+   "bosluk": 0.06,
+   "parla": [
+    "2-3 YIL",
+    "iki"
+   ]
+  },
+  {
+   "soz": "Peki, bu yemekleri hiç yemezse ne olur? Rengi yeniden solar!",
+   "dosya": "File:Phoenicopterus ruber (greater flamingo) 3.jpg",
+   "mod": "kart",
+   "efekt": "solar",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Yani flamingolar, rengini yemekten alır!",
+   "dosya": "File:Phoenicopterus ruber (4110787763).jpg",
+   "mod": "kart",
+   "bosluk": 0.06
+  }
+ ],
+ "okuma": "ses-3-Sadachbia.wav"
+}

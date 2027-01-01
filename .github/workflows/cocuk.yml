@@ -6,35 +6,23 @@ on:
 permissions:
   contents: write
 jobs:
-  ornek:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: pip install -q piper-tts && python cocuk/ornek.py
-      - run: python3 -c "import kaydet; kaydet.kimlik(); kaydet.dala_yaz(['cocuk/ornek'], 'Ses ornekleri')"
   cocuk:
     strategy:
       fail-fast: false
       matrix:
-        video: [001-flamingo, 002-ahtapot]
+        video: [001-flamingo-ses2, 001-flamingo-ses3]
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: |
-          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q chatterbox-tts faster-whisper "setuptools<81"
+      - run: pip install -q faster-whisper scipy pillow numpy requests
       - run: python cocuk/cocuk.py ${{ matrix.video }}
-      - if: always()
-        run: |
-          mkdir -p cocuk/ses cocuk/cikti cocuk/kontrol
-          if ls -t cocuk/cikti/${{ matrix.video }}-*.mp4 >/dev/null 2>&1; then
-            YENI=$(python -c "import sys; sys.path.insert(0,'.'); import uret, pathlib; print(uret.ozet_al(pathlib.Path('cocuk/icerik/${{ matrix.video }}.json')))")
-            for f in cocuk/cikti/${{ matrix.video }}-*.mp4; do case "$f" in *$YENI*) git add -f "$f";; *) git rm -q --cached "$f" || true;; esac; done
-          fi
-          git add cocuk/ses || true
+      - run: |
+          git rm -q --cached cocuk/cikti/001-flamingo-80790ebcf8.mp4 || true
+          for f in $(git ls-files "cocuk/cikti/${{ matrix.video }}-*.mp4"); do git rm -q --cached "$f"; done
+          git add -f $(ls -t cocuk/cikti/${{ matrix.video }}-*.mp4 | head -1)
           python -c "import sys; sys.path.insert(0,'.'); import kaydet; kaydet.kimlik(); kaydet.dala_yaz(['cocuk/kontrol'], 'Cocuk denemesi: ${{ matrix.video }}')"

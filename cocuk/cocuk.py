@@ -9,6 +9,7 @@ import uret as u
 FONT = KOK.parent / "font" / "Poppins-Bold.ttf"
 u.KOK, u.CIKTI = KOK, KOK / "cikti"
 u.SARI = (255, 221, 64)
+u.SON = 1.5
 u.yazi = lambda b: ImageFont.truetype(str(FONT), b)
 u.golge = lambda: np.full((u.H, u.W, 1), 256, np.uint16)
 RENK = [((255, 176, 197), (255, 111, 145)), ((150, 222, 255), (64, 156, 255)), ((190, 240, 170), (72, 190, 120)), ((255, 226, 140), (255, 168, 66))]
@@ -31,16 +32,26 @@ def zemin(n):
     return r
 
 
-def sahne_hazirla(r, mod):
+IKINCI = {}
+
+
+def odakla(r, odak):
+    """Konu dikey kadrajın ortasında kalsın."""
+    if r.width <= r.height * .65: return r
+    g = int(r.height * .62); x = int(min(max(0, odak * r.width - g / 2), r.width - g))
+    return r.crop((x, 0, x + g, r.height))
+
+
+def sahne_hazirla(r, mod, *_):
     n = _sayac[1]; _sayac[1] += 1
     sh = SAHNE[n]
+    if "ikinci" in sh:  # cümlenin ortasında dönüşecek fotoğraf
+        r2 = u.gorsel_bul({"dosya": sh["ikinci"]}, set())[0]
+        IKINCI[n] = _eski_hazirla(odakla(r2, sh.get("odak2", .5)), "tam")
     if "kirp" in sh:
         a, b, c, e = sh["kirp"]; r = r.crop((int(a * r.width), int(b * r.height), int(c * r.width), int(e * r.height)))
     if mod == "tam":
-        if "odak" in sh and r.width > r.height * .65:  # konu kadrajın ortasında kalsın
-            g = int(r.height * .62); x = int(min(max(0, sh["odak"] * r.width - g / 2), r.width - g))
-            r = r.crop((x, 0, x + g, r.height))
-        return _eski_hazirla(r, mod)
+        return _eski_hazirla(odakla(r, sh["odak"]) if "odak" in sh else r, mod)
     if mod == "soru":
         return "soru", zemin(n), None
     r = ImageOps.contain(ImageOps.autocontrast(r, cutoff=.3), (980, 900), Image.LANCZOS)
@@ -73,12 +84,12 @@ def simge(ad):
     return im
 
 
-def soru_kare(z, p, sh, son):
+def soru_kare(z, p, sh, son, anlar):
     """Üç seçenek sırayla zıplar, konuşma bitince 3-2-1 sayar."""
     f = z.crop((110, 180, 110 + u.W, 180 + u.H)).copy(); d = ImageDraw.Draw(f)
     d.text((u.W / 2, 250), sh.get("ust", "SENCE NEDEN?"), font=u.yazi(104), fill=u.BEYAZ, stroke_width=11, stroke_fill=LACI, anchor="mm")
     sec = sh.get("secenek") or [["GÜNEŞ"] * 2, ["YAĞMUR"] * 2, ["YEMEK"] * 2]
-    for j, ((ad, im), bas) in enumerate(zip(sec, (.28 * son, .46 * son, .66 * son))):
+    for j, ((ad, im), bas) in enumerate(zip(sec, anlar)):
         q = (p - bas) / .06
         if q <= 0: continue
         s_ = min(1, q) * (1 + .12 * math.sin(min(1, q) * math.pi))
@@ -127,13 +138,13 @@ def karakter(agiz, goz):
             d.ellipse((x - 34, 284, x + 38, 364), fill=K); d.ellipse((x - 14, 296, x + 12, 322), fill=(255, 255, 255))
     d.ellipse((112, 392, 176, 432), fill=(255, 150, 165)); d.ellipse((464, 392, 528, 432), fill=(255, 150, 165))
     if agiz:
-        d.ellipse((276, 420, 364, 430 + 34 * agiz), fill=(190, 52, 72), outline=K, width=9)
+        d.ellipse((276, 420, 364, 432 + 26 * agiz), fill=(190, 52, 72), outline=K, width=9)
     else:
         d.arc((262, 380, 378, 458), 20, 160, fill=K, width=12)
-    return im.resize((288, 324), Image.LANCZOS)
+    return im.resize((352, 396), Image.LANCZOS)
 
 
-KAR = {(a, g): karakter(a, g) for a in range(3) for g in (0, 1)}
+KAR = {(a, g): karakter(a, g) for a in range(4) for g in (0, 1)}
 
 
 def sus_kisalt(a, en_cok=.16):
@@ -146,22 +157,49 @@ def sus_kisalt(a, en_cok=.16):
     return np.concatenate(tut)
 
 
-SURE = []
-_kelime = u.kelime_zamanla
+SURE, ZAMAN, KELIME, AGIZ = [], [], [], []
 
 
 def kelime_zamanla(metin, bas, bit):
-    SURE.append(bit - bas)
-    return _kelime(metin, bas, bit)
+    """Altyazıyı, sesten ölçülen gerçek kelime anlarına göre böler."""
+    i = len(SURE); SURE.append(bit - bas); sh = SAHNE[i]
+    ZAMAN.append((0 if i == 0 else bas - .08, bit + sh["bosluk"] - .08 + (u.SON + .08 if i == len(SAHNE) - 1 else 0), bas))
+    grup, g = [], []
+    for k, a, z in KELIME[i]:
+        if g and (len(g) == 3 or g[-1][0][-1] in ".?!,;:" or sum(len(x[0]) for x in g) + len(k) > 16):
+            grup.append(g); g = []
+        g.append((k, bas + a, bas + z))
+    return grup + [g]
 
 
 u.kelime_zamanla = kelime_zamanla
 
 
+def soyle_an(i, kok):
+    """Bir kelimenin sahne içindeki yeri (0-1)."""
+    b, z, ses = ZAMAN[i]
+    return next((ses + a - .05 - b) / (z - b) for k, a, _ in KELIME[i] if sade(k).startswith(sade(kok)))
+
+
+def donusum(f, i, p):
+    """Açılış: gri yavru, söz "pembe"ye gelince renkli daireyle yetişkin flamingoya döner."""
+    an = soyle_an(i, SAHNE[i]["donus"]); b, z, _ = ZAMAN[i]; q = (p - an) * (z - b)
+    if q > 0:
+        yeni = _eski_kare(IKINCI[i], min(1, q / 2), i + 1)
+        rr = int(2100 * min(1, q / .38) ** 1.6); m = Image.new("L", f.size); ImageDraw.Draw(m).ellipse((540 - rr, 700 - rr, 540 + rr, 700 + rr), fill=255)
+        h = Image.new("L", f.size); ImageDraw.Draw(h).ellipse((510 - rr, 670 - rr, 570 + rr, 730 + rr), fill=255)
+        f.paste((255, 255, 255), (0, 0), h); f.paste(yeni, (0, 0), m)
+    ad, renk, v = ("PEMBE!", (255, 120, 165), q) if q > .12 else ("GRİ", (214, 218, 226), p * (z - b) + .2)
+    boy = int(190 * (1 + .35 * math.exp(-max(0, v) * 9) * math.cos(v * 22)))
+    ImageDraw.Draw(f).text((u.W / 2, 330), ad, font=u.yazi(boy), fill=renk, stroke_width=14, stroke_fill=(255, 255, 255) if q > .12 else LACI, anchor="mm")
+    return f
+
+
 def kare(haz, p, i):
-    mod, z, k = haz
+    mod, z, k = haz[:3]; bas, bit, ses = ZAMAN[i]; t = bas + p * (bit - bas)
     if mod == "soru":
-        f = soru_kare(z, p, SAHNE[i], SURE[i] / (SURE[i] + SAHNE[i]["bosluk"]))
+        sh = SAHNE[i]; son = (ses + SURE[i] - bas) / (bit - bas)
+        f = soru_kare(z, p, sh, son, [soyle_an(i, a[0]) for a in sh.get("secenek") or [["güneş"], ["yağmur"], ["yemek"]]])
     else:
         if mod == "kart":
             k, gri = k
@@ -172,13 +210,16 @@ def kare(haz, p, i):
                 k = Image.composite(k, gri, m) if SAHNE[i]["efekt"] == "pembe" else Image.composite(gri, k, m)
             haz = (mod, z, cerceve(k))
         f = _eski_kare(haz, p, i)
-    _sayac[0] += 1; t = _sayac[0] / u.FPS
+        if i in IKINCI: f = donusum(f, i, p)
+    if SAHNE[i].get("parla"):  # büyük yazı, kelime söylenince çıkar (cevap önceden görünmesin)
+        ad, kok = SAHNE[i]["parla"]; q = (p - soyle_an(i, kok)) * (bit - bas)
+        if q > 0: u.vurgu_ciz(f, ad, q)
     if SAHNE[i].get("kalp"):
         kalpler(f, SAHNE[i]["kalp"], t, min(1, max(0, (p - .72) / .1)) if SAHNE[i].get("dur") else 0)
-    a = int(1.5 + 1.5 * math.sin(t * 17) * math.cos(t * 5.3)) % 3
-    zip_ = 110 * math.sin(math.pi * p / .16) if p < .16 else 0  # her sahnede sevinçle zıplar
+    j = int((t - ses) * u.FPS); a = int(AGIZ[i][j]) if 0 <= j < len(AGIZ[i]) else 0
+    q = (t - bas) / .45; zip_ = 62 * math.sin(math.pi * q) if q < 1 and i else 0  # her sahnede sevinçle zıplar
     k = KAR[(a, t % 3.4 < .14)].rotate(4 * math.sin(t * 2.6) + zip_ / 9, resample=Image.BICUBIC)
-    f.paste(k, (60, int(1400 - 14 * abs(math.sin(t * 4.2)) - zip_)), k)
+    f.paste(k, (36, int(1372 - 12 * abs(math.sin(t * 4.2)) - zip_)), k)
     return f
 
 
@@ -222,6 +263,9 @@ def muzik(n, tohum, kesimler):
         if sh["mod"] == "soru":
             for q in range(3): cal(kesimler[j] - sh["bosluk"] * (1 - q / 3) + .08, 880, .12, 1.4)  # tik tak
             for q, h in enumerate((784, 988, 1319)): cal(kesimler[j] + q * .09, h, .6, 1.3)  # doğru cevap
+        if "ikinci" in sh:
+            an = ZAMAN[j][0] + soyle_an(j, sh["donus"]) * (ZAMAN[j][1] - ZAMAN[j][0])
+            for q, h in enumerate((523, 659, 784, 1047, 1319)): cal(an + q * .06, h, .5, 1.2)
         if sh.get("efekt") == "pembe":
             for q in range(9): cal(kesimler[j - 1] + .9 + q * .16, 523 * 2 ** ([0, 2, 4, 7, 9, 12, 14, 16, 19][q] / 12), .4, .7)
     y *= np.minimum(1, (n - np.arange(n)) / u.HZ)
@@ -230,51 +274,61 @@ def muzik(n, tohum, kesimler):
 
 u.muzik = muzik
 
-if not u.SAHTE:
-    import torch
-    _yukle = torch.load
-    torch.load = lambda *a, **k: _yukle(*a, **{**k, "map_location": "cpu"})  # kütüphane ekran kartı arıyor
-    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+sade = lambda s: re.sub(r"[^\w ]", "", s.replace("I", "ı").replace("İ", "i").lower())
+
+
+def dinle(a):
+    """Sesteki kelimelerin gerçek zamanı."""
+    if u.SAHTE:  # internetsiz deneme: harf sayısına göre kaba tahmin
+        ks = " ".join(s["soz"] for s in SAHNE).split(); c = np.cumsum([0] + [len(k) + 1 for k in ks]) / sum(len(k) + 1 for k in ks) * len(a) / u.HZ
+        return list(zip(ks, c[:-1], c[1:]))
     from faster_whisper import WhisperModel
-    import inspect, urllib.request
-    ek = {"t3_model": "v3"} if "t3_model" in inspect.signature(ChatterboxMultilingualTTS.from_pretrained).parameters else {}
-    print("  ses modeli", ek or "standart")
-    tts, kulak = ChatterboxMultilingualTTS.from_pretrained(device="cpu", **ek), WhisperModel("small", device="cpu", compute_type="int8")
-    ORNEK = "turkce-ornek.flac"  # modeli yapan firmanın kendi Türkçe örnek konuşmacısı: yabancı aksanı önler
-    urllib.request.urlretrieve("https://storage.googleapis.com/chatterbox-demo-samples/mtl_prompts/tr_m.flac", ORNEK)
-    tts.prepare_conditionals(ORNEK, exaggeration=.55)
-    sade = lambda s: re.sub(r"[^\w ]", "", s.replace("I", "ı").replace("İ", "i").lower())
+    x = np.interp(np.arange(0, len(a), 1.5), np.arange(len(a)), a).astype(np.float32)
+    metin = " ".join(s["soz"] for s in SAHNE)
+    bol = WhisperModel("medium", device="cpu", compute_type="int8").transcribe(x, language="tr", beam_size=5, word_timestamps=True, initial_prompt=metin)[0]
+    return [(w.word, w.start, w.end) for b in bol for w in b.words]
 
-    def seslendir(metin, ses, hiz):
-        """Her cümleyi birkaç kez okutur, geri dinleyip en temiz olanı seçer; beğenileni saklar."""
-        yol = KOK / "ses" / (hashlib.sha256(("tr_m|" + metin).encode()).hexdigest()[:12] + ".npz")
-        if yol.exists():
-            return np.load(yol)["a"].astype(np.float32) / 32767
-        en = (0, None)
-        for tohum in (11, 22, 33, 44, 55):
-            torch.manual_seed(tohum)
-            a = tts.generate(metin, language_id="tr", exaggeration=.55, cfg_weight=.5).squeeze(0).numpy().astype(np.float32)
-            i = np.flatnonzero(np.abs(a) > .02); a = a[max(0, i[0] - 480): i[-1] + 1440]
-            duy = " ".join(s.text for s in kulak.transcribe(np.interp(np.arange(0, len(a), 1.5), np.arange(len(a)), a).astype(np.float32), language="tr", beam_size=5)[0])
-            puan = difflib.SequenceMatcher(None, sade(metin), sade(duy.replace("2-3", "iki üç"))).ratio()
-            sn = len(a) / u.HZ
-            if sn > len(metin) * .095 + .8: puan -= .15  # sonuna gereksiz ses eklemiş
-            print(f"  ses {puan:.2f} {sn:.1f}sn | {duy.strip()}", flush=True)
-            if puan > en[0]: en = (puan, a)
-            if puan > .985: break
-        assert en[0] > .8, f"ses anlaşılmadı: {metin}"
-        a = en[1] / np.abs(en[1]).max() * .8
-        yol.parent.mkdir(exist_ok=True); np.savez_compressed(yol, a=(a * 32767).astype(np.int16))
-        return a
 
-    u.seslendir = seslendir
+def okuma_hazirla(yol):
+    """Tek parça okunan sesi sahnelere böler; kelime anlarını ve ağız hareketini çıkarır."""
+    import scipy.io.wavfile, warnings
+    warnings.simplefilter("ignore"); hz, a = scipy.io.wavfile.read(yol); assert hz == u.HZ
+    a = a.astype(np.float32); a = sus_kisalt(a / np.abs(a).max() * .9, .2)
+    duy = dinle(a); print("  duyulan:", " ".join(k.strip() for k, _, _ in duy), flush=True)
+    harf, an = "", []
+    for k, b, z in duy:
+        k = sade(k.replace("2-3", "iki üç")).replace(" ", "")
+        an += [b + (z - b) * j / len(k) for j in range(len(k))]; harf += k
+    ks = [(i, k) for i, s in enumerate(SAHNE) for k in s["soz"].split()]; tum = "".join(sade(k) for _, k in ks)
+    es = difflib.SequenceMatcher(None, tum, harf, autojunk=False); oran = es.ratio(); print(f"  eşleşme {oran:.3f}")
+    assert oran > .9, "ses metinle uyuşmuyor"
+    x, y = zip(*[(m.a + j, an[m.b + j]) for m in es.get_matching_blocks() for j in range(m.size)])
+    say, kel = 0, []
+    for i, k in ks:
+        n = len(sade(k)); kel.append([i, k, float(np.interp(say, x, y)), 0]); say += n
+    for j, k in enumerate(kel): k[3] = kel[j + 1][2] if j + 1 < len(kel) else len(a) / u.HZ
+    n = int(.01 * u.HZ); guc = np.array([np.sqrt((a[j:j + n] ** 2).mean()) for j in range(0, len(a) - n, n)]); yum = np.convolve(guc, np.ones(5) / 5, "same")
+    kes = [0]
+    for i in range(1, len(SAHNE)):  # sahne arası: kelime sınırının çevresindeki en sessiz an
+        b = int(next(k[2] for k in kel if k[0] == i) * 100); l = max(0, b - 35); kes.append((l + int(yum[l:b + 12].argmin())) * n)
+    kes.append(len(a)); out = {}; KELIME.clear(); AGIZ.clear()
+    for i, s in enumerate(SAHNE):
+        p = a[kes[i]:kes[i + 1]]; v = np.flatnonzero(np.abs(p) > .015); b = max(0, v[0] - 480); p = p[b:v[-1] + 960].copy()
+        f = min(240, len(p) // 2); p[:f] *= np.linspace(0, 1, f); p[-f:] *= np.linspace(1, 0, f)
+        o = (kes[i] + b) / u.HZ; son = len(p) / u.HZ
+        KELIME.append([(k, min(max(0, c - o), son), min(max(.05, d - o), son)) for j, k, c, d in kel if j == i])
+        m = u.HZ // u.FPS; g = np.array([np.sqrt((p[j:j + m] ** 2).mean()) for j in range(0, len(p), m)]); g /= np.percentile(g, 92)
+        AGIZ.append(np.digitize(g, (.16, .45, .8))); out[s["soz"]] = p
+        print(f"  sahne {i + 1}: {son:.2f} sn", [(k, round(c, 2)) for k, c, _ in KELIME[-1]])
+    return out
 
-_ses = u.seslendir
-u.seslendir = lambda *k: sus_kisalt(_ses(*k))
+
+PARCA = {}
+u.seslendir = lambda metin, *_: PARCA[metin]
 
 if __name__ == "__main__":
     for y in sorted((KOK / "icerik").glob("*.json")):
         if sys.argv[1:] and y.stem not in sys.argv[1:]: continue
         ic = json.loads(y.read_text(encoding="utf-8"))
-        SAHNE[:] = ic["sahneler"]; SURE.clear(); SIRADAKI[0] = ic.get("siradaki", ""); _sayac[:] = [0, 0]
+        SAHNE[:] = ic["sahneler"]; SURE.clear(); ZAMAN.clear(); IKINCI.clear(); PARCA.update(okuma_hazirla(KOK / "ornek" / ic["okuma"])); SIRADAKI[0] = ic.get("siradaki", ""); _sayac[:] = [0, 0]
         u.uret(y)
