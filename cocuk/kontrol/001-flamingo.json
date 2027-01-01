@@ -1,8 +1,8 @@
 {
  "ozet": "80790ebcf8",
  "video": "001-flamingo-80790ebcf8.mp4",
- "sure": 36.7,
- "lufs": -14.9,
+ "sure": 33.3,
+ "lufs": -15.4,
  "ses": "aac",
  "kunye": [
   {
@@ -18,7 +18,7 @@
   {
    "sahne": 2,
    "soz": "Sence neden? Güneş mi, yağmur mu, yoksa yemek mi?",
-   "bas": 3.57,
+   "bas": 3.7,
    "dosya": "File:Baby flamingo (2962085652).jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "belgianchocolate from antwerpen, belgium , België , Belgique",
@@ -28,7 +28,7 @@
   {
    "sahne": 3,
    "soz": "Doğru cevap, yemek!",
-   "bas": 8.51,
+   "bas": 8.48,
    "dosya": "File:Phoenicopterus ruber (greater flamingo) 5.jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "James St. John",
@@ -38,7 +38,7 @@
   {
    "sahne": 4,
    "soz": "Flamingolar, minik karidesleri çok sever.",
-   "bas": 9.94,
+   "bas": 10.02,
    "dosya": "File:Artemia monica.jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "djpmapleferryman",
@@ -48,7 +48,7 @@
   {
    "sahne": 5,
    "soz": "Bu karideslerin içinde, doğal bir boya var.",
-   "bas": 14.44,
+   "bas": 13.25,
    "dosya": "File:Artemia monica swarm.jpg",
    "lisans_ad": "CC BY 4.0",
    "yazar": "Cricket Raspet (chilipossum)",
@@ -58,7 +58,7 @@
   {
    "sahne": 6,
    "soz": "Flamingolar bunları yedikçe, yavaş yavaş pembeleşir.",
-   "bas": 18.99,
+   "bas": 16.88,
    "dosya": "File:American Flamingo JG.jpg",
    "lisans_ad": "CC BY 4.0",
    "yazar": "JeffreyGammon",
@@ -68,7 +68,7 @@
   {
    "sahne": 7,
    "soz": "Ama sabırlı olmaları gerekir. Bu iş, iki üç yıl sürebilir!",
-   "bas": 22.88,
+   "bas": 20.65,
    "dosya": "File:American flamingo (Phoenicopterus ruber) (43886515490).jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "Andrew Cannizzaro",
@@ -78,7 +78,7 @@
   {
    "sahne": 8,
    "soz": "Peki, bu yemekleri hiç yemezse ne olur? Rengi yeniden solar!",
-   "bas": 26.49,
+   "bas": 24.5,
    "dosya": "File:Phoenicopterus ruber (greater flamingo) 3.jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "James St. John",
@@ -88,7 +88,7 @@
   {
    "sahne": 9,
    "soz": "Yani flamingolar, rengini yemekten alır!",
-   "bas": 32.16,
+   "bas": 28.59,
    "dosya": "File:Phoenicopterus ruber (4110787763).jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "Maximilian Paradiz from Amsterdam, Netherlands",
