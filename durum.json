@@ -6,9 +6,10 @@
   "url": "https://www.youtube.com/watch?v=bJv2wl4D3KI"
  },
  "003-tunguska": {
-  "durum": "planlandi",
+  "durum": "yayinda",
   "slot": "2027-01-01T15:00:00Z",
-  "post_id": "6b36b3aa0e7a4112fea9d3a4"
+  "post_id": "6b36b3aa0e7a4112fea9d3a4",
+  "url": "https://www.youtube.com/watch?v=lbHWSF_86Zg"
  },
  "004-voynich": {
   "durum": "planlandi",
@@ -19,5 +20,10 @@
   "durum": "planlandi",
   "slot": "2027-01-01T23:00:00Z",
   "post_id": "6b37b380d49f361f9cbedad6"
+ },
+ "006-saturn-hexagon": {
+  "durum": "planlandi",
+  "slot": "2027-01-02T15:00:00Z",
+  "post_id": "6b37e6fa37023fef80edec56"
  }
 }
