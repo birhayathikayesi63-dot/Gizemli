@@ -18,13 +18,13 @@
  "sahneler": [
   {
    "soz": "This is the north pole of Saturn. Yes, that is a hexagon.",
-   "dosya": "File:PIA20513 - Basking in Light.jpg",
-   "mod": "kart"
+   "dosya": "File:Saturn - July 24 2013 (48594309686).jpg"
   },
   {
    "soz": "You could fit two Earths across it, side by side.",
-   "dosya": "File:Saturn - July 24 2013 (48594309686).jpg",
-   "vurgu": "2 EARTHS"
+   "dosya": "File:PIA20513 - Basking in Light.jpg",
+   "vurgu": "2 EARTHS",
+   "mod": "kart"
   },
   {
    "soz": "Voyager caught the first glimpse in the early eighties.",
@@ -35,7 +35,7 @@
    "dosya": "File:Cassini Saturn Orbit Insertion.jpg"
   },
   {
-   "soz": "So it looked in infrared. And there it was.",
+   "soz": "So it looked in infrared. There it was.",
    "dosya": "File:PIA09188.jpg",
    "mod": "kart"
   },
@@ -44,21 +44,21 @@
    "dosya": "File:Saturn's Hex Color 2013.jpg"
   },
   {
-   "soz": "In the middle, a storm. Its eye is fifty times bigger than a hurricane's.",
+   "soz": "In the middle, a storm with an eye fifty times bigger than a hurricane's.",
    "dosya": "File:Saturn north polar vortex false color.jpg",
    "vurgu": "50x"
   },
   {
-   "soz": "In four years, the hexagon turned from blue to gold.",
+   "soz": "In four years, it turned from blue to gold.",
    "dosya": "File:PIA21049 Changing Colors in Saturn's North.jpg",
    "mod": "kart"
   },
   {
-   "soz": "Scientists can copy the shape in a spinning tank of water.",
+   "soz": "Scientists can copy the shape in a spinning water tank.",
    "dosya": "File:Saturn north polar hexagon 2012-11-27.jpg"
   },
   {
-   "soz": "But why only the north pole has one? Saturn is keeping that to itself.",
+   "soz": "But why only the north pole? Saturn is keeping that to itself.",
    "dosya": "File:Saturn's northern hemisphere (close-up).jpg"
   }
  ]
