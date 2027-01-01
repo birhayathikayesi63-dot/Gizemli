@@ -1,0 +1,577 @@
+{
+ "sure": 575.1194166666668,
+ "lufs": [
+  "I:         -14.6 LUFS"
+ ],
+ "sorun": [],
+ "boyut_mb": 241.3,
+ "bolumler": [
+  "0:00 The object nobody can explain",
+  "0:41 Exhibit A: the object",
+  "1:39 Suspect 1: the rangefinder",
+  "2:18 Suspect 2: the knitting tool",
+  "3:21 The other suspects",
+  "4:04 Exhibit B: the map",
+  "5:01 Exhibit C: what lay beside them",
+  "5:40 The Norton Disney discovery",
+  "6:36 Exhibit D: the shape of everything",
+  "7:36 Exhibit E: the grave",
+  "8:23 The verdict"
+ ],
+ "krediler": [
+  "02020 Hoard of Roman silver coins from Cichobórz.jpg - Gabinet Numizmatyczny D. Marciniak (CC BY 3.0) https://commons.wikimedia.org/wiki/File:02020_Hoard_of_Roman_silver_coins_from_Cichob%C3%B3rz.jpg",
+  "Archaeological excavation at Toro Site 02.jpg - Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Archaeological_excavation_at_Toro_Site_02.jpg",
+  "Archaeological excavation, Alvastra, Östergötland, Sweden.jpg - Berit Wallenberg (Public domain) https://commons.wikimedia.org/wiki/File:Archaeological_excavation,_Alvastra,_%C3%96sterg%C3%B6tland,_Sweden.jpg",
+  "Archaeological excavation, Nälsta, Uppland, Sweden.jpg - Berit Wallenberg (Public domain) https://commons.wikimedia.org/wiki/File:Archaeological_excavation,_N%C3%A4lsta,_Uppland,_Sweden.jpg",
+  "Bronze dodecahedron.jpg - Eamonn O'Mahony (CC0) https://commons.wikimedia.org/wiki/File:Bronze_dodecahedron.jpg",
+  "Candle flame closeup.jpg - domdomegg (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Candle_flame_closeup.jpg",
+  "Candle in the wind (269361602).jpg - Dhruvaraj S from India (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Candle_in_the_wind_(269361602).jpg",
+  "Cathédrale Saint-Pierre de Genève 2011-06-11.jpg - Thibaut120094 (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-Pierre_de_Gen%C3%A8ve_2011-06-11.jpg",
+  "Colosseum, Aug 22, 2021.jpg - D. Benjamin Miller (CC0) https://commons.wikimedia.org/wiki/File:Colosseum,_Aug_22,_2021.jpg",
+  "Dodecaedre Vienne 28072011.jpg - Vassil (CC0) https://commons.wikimedia.org/wiki/File:Dodecaedre_Vienne_28072011.jpg",
+  "Dodecaedron-X-37086-IMG 9257.jpeg - Rama (Public domain) https://commons.wikimedia.org/wiki/File:Dodecaedron-X-37086-IMG_9257.jpeg",
+  "Dodecaedron-X-37086-IMG 9258.JPG - Rama (Public domain) https://commons.wikimedia.org/wiki/File:Dodecaedron-X-37086-IMG_9258.JPG",
+  "Dodecaedron-X-37086-IMG 9259.JPG - Rama (Public domain) https://commons.wikimedia.org/wiki/File:Dodecaedron-X-37086-IMG_9259.JPG",
+  "Dodekaeder-Bad Canstatt148984.jpg - Wuselig (Public domain) https://commons.wikimedia.org/wiki/File:Dodekaeder-Bad_Canstatt148984.jpg",
+  "Dodécaèdre romain, IIe-IIIe siècle, Musée des Beaux-Arts et d'Archéologie de Besançon.jpg - Naddoddr (CC0) https://commons.wikimedia.org/wiki/File:Dod%C3%A9ca%C3%A8dre_romain,_IIe-IIIe_si%C3%A8cle,_Mus%C3%A9e_des_Beaux-Arts_et_d%27Arch%C3%A9ologie_de_Besan%C3%A7on.jpg",
+  "Fragment de dodécaèdre romain de Dalheim.jpg - Okapi071 (CC0) https://commons.wikimedia.org/wiki/File:Fragment_de_dod%C3%A9ca%C3%A8dre_romain_de_Dalheim.jpg",
+  "Gallic Empire.png - Joyfulmapper (CC0) https://commons.wikimedia.org/wiki/File:Gallic_Empire.png",
+  "Gallo-Roman Bronze Bust of Youth, 60-70 AD (10465650876).jpg - Gary Todd from Xinzheng, China (CC0) https://commons.wikimedia.org/wiki/File:Gallo-Roman_Bronze_Bust_of_Youth,_60-70_AD_(10465650876).jpg",
+  "Gallo-Roman Museum of Tongres (51232900192).jpg - TimeTravelRome (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Gallo-Roman_Museum_of_Tongres_(51232900192).jpg",
+  "Gallo-Roman Museum of Tongres (51232900392).jpg - TimeTravelRome (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Gallo-Roman_Museum_of_Tongres_(51232900392).jpg",
+  "Gallo-Roman Museum of Tongres (51232900477).jpg - TimeTravelRome (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Gallo-Roman_Museum_of_Tongres_(51232900477).jpg",
+  "Gallo-Roman Museum of Tongres (51233602956).jpg - TimeTravelRome (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Gallo-Roman_Museum_of_Tongres_(51233602956).jpg",
+  "Gallo-Roman Museum of Tongres (51233603186).jpg - TimeTravelRome (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Gallo-Roman_Museum_of_Tongres_(51233603186).jpg",
+  "Gallo-Roman Museum of Tongres (51233603951).jpg - TimeTravelRome (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Gallo-Roman_Museum_of_Tongres_(51233603951).jpg",
+  "Gallo-Roman Museum of Tongres (51233814998).jpg - TimeTravelRome (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Gallo-Roman_Museum_of_Tongres_(51233814998).jpg",
+  "Gloves, 19th century (CH 18606535).jpg - Unknown artistUnknown artist (Public domain) https://commons.wikimedia.org/wiki/File:Gloves,_19th_century_(CH_18606535).jpg",
+  "Grand dodecaèdre romain - Lyon.jpg - Romainbehar (CC0) https://commons.wikimedia.org/wiki/File:Grand_dodeca%C3%A8dre_romain_-_Lyon.jpg",
+  "Knitting (22899547265).jpg - freestocks.org from Olsztyn, Poland (CC0) https://commons.wikimedia.org/wiki/File:Knitting_(22899547265).jpg",
+  "KnittingMadonna.jpg - Master Bertram (Public domain) https://commons.wikimedia.org/wiki/File:KnittingMadonna.jpg",
+  "Lincolnshire-Morden-1695.jpg - Robert Morden (Public domain) https://commons.wikimedia.org/wiki/File:Lincolnshire-Morden-1695.jpg",
+  "Milky Way, Silverthorne (Unsplash).jpg - Nathan Anderson nathananderson (CC0) https://commons.wikimedia.org/wiki/File:Milky_Way,_Silverthorne_(Unsplash).jpg",
+  "Milky Way, Torrance Barrens (53904180625).jpg - Mustang Joe (CC0) https://commons.wikimedia.org/wiki/File:Milky_Way,_Torrance_Barrens_(53904180625).jpg",
+  "Much Hadham Galllo-Roman dodecahedron.jpg - Unknown authorUnknown author (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Much_Hadham_Galllo-Roman_dodecahedron.jpg",
+  "Norton Disney, Lincs, St Peter's church (24283915932).jpg - Jules & Jenny from Lincoln, UK (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Norton_Disney,_Lincs,_St_Peter%27s_church_(24283915932).jpg",
+  "Pentagon-dodecaëder in brons, 150 tot 400 NC, vindplaats- Tongeren, Leopoldwal, 1939, collectie Gallo-Romeins Museum Tongeren, 4002.jpg - Unknown (Public domain) https://commons.wikimedia.org/wiki/File:Pentagon-dodeca%C3%ABder_in_brons,_150_tot_400_NC,_vindplaats-_Tongeren,_Leopoldwal,_1939,_collectie_Gallo-Romeins_Museum_Tongeren,_4002.jpg",
+  "Plato's Academy mosaic from Pompeii.jpg - Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Plato%27s_Academy_mosaic_from_Pompeii.jpg",
+  "Porta Nigra (Trier) 04.jpg - Immanuel Giel (CC0) https://commons.wikimedia.org/wiki/File:Porta_Nigra_(Trier)_04.jpg",
+  "Postumus aureus Cologne 7,40 g.jpg - Unknown authorUnknown author (Public domain) https://commons.wikimedia.org/wiki/File:Postumus_aureus_Cologne_7,40_g.jpg",
+  "Roman Britain Stone Coffin.jpg - Gary Todd (CC0) https://commons.wikimedia.org/wiki/File:Roman_Britain_Stone_Coffin.jpg",
+  "Roman Empire 180 CE.png - Doll91939 (CC0) https://commons.wikimedia.org/wiki/File:Roman_Empire_180_CE.png",
+  "Roman Forum, Panorama (45485038075).jpg - Sonse (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Roman_Forum,_Panorama_(45485038075).jpg",
+  "Roman Papyrus Scroll Fragment of the Odyssey, Egypt, 100-1 BC (10455069624).jpg - Gary Todd from Xinzheng, China (CC0) https://commons.wikimedia.org/wiki/File:Roman_Papyrus_Scroll_Fragment_of_the_Odyssey,_Egypt,_100-1_BC_(10455069624).jpg",
+  "Roman bronze & iron key.jpg - kitmasterbloke (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Roman_bronze_%26_iron_key.jpg",
+  "Roman dodecahedra (Lyon, Mus Gall-Rom).jpg - Mark Landon (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Roman_dodecahedra_(Lyon,_Mus_Gall-Rom).jpg",
+  "Roman gravestone, detail.jpg - Poliphilo (CC0) https://commons.wikimedia.org/wiki/File:Roman_gravestone,_detail.jpg",
+  "Roman soldiers at rest.jpg - Pablo Dodda (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Roman_soldiers_at_rest.jpg",
+  "Roman soldiers with marching packs 01.JPG - No machine-readable author provided. Gaius Cornelius assumed (based on copyright (Public domain) https://commons.wikimedia.org/wiki/File:Roman_soldiers_with_marching_packs_01.JPG",
+  "School of Athens Raphael detail 03.jpg - Raphael (Public domain) https://commons.wikimedia.org/wiki/File:School_of_Athens_Raphael_detail_03.jpg",
+  "Society of Antiquaries (5125739031).jpg - Tony Hisgett from Birmingham, UK (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Society_of_Antiquaries_(5125739031).jpg",
+  "Society of Antiquaries library 2024-06-20.jpg - Matt Brown (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Society_of_Antiquaries_library_2024-06-20.jpg",
+  "Society of Antiquaries, library.jpg - AndyScott (CC0) https://commons.wikimedia.org/wiki/File:Society_of_Antiquaries,_library.jpg",
+  "Sock MET DP245931.jpg - Unknown (CC0) https://commons.wikimedia.org/wiki/File:Sock_MET_DP245931.jpg",
+  "Starry, Starry Night (potw2214a).jpg - ESO/M. Zamani (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Starry,_Starry_Night_(potw2214a).jpg",
+  "Theodolite, Europe, c. 1750, brass, wood, glass - Bennington Museum - Bennington, VT - DSC09158.JPG - Daderot (Public domain) https://commons.wikimedia.org/wiki/File:Theodolite,_Europe,_c._1750,_brass,_wood,_glass_-_Bennington_Museum_-_Bennington,_VT_-_DSC09158.JPG",
+  "Timaeus stephanus pages 32 33.jpg - Henri Estienne (Public domain) https://commons.wikimedia.org/wiki/File:Timaeus_stephanus_pages_32_33.jpg",
+  "Timaeus trans calcidius med manuscript.jpg - Calcidius (Public domain) https://commons.wikimedia.org/wiki/File:Timaeus_trans_calcidius_med_manuscript.jpg",
+  "Trier Porta Nigra BW 1.JPG - Berthold Werner (Public domain) https://commons.wikimedia.org/wiki/File:Trier_Porta_Nigra_BW_1.JPG"
+ ],
+ "sahneler": [
+  {
+   "no": 1,
+   "bas": 0,
+   "soz": "This object has been found more than a hundred and thirty times."
+  },
+  {
+   "no": 2,
+   "bas": 4.61,
+   "soz": "It was made in Roman times, in bronze, by someone with real skill."
+  },
+  {
+   "no": 3,
+   "bas": 9.55,
+   "soz": "And in almost three hundred years of trying, nobody has been able to say what it is."
+  },
+  {
+   "no": 4,
+   "bas": 14.87,
+   "soz": "No Roman writer mentions it. No Roman picture shows it."
+  },
+  {
+   "no": 5,
+   "bas": 19.15,
+   "soz": "There are around fifty published theories. And most of them fall apart the moment you look at the evidence."
+  },
+  {
+   "no": 6,
+   "bas": 25.53,
+   "soz": "So let's do that. We'll treat it like a cold case. Examine the object, rule out the suspects, and follow the clues in the ground."
+  },
+  {
+   "no": 7,
+   "bas": 33.97,
+   "soz": "And near the end, we'll reach one detail, from a grave, that may mean we've only ever been looking at half of it."
+  },
+  {
+   "no": 8,
+   "bas": 41.28,
+   "soz": "Exhibit A. The object."
+  },
+  {
+   "no": 9,
+   "bas": 43.77,
+   "soz": "The case opens in seventeen thirty-nine."
+  },
+  {
+   "no": 10,
+   "bas": 47.24,
+   "soz": "A strange bronze thing, reportedly found in a field in Hertfordshire, is shown to the Society of Antiquaries in London."
+  },
+  {
+   "no": 11,
+   "bas": 55.54,
+   "soz": "It's the first one on record. And the puzzle has been open ever since."
+  },
+  {
+   "no": 12,
+   "bas": 60.61,
+   "soz": "Here's the shape. Twelve flat faces, each one a pentagon."
+  },
+  {
+   "no": 13,
+   "bas": 64.82,
+   "soz": "Every face has a round hole. Every corner has a small knob. And inside, it's hollow."
+  },
+  {
+   "no": 14,
+   "bas": 70.73,
+   "soz": "Now, the first odd thing. The holes are usually different sizes."
+  },
+  {
+   "no": 15,
+   "bas": 75.02,
+   "soz": "And the second odd thing. The objects don't match each other, either."
+  },
+  {
+   "no": 16,
+   "bas": 79.38,
+   "soz": "Some are about four centimetres across. Others are closer to ten. The lightest weighs thirty-five grams. The heaviest, around a kilo."
+  },
+  {
+   "no": 17,
+   "bas": 88.46,
+   "soz": "There are no numbers on them. No letters. No instructions."
+  },
+  {
+   "no": 18,
+   "bas": 92.52,
+   "soz": "And most of them show little or no sign of wear."
+  },
+  {
+   "no": 19,
+   "bas": 96.0,
+   "soz": "Remember that last one. It's going to matter."
+  },
+  {
+   "no": 20,
+   "bas": 99.64,
+   "soz": "Suspect number one. A measuring instrument."
+  },
+  {
+   "no": 21,
+   "bas": 103.19,
+   "soz": "In the nineteen fifties, a researcher had a clever idea. Look through two opposite holes at something whose size you know, and you could work out how far away it is."
+  },
+  {
+   "no": 22,
+   "bas": 113.62,
+   "soz": "An army could use that. So could a surveyor."
+  },
+  {
+   "no": 23,
+   "bas": 116.74,
+   "soz": "And the geometry is real. But an instrument needs a scale, and there isn't one."
+  },
+  {
+   "no": 24,
+   "bas": 122.22,
+   "soz": "It also needs a standard. If every ruler in the empire was a different length, you wouldn't have rulers. You'd have sticks."
+  },
+  {
+   "no": 25,
+   "bas": 129.8,
+   "soz": "A detailed study in nineteen seventy rejected the idea. A review in twenty twenty-five agreed."
+  },
+  {
+   "no": 26,
+   "bas": 136.91,
+   "soz": "Cross it off."
+  },
+  {
+   "no": 27,
+   "bas": 138.97,
+   "soz": "Suspect number two is the internet's favourite."
+  },
+  {
+   "no": 28,
+   "bas": 142.48,
+   "soz": "Wrap yarn around the knobs, pull it through a hole, and you can make the finger of a glove. People have done it, on camera, with modern copies."
+  },
+  {
+   "no": 29,
+   "bas": 151.28,
+   "soz": "It's so convincing that plenty of people think the case is closed."
+  },
+  {
+   "no": 30,
+   "bas": 155.8,
+   "soz": "There's just one problem. Actually, there are three."
+  },
+  {
+   "no": 31,
+   "bas": 159.51,
+   "soz": "First, the timeline. The oldest true knitting we know of comes from Egypt, from around the eleventh century."
+  },
+  {
+   "no": 32,
+   "bas": 166.44,
+   "soz": "That's more than six hundred years after the last of these objects was in use."
+  },
+  {
+   "no": 33,
+   "bas": 171.83,
+   "soz": "Second, the holes. On a knitting frame, the size of the tube comes from the knobs, not from the hole. So why make every hole different?"
+  },
+  {
+   "no": 34,
+   "bas": 180.41,
+   "soz": "And third, there's a cousin. Another Roman bronze, with knobs on its corners. But this one has twenty sides, and only two of them have holes."
+  },
+  {
+   "no": 35,
+   "bas": 189.58,
+   "soz": "Whatever that one did, it wasn't making gloves."
+  },
+  {
+   "no": 36,
+   "bas": 192.78,
+   "soz": "Proving that a thing can do a job isn't proving that it did. You can hammer a nail with a shoe."
+  },
+  {
+   "no": 37,
+   "bas": 199.08,
+   "soz": "Cross it off."
+  },
+  {
+   "no": 38,
+   "bas": 201.04,
+   "soz": "The next suspects go quickly. A candle holder? One example, dug up in eighteen ninety-two, was said to have traces of yellow wax inside."
+  },
+  {
+   "no": 39,
+   "bas": 210.69,
+   "soz": "But that's one, out of more than a hundred and thirty. And modern researchers warn that the old report may not be reliable."
+  },
+  {
+   "no": 40,
+   "bas": 218.77,
+   "soz": "A weapon? They're too light."
+  },
+  {
+   "no": 41,
+   "bas": 220.87,
+   "soz": "A die, for games? Dice don't have knobs on the corners. And with uneven holes, it wouldn't roll fairly."
+  },
+  {
+   "no": 42,
+   "bas": 227.75,
+   "soz": "A toy? That's a lot of difficult, expensive metalwork to hand to a child."
+  },
+  {
+   "no": 43,
+   "bas": 232.99,
+   "soz": "None of these is impossible. But none of them has the evidence."
+  },
+  {
+   "no": 44,
+   "bas": 237.71,
+   "soz": "So maybe we've been asking the wrong question. Instead of asking what it could do, let's ask where it was found."
+  },
+  {
+   "no": 45,
+   "bas": 244.88,
+   "soz": "Exhibit B. The map."
+  },
+  {
+   "no": 46,
+   "bas": 247.21,
+   "soz": "The Roman Empire ran from Britain all the way to Egypt."
+  },
+  {
+   "no": 47,
+   "bas": 251.61,
+   "soz": "So you'd expect a Roman object to turn up in Rome."
+  },
+  {
+   "no": 48,
+   "bas": 255.26,
+   "soz": "These don't. Not one has been found in Italy. None in Spain. None in Africa."
+  },
+  {
+   "no": 49,
+   "bas": 261.3,
+   "soz": "Almost all of them come from the north-west. France, Germany, Belgium, Britain, and their neighbours."
+  },
+  {
+   "no": 50,
+   "bas": 267.91,
+   "soz": "And around ninety percent come from land that once belonged to a breakaway state, called the Gallic Empire."
+  },
+  {
+   "no": 51,
+   "bas": 274.96,
+   "soz": "In the year two sixty, a commander named Postumus broke away from Rome, and ruled the north-west himself."
+  },
+  {
+   "no": 52,
+   "bas": 282.25,
+   "soz": "His empire lasted just fourteen years. The objects are older than that, and they outlived it. So he didn't invent them."
+  },
+  {
+   "no": 53,
+   "bas": 290.08,
+   "soz": "But the map is telling us something. This was never really a Roman thing. It was local."
+  },
+  {
+   "no": 54,
+   "bas": 295.87,
+   "soz": "It belonged to the north. To lands that were Celtic, long before they were Roman."
+  },
+  {
+   "no": 55,
+   "bas": 301.65,
+   "soz": "Exhibit C. The ground."
+  },
+  {
+   "no": 56,
+   "bas": 304.03,
+   "soz": "So what was lying around them when they were buried?"
+  },
+  {
+   "no": 57,
+   "bas": 307.4,
+   "soz": "More than half come from towns and settlements. Others come from army camps."
+  },
+  {
+   "no": 58,
+   "bas": 312.78,
+   "soz": "But look at the small numbers. Sacred places. Graves. Buried treasure. Several of those are places where people left things on purpose."
+  },
+  {
+   "no": 59,
+   "bas": 321.75,
+   "soz": "Somebody thought this thing was worth burying with money."
+  },
+  {
+   "no": 60,
+   "bas": 325.29,
+   "soz": "In Paris, one was found about a metre from the bronze statuette of a goddess."
+  },
+  {
+   "no": 61,
+   "bas": 330.86,
+   "soz": "In Germany, one turned up near the sacrificial shafts of a place of worship."
+  },
+  {
+   "no": 62,
+   "bas": 336.23,
+   "soz": "And then, in twenty twenty-three, the case got a fresh witness."
+  },
+  {
+   "no": 63,
+   "bas": 340.85,
+   "soz": "A village in eastern England, with the wonderful name of Norton Disney. Volunteers are digging in a field nearby."
+  },
+  {
+   "no": 64,
+   "bas": 348.83,
+   "soz": "It's the second to last day of the dig."
+  },
+  {
+   "no": 65,
+   "bas": 351.63,
+   "soz": "And out of the ground comes a complete one. About eight centimetres wide. No breaks. No damage. No sign of wear at all."
+  },
+  {
+   "no": 66,
+   "bas": 360.08,
+   "soz": "It was lying in an old quarry pit, with broken pottery and building rubble. Recorded exactly where it lay, which is rare."
+  },
+  {
+   "no": 67,
+   "bas": 368.25,
+   "soz": "The team's working theory is religion. A small figure of a horse-riding god had already been found close by, in nineteen eighty-nine."
+  },
+  {
+   "no": 68,
+   "bas": 377.54,
+   "soz": "But they're careful. They say more investigation is needed."
+  },
+  {
+   "no": 69,
+   "bas": 381.59,
+   "soz": "Now go back to the detail I asked you to remember. No wear."
+  },
+  {
+   "no": 70,
+   "bas": 385.9,
+   "soz": "A tool you use every day gets scratched. It gets polished by hands. Most of these didn't."
+  },
+  {
+   "no": 71,
+   "bas": 391.84,
+   "soz": "So whatever it was for, it probably wasn't hard, daily work."
+  },
+  {
+   "no": 72,
+   "bas": 396.72,
+   "soz": "Exhibit D. The shape itself."
+  },
+  {
+   "no": 73,
+   "bas": 399.5,
+   "soz": "Around three sixty B C, the Greek philosopher Plato wrote about how the world was built."
+  },
+  {
+   "no": 74,
+   "bas": 405.83,
+   "soz": "He matched four shapes to four elements. Fire, air, water, and earth. And then he came to a fifth."
+  },
+  {
+   "no": 75,
+   "bas": 412.62,
+   "soz": "A fifth construction, he wrote, which the God used for the universe."
+  },
+  {
+   "no": 76,
+   "bas": 417.68,
+   "soz": "That fifth shape is traditionally this one. Twelve pentagons. In Plato's story, it's the shape of everything."
+  },
+  {
+   "no": 77,
+   "bas": 425.05,
+   "soz": "And this wasn't lost wisdom. His book had been translated into Latin long before the first of these bronzes was made."
+  },
+  {
+   "no": 78,
+   "bas": 432.85,
+   "soz": "It gets better. In Geneva, in nineteen eighty-two, archaeologists working at the cathedral found another twelve-sided object."
+  },
+  {
+   "no": 79,
+   "bas": 441.35,
+   "soz": "This one is solid, with no holes. But it has writing. One name on every face."
+  },
+  {
+   "no": 80,
+   "bas": 447.04,
+   "soz": "They're the twelve signs of the zodiac."
+  },
+  {
+   "no": 81,
+   "bas": 450.11,
+   "soz": "So in this same corner of the world, somebody really did connect this shape with the sky."
+  },
+  {
+   "no": 82,
+   "bas": 456.48,
+   "soz": "Which brings us to the grave I promised you."
+  },
+  {
+   "no": 83,
+   "bas": 459.77,
+   "soz": "Gellep, in Germany. Around the year three fifty, a wealthy woman is buried."
+  },
+  {
+   "no": 84,
+   "bas": 465.12,
+   "soz": "In her grave lies one of these. And right next to it, a piece of worked bone, about fifteen centimetres long."
+  },
+  {
+   "no": 85,
+   "bas": 472.5,
+   "soz": "Now, two of the holes on these objects are often bigger and rougher than the rest. Most researchers think they're left over from the casting."
+  },
+  {
+   "no": 86,
+   "bas": 481.46,
+   "soz": "But watch what happens if you slide a rod through them."
+  },
+  {
+   "no": 87,
+   "bas": 485.58,
+   "soz": "It becomes a head, on a handle. Something you could hold up, in front of other people."
+  },
+  {
+   "no": 88,
+   "bas": 490.93,
+   "soz": "Less like a tool. More like a sceptre."
+  },
+  {
+   "no": 89,
+   "bas": 493.88,
+   "soz": "It's only a possibility. But if it's right, then for almost three centuries, we've been staring at half of it. The other half is simply gone."
+  },
+  {
+   "no": 90,
+   "bas": 503.68,
+   "soz": "So, is the case closed?"
+  },
+  {
+   "no": 91,
+   "bas": 505.87,
+   "soz": "No. And I won't pretend that it is."
+  },
+  {
+   "no": 92,
+   "bas": 508.38,
+   "soz": "In twenty twenty-five, two researchers published a detailed new theory. That these were sacred objects, shaped like Plato's universe, and used to seek answers from the gods."
+  },
+  {
+   "no": 93,
+   "bas": 519.8,
+   "soz": "It fits the map. It fits the sacred places. It fits the clean, unworn metal."
+  },
+  {
+   "no": 94,
+   "bas": 525.57,
+   "soz": "But it still isn't proven. And the researchers themselves don't claim that it is."
+  },
+  {
+   "no": 95,
+   "bas": 530.84,
+   "soz": "So here's what we can say. It was hard to make. It was local. It was rarely worn. And sometimes, it was buried with care."
+  },
+  {
+   "no": 96,
+   "bas": 539.02,
+   "soz": "And somewhere under a field in France, or Germany, or England, there's probably another one. Maybe still on its handle."
+  },
+  {
+   "no": 97,
+   "bas": 546.79,
+   "soz": "That's the one that could end the argument."
+  },
+  {
+   "no": 98,
+   "bas": 549.88,
+   "soz": "Until then, I want your verdict. Sacred object? Tool? Or something nobody has thought of yet? Tell me in the comments."
+  },
+  {
+   "no": 99,
+   "bas": 557.45,
+   "soz": "This is Still Unknown. If you like your mysteries with the evidence left in, subscribe. The next case is waiting."
+  }
+ ]
+}
