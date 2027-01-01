@@ -12,9 +12,10 @@
   "url": "https://www.youtube.com/watch?v=lbHWSF_86Zg"
  },
  "004-voynich": {
-  "durum": "planlandi",
+  "durum": "yayinda",
   "slot": "2027-01-01T19:00:00Z",
-  "post_id": "6b36b3ae735a777d0bc56011"
+  "post_id": "6b36b3ae735a777d0bc56011",
+  "url": "https://www.youtube.com/watch?v=eS5nsACRLck"
  },
  "005-sailing-stones": {
   "durum": "planlandi",
@@ -25,5 +26,10 @@
   "durum": "planlandi",
   "slot": "2027-01-02T15:00:00Z",
   "post_id": "6b37e6fa37023fef80edec56"
+ },
+ "007-pyramid-void": {
+  "durum": "planlandi",
+  "slot": "2027-01-02T19:00:00Z",
+  "post_id": "6b381f7e0b4cea6a9bbbd59b"
  }
 }
