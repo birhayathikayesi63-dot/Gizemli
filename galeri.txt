@@ -1,10 +1,10 @@
-ilk:Flamingo chick
-ilk:Baby flamingo
-ilk:Flamingo baby
-ilk:Juvenile flamingo
-ilk:Young flamingo
-ilk:Flamingo with chick
-ilk:Phoenicopterus roseus
-ilk:Phoenicopterus ruber
-ilk:Flamingo feeding
-ilk:Phoeniconaias minor
+kategori:Category:Octopus vulgaris
+kategori:Category:Octopus cyanea
+kategori:Category:Octopoda
+kategori:Category:Enteroctopus dofleini
+ilk:Octopus
+ilk:Common octopus
+ilk:Octopus vulgaris
+ilk:Giant Pacific octopus
+ilk:Octopus swimming
+ilk:Day octopus
