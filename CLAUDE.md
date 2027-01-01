@@ -23,6 +23,11 @@ Sahibi Türkçe konuşur, telefondan bağlanır; ona kısa ve sade Türkçe yaz.
 - Gerçek kişileri kötüleyen, güncel siyaset, sağlık tavsiyesi, vahşet, komplo teorisi yok.
 - Kalite yetişmiyorsa az video yayınla; doldurmak için zayıf video onaylama.
 
+## Seri videolar (sahibinin isteği, 2 Ocak 2027)
+- Haftada 1-2 konuyu iki bölümlük yap: 1. bölüm gerçek bir soruyla biter ve ikinci bölümü söyler, 2. bölüm art arda yayın sırasında ya da ertesi gün çıkar ve sorulan soruyu gerçekten cevaplar.
+- Her iki bölüm tek başına da anlamlı olsun. İkinci bölüm hazır ve onaylı olmadan birinci bölümü onaylama; söz verilip gelmeyen devam olmasın.
+- Diğer videolar tek bölümlük kalır. Her videoya "devamı yarın" yazma.
+
 ## İçerik alanları
 `baslik` (en çok 100 karakter), `aciklama`, `etiketler`, `kaynaklar`, isteğe bağlı `ses`, `hiz`, `yapay_gorsel`, `kapanis` (son ekrandaki kısa yazı, her videoda farklı); `sahneler`: `soz`, `ara` (İngilizce kısa fotoğraf araması), isteğe bağlı `dosya`, `vurgu` (üstte büyük yazı), `mod` (`tam`, `genis` = yatay fotoğraf büyük, `kart` = fotoğrafın tamamı, yalnızca şema ve karşılaştırma için), `odak` (konunun yatay yeri, 0 sol, 1 sağ), `bosluk`.
 Rakamları `soz` içinde yazıyla yaz ("nineteen oh eight" gibi okunuş gerekiyorsa).
