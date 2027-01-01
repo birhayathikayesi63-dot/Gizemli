@@ -40,14 +40,17 @@
      "#3c96ff"
     ]
    ],
-   "bosluk": 1.0
+   "bosluk": 1.1
   },
   {
    "soz": "Doğru cevap, mavi!",
    "dosya": "File:Octopus vulgaris - Raffaele Maiorano - 157304261.jpeg",
    "mod": "tam",
-   "vurgu": "MAVİ!",
-   "bosluk": 0.06
+   "bosluk": 0.06,
+   "parla": [
+    "MAVİ!",
+    "mavi"
+   ]
   },
   {
    "soz": "Ama mavi kan, oksijeni bizim kanımız kadar kolay taşıyamaz.",
@@ -81,7 +84,7 @@
    ],
    "kalp": 1,
    "dur": true,
-   "bosluk": 0.06
+   "bosluk": 0.55
   },
   {
    "soz": "Ahtapot da çabuk yorulur. O yüzden, yüzmek yerine yürümeyi sever!",
@@ -95,5 +98,6 @@
    "mod": "kart",
    "bosluk": 0.06
   }
- ]
+ ],
+ "okuma": "002-ahtapot.wav"
 }

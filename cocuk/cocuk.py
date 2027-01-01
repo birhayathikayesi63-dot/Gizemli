@@ -215,10 +215,13 @@ def kare(haz, p, i):
         f = _eski_kare(haz, p, i)
         if i in IKINCI: f = donusum(f, i, p)
     if SAHNE[i].get("parla"):  # büyük yazı, kelime söylenince çıkar (cevap önceden görünmesin)
-        ad, kok = SAHNE[i]["parla"]; q = (p - soyle_an(i, kok)) * (bit - bas)
-        if q > 0: u.vurgu_ciz(f, ad, q)
+        ad, kok, y = (SAHNE[i]["parla"] + [330])[:3]; q = (p - soyle_an(i, kok)) * (bit - bas)
+        if q > 0:
+            d = ImageDraw.Draw(f); boy = int(150 * (1 + .3 * math.exp(-q * 9) * math.cos(q * 22)))
+            while d.textlength(ad, font=u.yazi(boy)) > 940: boy -= 6
+            d.text((u.W / 2, y), ad, font=u.yazi(boy), fill=u.SARI, stroke_width=12, stroke_fill=LACI, anchor="mm")
     if SAHNE[i].get("kalp"):
-        kalpler(f, SAHNE[i]["kalp"], t, min(1, max(0, (p - .72) / .1)) if SAHNE[i].get("dur") else 0)
+        kalpler(f, SAHNE[i]["kalp"], t, min(1, max(0, (p - soyle_an(i, "durur")) * (bit - bas) / .35)) if SAHNE[i].get("dur") else 0)
     j = int((t - ses) * u.FPS); a = int(AGIZ[i][j]) if 0 <= j < len(AGIZ[i]) else 0
     q = (t - bas) / .45; zip_ = 62 * math.sin(math.pi * q) if q < 1 and i else 0  # her sahnede sevinçle zıplar
     k = KAR[(a, t % 3.4 < .14)].rotate(4 * math.sin(t * 2.6) + zip_ / 9, resample=Image.BICUBIC)

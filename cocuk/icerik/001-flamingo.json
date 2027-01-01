@@ -69,9 +69,10 @@
    "bosluk": 0.06,
    "parla": [
     "2-3 YIL",
-    "iki"
+    "iki",
+    200
    ],
-   "odak": 0.38
+   "odak": 0.47
   },
   {
    "soz": "Peki, bu yemekleri hiç yemezse ne olur? Rengi yeniden solar!",
@@ -87,5 +88,5 @@
    "bosluk": 0.06
   }
  ],
- "okuma": "ses-3-Sadachbia.wav"
+ "okuma": "001-flamingo.wav"
 }

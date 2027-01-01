@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        video: [001-flamingo-ses2, 001-flamingo-ses3]
+        video: [001-flamingo, 002-ahtapot]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -20,8 +20,12 @@ jobs:
           python-version: "3.11"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q faster-whisper scipy pillow numpy requests
+      - run: python cocuk/ses_sec.py ${{ matrix.video }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: python cocuk/cocuk.py ${{ matrix.video }}
       - run: |
           for f in $(git ls-files "cocuk/cikti/${{ matrix.video }}-*.mp4"); do git rm -q --cached "$f"; done
+          git add cocuk/ornek
           git add -f $(ls -t cocuk/cikti/${{ matrix.video }}-*.mp4 | head -1)
           python -c "import sys; sys.path.insert(0,'.'); import kaydet; kaydet.kimlik(); kaydet.dala_yaz(['cocuk/kontrol'], 'Cocuk denemesi: ${{ matrix.video }}')"

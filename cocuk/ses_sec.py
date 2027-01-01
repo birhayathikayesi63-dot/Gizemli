@@ -1,6 +1,6 @@
-"""Aynı metni üç ayrı Google (Gemini) sesiyle, masal anlatır gibi okutur: cocuk/ornek/ses-N-ad.wav
-Ücretsiz katman günde yaklaşık 10 istek verdiği için bütün metin tek istekte okunur."""
-import base64, json, os, pathlib, time, urllib.error, urllib.request
+"""Kanalın sesi: Google (Gemini) Puck. Videonun metnini tek parça okutur: cocuk/ornek/SLUG.wav
+Ses varsa yeniden okutmaz. Metin değişirse wav dosyasını sil."""
+import base64, json, os, pathlib, sys, urllib.error, urllib.request
 ANAHTAR = os.environ.get("GEMINI_API_KEY", "").strip()
 STIL = "adorable, childlike cartoon friend with a slight playful lisp, giggly, full of wonder, lively sing-song intonation, never flat"
 
@@ -20,11 +20,8 @@ def oku(metin, ses, stil=STIL):
 
 
 if __name__ == "__main__":
-    if not ANAHTAR:
-        print("::notice::GEMINI_API_KEY henüz eklenmemiş.")
-    else:
-        ic = json.loads(pathlib.Path("cocuk/icerik/001-flamingo.json").read_text(encoding="utf-8"))
-        metin = " ".join(s["soz"] for s in ic["sahneler"])
-        k = pathlib.Path("cocuk/ornek"); k.mkdir(exist_ok=True)
-        for n, ses in enumerate(("Leda", "Puck", "Sadachbia"), 1):
-            (k / f"ses-{n}-{ses}.wav").write_bytes(oku(metin, ses)); print("tamam", ses); time.sleep(25)
+    ic = json.loads(pathlib.Path(f"cocuk/icerik/{sys.argv[1]}.json").read_text(encoding="utf-8"))
+    yol = pathlib.Path("cocuk/ornek") / ic["okuma"]
+    if not yol.exists():
+        assert ANAHTAR, "GEMINI_API_KEY eksik"
+        yol.parent.mkdir(exist_ok=True); yol.write_bytes(oku(" ".join(s["soz"] for s in ic["sahneler"]), "Puck")); print("okundu", yol)
