@@ -1,8 +1,8 @@
 {
- "ozet": "f3e7dcc43b",
- "video": "007-pyramid-void-f3e7dcc43b.mp4",
- "sure": 39.7,
- "lufs": -16.0,
+ "ozet": "2f5c46ca6e",
+ "video": "007-pyramid-void-2f5c46ca6e.mp4",
+ "sure": 36.7,
+ "lufs": -15.9,
  "ses": "aac",
  "kunye": [
   {
@@ -28,7 +28,7 @@
   {
    "sahne": 3,
    "soz": "Nobody drilled to find it. They used particles from space.",
-   "bas": 7.78,
+   "bas": 7.77,
    "dosya": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (47902754851).jpg",
    "lisans_ad": "CC0",
    "yazar": "Warren LeMay from Chicago, IL, United States",
@@ -37,8 +37,8 @@
   },
   {
    "sahne": 4,
-   "soz": "Muons rain down through solid stone. Where there's a gap, more get through.",
-   "bas": 11.77,
+   "soz": "Muons pass through solid stone. Where there's a gap, more get through.",
+   "bas": 11.76,
    "dosya": "File:Great Pyramid of Giza.JPG",
    "lisans_ad": "Public domain",
    "yazar": "Kamelot",
@@ -48,7 +48,7 @@
   {
    "sahne": 5,
    "soz": "So scientists put detectors inside, and counted.",
-   "bas": 16.47,
+   "bas": 15.98,
    "dosya": "File:Detectors installed in the DC and in the MC.png",
    "lisans_ad": "CC BY 4.0",
    "yazar": "Sébastien Procureur, Kunihiro Morishima, Mitsuaki Kuno, Yuta Manabe, Nobuko Kita",
@@ -58,7 +58,7 @@
   {
    "sahne": 6,
    "soz": "The same trick exposed a smaller corridor behind the old entrance.",
-   "bas": 19.7,
+   "bas": 19.22,
    "dosya": "File:Giseh 51.jpg",
    "lisans_ad": "CC BY 3.0",
    "yazar": "Olaf Tausch",
@@ -68,7 +68,7 @@
   {
    "sahne": 7,
    "soz": "In twenty twenty-three, a tiny camera slipped in. It looked empty.",
-   "bas": 24.2,
+   "bas": 23.71,
    "dosya": "File:Entrée-grande-pyramide.jpg",
    "lisans_ad": "Public domain",
    "yazar": "Jon Bodsworth",
@@ -77,8 +77,8 @@
   },
   {
    "sahne": 8,
-   "soz": "But the big one? No camera has reached it. A ramp? A chamber? There's no proof of either.",
-   "bas": 28.46,
+   "soz": "No camera has reached the big one. A ramp? A chamber? Nobody knows.",
+   "bas": 27.98,
    "dosya": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (40936205113).jpg",
    "lisans_ad": "CC0",
    "yazar": "Warren LeMay from Chicago, IL, United States",
@@ -87,12 +87,12 @@
   },
   {
    "sahne": 9,
-   "soz": "Now a team is scanning it with sound, without moving a single stone.",
-   "bas": 33.62,
-   "dosya": "File:Khufu, Khafre, Menkaure (30940763388).jpg",
+   "soz": "Now a team is scanning it with sound.",
+   "bas": 32.67,
+   "dosya": "File:Cheops Pyramid (4314345022).jpg",
    "lisans_ad": "CC BY 2.0",
-   "yazar": "Vincent Brown",
-   "sayfa": "https://commons.wikimedia.org/wiki/File:Khufu,_Khafre,_Menkaure_(30940763388).jpg",
+   "yazar": "Jocelyn Erskine-Kellie from London, UK",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Cheops_Pyramid_(4314345022).jpg",
    "adaylar": []
   }
  ]
