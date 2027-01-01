@@ -1,33 +1,48 @@
-ilk:Racetrack-Playa
-ilk:Moving rock
-ilk:Sailing Stones
-ilk:Sailing stones
-ilk:Sliding rock
-ilk:Sliding stone
-ilk:Runningrock
-ilk:Racetrackplaya
-ilk:Racetrack playa
-ilk:Racetrack Playa in Death Valley
-kategori:Category:Moving rocks
-kategori:Category:Sailing stones of Racetrack Playa
-kategori:Category:Racetrack Playa moving rocks
-ilk:Death Valley moving
-ilk:The Racetrack
-ilk:Voyager spacecraft
-ilk:Voyager Saturn
-ilk:Saturn (planet)
-ilk:Cassini spacecraft
-ilk:Saturn south pol
-kategori:Category:Interior of the Pyramid of Khufu
-kategori:Category:Grand Gallery (Pyramid of Khufu)
-kategori:Category:Entrance of the Great Pyramid of Giza
-kategori:Category:Interior of the Great Pyramid
-kategori:Category:Grand Gallery of Khufu's Pyramid
-ilk:Great Pyramid
-ilk:Pyramid of Khufu
-ilk:Pyramid of Cheops
-ilk:Inside the Great Pyramid
-ilk:Khufu
-ilk:Cheops
-ilk:King's Chamber
-ilk:Brooklyn Museum Great Pyramid
+kategori:Category:Roman dodecahedra
+kategori:Category:Gallo-Roman dodecahedra
+kategori:Category:Roman dodecahedron
+kategori:Category:Roman dodecahedra in Germany
+kategori:Category:Roman dodecahedra in France
+ilk:Roman dodecahedr
+ilk:Dodecahedron
+ilk:Dodekaeder
+ilk:Pentagondodekaeder
+ilk:Dodécaèdre
+ilk:Dodecaèdre
+ilk:Dodecaedr
+ilk:Römischer Dodekaeder
+ilk:Roman icosahedron
+ilk:Gallo-Roman
+ilk:Society of Antiquaries
+ilk:Norton Disney
+ilk:Roman coin hoard
+ilk:Roman surveyor
+ilk:Groma
+ilk:Nålebinding
+ilk:Nalbinding
+ilk:Roman candle
+ilk:Roman bronze
+ilk:Plato
+ilk:Timaeus
+ilk:Kepler solid
+ilk:Platonic solid
+ilk:Druid
+ilk:Roman dice
+ilk:Roman grave
+ilk:Óc Eo
+ilk:Oc Eo
+ilk:Lincoln Museum
+ilk:Saalburg
+ilk:Hadrian's Wall
+ilk:Roman Gaul
+ilk:Gallic Empire
+ilk:Roman road
+ilk:Lost wax
+ilk:Lost-wax
+ilk:Jublains
+ilk:Archaeological excavation
+ilk:Knitting glove
+ilk:Roman villa mosaic
+ilk:Coptic sock
+ilk:Roman zodiac
+ilk:Roman temple
