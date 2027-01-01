@@ -23,6 +23,11 @@ Sahibi Türkçe konuşur, telefondan bağlanır; ona kısa ve sade Türkçe yaz.
 - Gerçek kişileri kötüleyen, güncel siyaset, sağlık tavsiyesi, vahşet, komplo teorisi yok.
 - Kalite yetişmiyorsa az video yayınla; doldurmak için zayıf video onaylama.
 
+## Yayın saatleri (sahibinin isteği, 2 Ocak 2027)
+- Saatler sabittir: 15:00, 19:00, 23:00 UTC (New York 10:00, 14:00, 18:00 kış saati). Günlük işte değiştirme, boş saat bırakmamaya çalış.
+- Her pazartesi `durum.json` saatleri ile `rapor/trend.md` izlenmelerini karşılaştır: saat başına video sayısı ve ortanca izlenme. Yayını 48 saati doldurmamış videoları sayma. Sonucu "Öğrenilenler" bölümünde tek satır tut.
+- Saat başına en az 10 video olmadan sonuç çıkarma. Açık fark varsa yeni saati özet mesajında sahibine öner.
+
 ## Seri videolar (sahibinin isteği, 2 Ocak 2027)
 - Haftada 1-2 konuyu iki bölümlük yap: 1. bölüm gerçek bir soruyla biter ve ikinci bölümü söyler, 2. bölüm art arda yayın sırasında ya da ertesi gün çıkar ve sorulan soruyu gerçekten cevaplar.
 - Her iki bölüm tek başına da anlamlı olsun. İkinci bölüm hazır ve onaylı olmadan birinci bölümü onaylama; söz verilip gelmeyen devam olmasın.
