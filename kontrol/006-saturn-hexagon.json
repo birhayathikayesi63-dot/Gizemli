@@ -1,13 +1,13 @@
 {
- "ozet": "f7109ccd7b",
- "video": "006-saturn-hexagon-f7109ccd7b.mp4",
- "sure": 31.3,
+ "ozet": "96d63d72b2",
+ "video": "006-saturn-hexagon-96d63d72b2.mp4",
+ "sure": 30.0,
  "lufs": -16.1,
  "ses": "aac",
  "kunye": [
   {
    "sahne": 1,
-   "soz": "This is the north pole of Saturn. Yes, that is a hexagon.",
+   "soz": "This is Saturn's north pole. Yes, that's a hexagon.",
    "bas": 0,
    "dosya": "File:Saturn - July 24 2013 (48594309686).jpg",
    "lisans_ad": "CC BY 2.0",
@@ -17,8 +17,8 @@
   },
   {
    "sahne": 2,
-   "soz": "You could fit two Earths across it, side by side.",
-   "bas": 3.38,
+   "soz": "Two Earths would fit across it.",
+   "bas": 3.16,
    "dosya": "File:PIA20513 - Basking in Light.jpg",
    "lisans_ad": "Public domain",
    "yazar": "NASA/JPL-Caltech/Space Science Institute",
@@ -28,7 +28,7 @@
   {
    "sahne": 3,
    "soz": "Voyager caught the first glimpse in the early eighties.",
-   "bas": 6.08,
+   "bas": 4.7,
    "dosya": "File:Voyager spacecraft.jpg",
    "lisans_ad": "Public domain",
    "yazar": "NASA/JPL",
@@ -38,7 +38,7 @@
   {
    "sahne": 4,
    "soz": "When Cassini arrived, the pole was in winter darkness.",
-   "bas": 8.8,
+   "bas": 7.43,
    "dosya": "File:Cassini Saturn Orbit Insertion.jpg",
    "lisans_ad": "Public domain",
    "yazar": "NASA/JPL",
@@ -48,7 +48,7 @@
   {
    "sahne": 5,
    "soz": "So it looked in infrared. There it was.",
-   "bas": 11.89,
+   "bas": 10.51,
    "dosya": "File:PIA09188.jpg",
    "lisans_ad": "Public domain",
    "yazar": "NASA/JPL/University of Arizona",
@@ -58,7 +58,7 @@
   {
    "sahne": 6,
    "soz": "It's a jet stream, bent into six sides.",
-   "bas": 14.02,
+   "bas": 12.64,
    "dosya": "File:Saturn's Hex Color 2013.jpg",
    "lisans_ad": "Public domain",
    "yazar": "NASA/JPL-Caltech/Space Science Institute",
@@ -68,7 +68,7 @@
   {
    "sahne": 7,
    "soz": "In the middle, a storm with an eye fifty times bigger than a hurricane's.",
-   "bas": 16.35,
+   "bas": 14.98,
    "dosya": "File:Saturn north polar vortex false color.jpg",
    "lisans_ad": "Public domain",
    "yazar": "NASA/JPL-Caltech/SSI",
@@ -78,7 +78,7 @@
   {
    "sahne": 8,
    "soz": "In four years, it turned from blue to gold.",
-   "bas": 20.46,
+   "bas": 19.08,
    "dosya": "File:PIA21049 Changing Colors in Saturn's North.jpg",
    "lisans_ad": "Public domain",
    "yazar": "NASA/JPL-Caltech/Space Science Institute/Hampton University",
@@ -88,7 +88,7 @@
   {
    "sahne": 9,
    "soz": "Scientists can copy the shape in a spinning water tank.",
-   "bas": 22.83,
+   "bas": 21.45,
    "dosya": "File:Saturn north polar hexagon 2012-11-27.jpg",
    "lisans_ad": "Public domain",
    "yazar": "NASA / JPL-Caltech / Space Science Institute",
@@ -98,7 +98,7 @@
   {
    "sahne": 10,
    "soz": "But why only the north pole? Saturn is keeping that to itself.",
-   "bas": 25.76,
+   "bas": 24.38,
    "dosya": "File:Saturn's northern hemisphere (close-up).jpg",
    "lisans_ad": "Public domain",
    "yazar": "NASA/JPL-Caltech/SSI/Cornell",
