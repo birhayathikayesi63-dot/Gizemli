@@ -1,0 +1,831 @@
+{
+ "baslik": "Romans Made Over 100 of These. 300 Years Later, Nobody Knows Why.",
+ "aciklama": "Twelve faces. Twenty knobs. No writing. More than 130 of these Roman bronze objects have been found, and no ancient text explains a single one. In this video we treat the Roman dodecahedron like a cold case: we test the popular theories (rangefinder, knitting tool, candle holder), follow the map, and look at a grave in Germany that may mean we have only ever seen half of it.",
+ "etiketler": [
+  "roman dodecahedron",
+  "gallo-roman dodecahedron",
+  "ancient rome",
+  "roman mystery",
+  "archaeology",
+  "unsolved mysteries",
+  "history documentary",
+  "norton disney dodecahedron",
+  "plato timaeus"
+ ],
+ "kaynaklar": [
+  "Guggenberger & Leach (2025), The Antiquaries Journal: https://www.cambridge.org/core/product/1B73B7B58792CD3CC5C6D30028326B89/core-reader",
+  "Norton Disney History and Archaeology Group: https://nortondisneyhag.org/?page_id=2406",
+  "https://en.wikipedia.org/wiki/Roman_dodecahedron",
+  "https://www.smithsonianmag.com/smart-news/another-of-ancient-romes-mysterious-12-sided-objects-has-been-found-in-england-180983632/",
+  "https://nunc.ch/en/gallo-roman-dodecahedron-twelve-faces-zero-answers/",
+  "https://en.wikipedia.org/wiki/History_of_knitting"
+ ],
+ "ses": "bm_george",
+ "hiz": 1.0,
+ "son_ekran": 10,
+ "sahneler": [
+  {
+   "soz": "This object has been found more than a hundred and thirty times.",
+   "dosya": "Bronze dodecahedron.jpg",
+   "vurgu": "130+ FOUND",
+   "bolum": "The object nobody can explain"
+  },
+  {
+   "soz": "It was made in Roman times, in bronze, by someone with real skill.",
+   "dosya": "Dodekaeder-Bad Canstatt148984.jpg"
+  },
+  {
+   "soz": "And in almost three hundred years of trying, nobody has been able to say what it is.",
+   "dosya": "Dodecaedre Vienne 28072011.jpg",
+   "bosluk": 0.5
+  },
+  {
+   "soz": "No Roman writer mentions it. No Roman picture shows it.",
+   "dosya": "Roman Papyrus Scroll Fragment of the Odyssey, Egypt, 100-1 BC (10455069624).jpg",
+   "etiket": "Ancient papyrus scroll"
+  },
+  {
+   "soz": "There are around fifty published theories. And most of them fall apart the moment you look at the evidence.",
+   "tur": "yazi",
+   "ana": "50 THEORIES",
+   "alt": "0 proven",
+   "boy": 190
+  },
+  {
+   "soz": "So let's do that. We'll treat it like a cold case. Examine the object, rule out the suspects, and follow the clues in the ground.",
+   "dosya": "Gallo-Roman Museum of Tongres (51232900192).jpg",
+   "etiket": "Gallo-Roman Museum, Tongeren"
+  },
+  {
+   "soz": "And near the end, we'll reach one detail, from a grave, that may mean we've only ever been looking at half of it.",
+   "dosya": "Dodecaedron-X-37086-IMG 9259.JPG",
+   "bosluk": 0.7
+  },
+  {
+   "soz": "Exhibit A. The object.",
+   "tur": "baslik",
+   "ust": "EXHIBIT A",
+   "ana": "THE OBJECT",
+   "bolum": "Exhibit A: the object",
+   "bosluk": 0.5
+  },
+  {
+   "soz": "The case opens in seventeen thirty-nine.",
+   "dosya": "Society of Antiquaries (5125739031).jpg",
+   "vurgu": "1739"
+  },
+  {
+   "soz": "A strange bronze thing, reportedly found in a field in Hertfordshire, is shown to the Society of Antiquaries in London.",
+   "dosya": "Society of Antiquaries, library.jpg",
+   "etiket": "Society of Antiquaries library, London"
+  },
+  {
+   "soz": "It's the first one on record. And the puzzle has been open ever since.",
+   "dosya": "Much Hadham Galllo-Roman dodecahedron.jpg",
+   "mod": "kart",
+   "etiket": "A different Hertfordshire find, Much Hadham"
+  },
+  {
+   "soz": "Here's the shape. Twelve flat faces, each one a pentagon.",
+   "tur": "uc",
+   "etiket": "3D illustration"
+  },
+  {
+   "soz": "Every face has a round hole. Every corner has a small knob. And inside, it's hollow.",
+   "tur": "uc",
+   "yer": "sol",
+   "bilgi": [
+    [
+     "12",
+     "faces, each with a hole"
+    ],
+    [
+     "20",
+     "knobs, one on every corner"
+    ],
+    [
+     "HOLLOW",
+     "nothing inside"
+    ]
+   ],
+   "etiket": "3D illustration"
+  },
+  {
+   "soz": "Now, the first odd thing. The holes are usually different sizes.",
+   "dosya": "Pentagon-dodecaëder in brons, 150 tot 400 NC, vindplaats- Tongeren, Leopoldwal, 1939, collectie Gallo-Romeins Museum Tongeren, 4002.jpg"
+  },
+  {
+   "soz": "And the second odd thing. The objects don't match each other, either.",
+   "dosya": "Roman dodecahedra (Lyon, Mus Gall-Rom).jpg"
+  },
+  {
+   "soz": "Some are about four centimetres across. Others are closer to ten. The lightest weighs thirty-five grams. The heaviest, around a kilo.",
+   "tur": "uc",
+   "yer": "sag",
+   "bilgi": [
+    [
+     "4 to 10 cm",
+     "across"
+    ],
+    [
+     "35 g to 1 kg",
+     "in weight"
+    ]
+   ],
+   "etiket": "3D illustration"
+  },
+  {
+   "soz": "There are no numbers on them. No letters. No instructions.",
+   "dosya": "Gallo-Roman Museum of Tongres (51232900392).jpg"
+  },
+  {
+   "soz": "And most of them show little or no sign of wear.",
+   "dosya": "Dodécaèdre romain, IIe-IIIe siècle, Musée des Beaux-Arts et d'Archéologie de Besançon.jpg"
+  },
+  {
+   "soz": "Remember that last one. It's going to matter.",
+   "dosya": "Dodécaèdre romain, IIe-IIIe siècle, Musée des Beaux-Arts et d'Archéologie de Besançon.jpg",
+   "kirp": [
+    0.1,
+    0.1,
+    0.95,
+    0.68
+   ],
+   "mod": "tam",
+   "bosluk": 0.7
+  },
+  {
+   "soz": "Suspect number one. A measuring instrument.",
+   "tur": "baslik",
+   "ust": "SUSPECT NO. 1",
+   "ana": "THE RANGEFINDER",
+   "bolum": "Suspect 1: the rangefinder",
+   "bosluk": 0.5
+  },
+  {
+   "soz": "In the nineteen fifties, a researcher had a clever idea. Look through two opposite holes at something whose size you know, and you could work out how far away it is.",
+   "tur": "uc",
+   "R": 400,
+   "etiket": "3D illustration"
+  },
+  {
+   "soz": "An army could use that. So could a surveyor.",
+   "dosya": "Roman soldiers with marching packs 01.JPG",
+   "etiket": "Roman soldiers, ancient relief"
+  },
+  {
+   "soz": "And the geometry is real. But an instrument needs a scale, and there isn't one.",
+   "dosya": "Theodolite, Europe, c. 1750, brass, wood, glass - Bennington Museum - Bennington, VT - DSC09158.JPG",
+   "etiket": "Surveying instrument, about 1750"
+  },
+  {
+   "soz": "It also needs a standard. If every ruler in the empire was a different length, you wouldn't have rulers. You'd have sticks.",
+   "dosya": "Roman dodecahedra (Lyon, Mus Gall-Rom).jpg",
+   "kirp": [
+    0,
+    0.1,
+    1,
+    1
+   ],
+   "mod": "kart"
+  },
+  {
+   "soz": "A detailed study in nineteen seventy rejected the idea. A review in twenty twenty-five agreed.",
+   "dosya": "Society of Antiquaries library 2024-06-20.jpg",
+   "etiket": "Society of Antiquaries library, London"
+  },
+  {
+   "soz": "Cross it off.",
+   "tur": "liste",
+   "ust": "THE SUSPECTS",
+   "yeni": 0,
+   "madde": [
+    [
+     "Measuring tool",
+     "x"
+    ],
+    [
+     "Knitting tool",
+     "o"
+    ],
+    [
+     "Candle holder",
+     "o"
+    ],
+    [
+     "Weapon",
+     "o"
+    ],
+    [
+     "Game or toy",
+     "o"
+    ]
+   ],
+   "bosluk": 1.0
+  },
+  {
+   "soz": "Suspect number two is the internet's favourite.",
+   "tur": "baslik",
+   "ust": "SUSPECT NO. 2",
+   "ana": "THE KNITTING TOOL",
+   "bolum": "Suspect 2: the knitting tool",
+   "bosluk": 0.5
+  },
+  {
+   "soz": "Wrap yarn around the knobs, pull it through a hole, and you can make the finger of a glove. People have done it, on camera, with modern copies.",
+   "dosya": "Gloves, 19th century (CH 18606535).jpg",
+   "mod": "kart",
+   "etiket": "Gloves, 19th century"
+  },
+  {
+   "soz": "It's so convincing that plenty of people think the case is closed.",
+   "dosya": "Knitting (22899547265).jpg"
+  },
+  {
+   "soz": "There's just one problem. Actually, there are three.",
+   "tur": "yazi",
+   "ana": "3 PROBLEMS",
+   "boy": 180,
+   "bosluk": 0.5
+  },
+  {
+   "soz": "First, the timeline. The oldest true knitting we know of comes from Egypt, from around the eleventh century.",
+   "dosya": "Sock MET DP245931.jpg",
+   "mod": "kart",
+   "etiket": "Historic sock, The Met"
+  },
+  {
+   "soz": "That's more than six hundred years after the last of these objects was in use.",
+   "tur": "yazi",
+   "ana": "600+ YEARS TOO EARLY",
+   "boy": 150
+  },
+  {
+   "soz": "Second, the holes. On a knitting frame, the size of the tube comes from the knobs, not from the hole. So why make every hole different?",
+   "dosya": "Gallo-Roman Museum of Tongres (51233603951).jpg"
+  },
+  {
+   "soz": "And third, there's a cousin. Another Roman bronze, with knobs on its corners. But this one has twenty sides, and only two of them have holes.",
+   "tur": "yazi",
+   "ana": "20 SIDES. 2 HOLES.",
+   "alt": "The bronze icosahedron from Arloff, Germany",
+   "boy": 150
+  },
+  {
+   "soz": "Whatever that one did, it wasn't making gloves.",
+   "dosya": "KnittingMadonna.jpg",
+   "kirp": [
+    0,
+    0.12,
+    1,
+    0.7
+   ],
+   "mod": "tam",
+   "etiket": "Medieval painting: Mary, knitting"
+  },
+  {
+   "soz": "Proving that a thing can do a job isn't proving that it did. You can hammer a nail with a shoe.",
+   "dosya": "Dodecaedron-X-37086-IMG 9257.jpeg"
+  },
+  {
+   "soz": "Cross it off.",
+   "tur": "liste",
+   "ust": "THE SUSPECTS",
+   "yeni": 1,
+   "madde": [
+    [
+     "Measuring tool",
+     "x"
+    ],
+    [
+     "Knitting tool",
+     "x"
+    ],
+    [
+     "Candle holder",
+     "o"
+    ],
+    [
+     "Weapon",
+     "o"
+    ],
+    [
+     "Game or toy",
+     "o"
+    ]
+   ],
+   "bosluk": 0.9
+  },
+  {
+   "soz": "The next suspects go quickly. A candle holder? One example, dug up in eighteen ninety-two, was said to have traces of yellow wax inside.",
+   "dosya": "Candle flame closeup.jpg",
+   "bolum": "The other suspects"
+  },
+  {
+   "soz": "But that's one, out of more than a hundred and thirty. And modern researchers warn that the old report may not be reliable.",
+   "dosya": "Candle in the wind (269361602).jpg"
+  },
+  {
+   "soz": "A weapon? They're too light.",
+   "dosya": "Roman soldiers at rest.jpg",
+   "etiket": "Modern reenactment"
+  },
+  {
+   "soz": "A die, for games? Dice don't have knobs on the corners. And with uneven holes, it wouldn't roll fairly.",
+   "dosya": "Gallo-Roman Museum of Tongres (51232900477).jpg"
+  },
+  {
+   "soz": "A toy? That's a lot of difficult, expensive metalwork to hand to a child.",
+   "dosya": "Dodecaedron-X-37086-IMG 9258.JPG"
+  },
+  {
+   "soz": "None of these is impossible. But none of them has the evidence.",
+   "tur": "liste",
+   "ust": "THE SUSPECTS",
+   "yeni": 4,
+   "madde": [
+    [
+     "Measuring tool",
+     "x"
+    ],
+    [
+     "Knitting tool",
+     "x"
+    ],
+    [
+     "Candle holder",
+     "x"
+    ],
+    [
+     "Weapon",
+     "x"
+    ],
+    [
+     "Game or toy",
+     "x"
+    ]
+   ],
+   "bosluk": 0.7
+  },
+  {
+   "soz": "So maybe we've been asking the wrong question. Instead of asking what it could do, let's ask where it was found.",
+   "dosya": "Bronze dodecahedron.jpg",
+   "kirp": [
+    0.15,
+    0.0,
+    0.95,
+    1
+   ],
+   "mod": "tam",
+   "bosluk": 0.7
+  },
+  {
+   "soz": "Exhibit B. The map.",
+   "tur": "baslik",
+   "ust": "EXHIBIT B",
+   "ana": "THE MAP",
+   "bolum": "Exhibit B: the map",
+   "bosluk": 0.5
+  },
+  {
+   "soz": "The Roman Empire ran from Britain all the way to Egypt.",
+   "dosya": "Roman Empire 180 CE.png",
+   "mod": "kart",
+   "etiket": "Roman Empire, AD 180"
+  },
+  {
+   "soz": "So you'd expect a Roman object to turn up in Rome.",
+   "dosya": "Roman Forum, Panorama (45485038075).jpg",
+   "mod": "tam",
+   "etiket": "The Roman Forum"
+  },
+  {
+   "soz": "These don't. Not one has been found in Italy. None in Spain. None in Africa.",
+   "dosya": "Colosseum, Aug 22, 2021.jpg",
+   "vurgu": "ITALY: 0",
+   "bosluk": 0.5
+  },
+  {
+   "soz": "Almost all of them come from the north-west. France, Germany, Belgium, Britain, and their neighbours.",
+   "dosya": "Trier Porta Nigra BW 1.JPG",
+   "etiket": "Roman city gate, Trier, Germany"
+  },
+  {
+   "soz": "And around ninety percent come from land that once belonged to a breakaway state, called the Gallic Empire.",
+   "dosya": "Gallic Empire.png",
+   "mod": "kart",
+   "vurgu": "90%"
+  },
+  {
+   "soz": "In the year two sixty, a commander named Postumus broke away from Rome, and ruled the north-west himself.",
+   "dosya": "Postumus aureus Cologne 7,40 g.jpg",
+   "mod": "kart",
+   "etiket": "Gold coin of Postumus"
+  },
+  {
+   "soz": "His empire lasted just fourteen years. The objects are older than that, and they outlived it. So he didn't invent them.",
+   "dosya": "Porta Nigra (Trier) 04.jpg",
+   "etiket": "Porta Nigra, Trier"
+  },
+  {
+   "soz": "But the map is telling us something. This was never really a Roman thing. It was local.",
+   "dosya": "Gallo-Roman Museum of Tongres (51233814998).jpg",
+   "etiket": "Gallo-Roman Museum, Tongeren"
+  },
+  {
+   "soz": "It belonged to the north. To lands that were Celtic, long before they were Roman.",
+   "dosya": "Milky Way, Torrance Barrens (53904180625).jpg",
+   "bosluk": 0.7
+  },
+  {
+   "soz": "Exhibit C. The ground.",
+   "tur": "baslik",
+   "ust": "EXHIBIT C",
+   "ana": "THE GROUND",
+   "bolum": "Exhibit C: what lay beside them",
+   "bosluk": 0.5
+  },
+  {
+   "soz": "So what was lying around them when they were buried?",
+   "dosya": "Archaeological excavation at Magasini st, Tartu. 2025. Kaseorg, M. (2).jpg",
+   "mod": "kart",
+   "etiket": "Excavation, Estonia (for illustration)"
+  },
+  {
+   "soz": "More than half come from towns and settlements. Others come from army camps.",
+   "tur": "cubuk",
+   "ust": "WHERE THEY WERE FOUND (APPROX.)",
+   "veri": [
+    [
+     "Towns and settlements",
+     52
+    ],
+    [
+     "Army camps",
+     19
+    ],
+    [
+     "Sacred places",
+     8.5
+    ],
+    [
+     "Graves",
+     7
+    ],
+    [
+     "Wells and pits",
+     5.5
+    ],
+    [
+     "Hoards",
+     4
+    ],
+    [
+     "Rivers",
+     4
+    ]
+   ],
+   "one": [
+    0,
+    1
+   ]
+  },
+  {
+   "soz": "But look at the small numbers. Sacred places. Graves. Buried treasure. Several of those are places where people left things on purpose.",
+   "tur": "cubuk",
+   "ust": "WHERE THEY WERE FOUND (APPROX.)",
+   "veri": [
+    [
+     "Towns and settlements",
+     52
+    ],
+    [
+     "Army camps",
+     19
+    ],
+    [
+     "Sacred places",
+     8.5
+    ],
+    [
+     "Graves",
+     7
+    ],
+    [
+     "Wells and pits",
+     5.5
+    ],
+    [
+     "Hoards",
+     4
+    ],
+    [
+     "Rivers",
+     4
+    ]
+   ],
+   "one": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "soz": "Somebody thought this thing was worth burying with money.",
+   "dosya": "02020 Hoard of Roman silver coins from Cichobórz.jpg",
+   "etiket": "A Roman coin hoard"
+  },
+  {
+   "soz": "In Paris, one was found about a metre from the bronze statuette of a goddess.",
+   "dosya": "Gallo-Roman Bronze Bust of Youth, 60-70 AD (10465650876).jpg",
+   "mod": "kart",
+   "etiket": "Another Gallo-Roman bronze, for comparison"
+  },
+  {
+   "soz": "In Germany, one turned up near the sacrificial shafts of a place of worship.",
+   "dosya": "Gallo-Roman Museum of Tongres (51233603186).jpg",
+   "etiket": "Gallo-Roman carved stone, Tongeren"
+  },
+  {
+   "soz": "And then, in twenty twenty-three, the case got a fresh witness.",
+   "dosya": "Fragment de dodécaèdre romain de Dalheim.jpg",
+   "bosluk": 0.6
+  },
+  {
+   "soz": "A village in eastern England, with the wonderful name of Norton Disney. Volunteers are digging in a field nearby.",
+   "dosya": "Lincolnshire-Morden-1695.jpg",
+   "etiket": "Old map of Lincolnshire, 1695",
+   "bolum": "The Norton Disney discovery"
+  },
+  {
+   "soz": "It's the second to last day of the dig.",
+   "dosya": "Archaeological excavation at Magasini st, Tartu. 2025. Kaseorg, M. (5).jpg",
+   "mod": "kart",
+   "etiket": "Excavation, Estonia (for illustration)"
+  },
+  {
+   "soz": "And out of the ground comes a complete one. About eight centimetres wide. No breaks. No damage. No sign of wear at all.",
+   "tur": "uc",
+   "yer": "sol",
+   "bilgi": [
+    [
+     "JUNE 2023",
+     "Norton Disney, England"
+    ],
+    [
+     "8 cm",
+     "wide, and complete"
+    ],
+    [
+     "NO WEAR",
+     "not even a scratch of use"
+    ]
+   ],
+   "etiket": "3D illustration, not the actual find"
+  },
+  {
+   "soz": "It was lying in an old quarry pit, with broken pottery and building rubble. Recorded exactly where it lay, which is rare.",
+   "dosya": "Gallo-Roman Museum of Tongres (51233602956).jpg",
+   "etiket": "Roman pottery, Tongeren"
+  },
+  {
+   "soz": "The team's working theory is religion. A small figure of a horse-riding god had already been found close by, in nineteen eighty-nine.",
+   "dosya": "Roman gravestone, detail.jpg",
+   "etiket": "Roman rider relief, for comparison"
+  },
+  {
+   "soz": "But they're careful. They say more investigation is needed.",
+   "dosya": "Norton Disney, Lincs, St Peter's church (24283915932).jpg",
+   "mod": "kart",
+   "etiket": "St Peter's church, Norton Disney"
+  },
+  {
+   "soz": "Now go back to the detail I asked you to remember. No wear.",
+   "dosya": "Dodécaèdre romain, IIe-IIIe siècle, Musée des Beaux-Arts et d'Archéologie de Besançon.jpg",
+   "kirp": [
+    0.05,
+    0.05,
+    1,
+    0.7
+   ],
+   "mod": "tam"
+  },
+  {
+   "soz": "A tool you use every day gets scratched. It gets polished by hands. Most of these didn't.",
+   "dosya": "Roman bronze & iron key.jpg",
+   "mod": "kart",
+   "etiket": "Roman key, bronze and iron"
+  },
+  {
+   "soz": "So whatever it was for, it probably wasn't hard, daily work.",
+   "dosya": "Dodecaedre Vienne 28072011.jpg",
+   "kirp": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "mod": "tam",
+   "bosluk": 0.8
+  },
+  {
+   "soz": "Exhibit D. The shape itself.",
+   "tur": "baslik",
+   "ust": "EXHIBIT D",
+   "ana": "THE SHAPE OF EVERYTHING",
+   "bolum": "Exhibit D: the shape of everything",
+   "bosluk": 0.5
+  },
+  {
+   "soz": "Around three sixty B C, the Greek philosopher Plato wrote about how the world was built.",
+   "dosya": "Plato's Academy mosaic from Pompeii.jpg",
+   "mod": "kart",
+   "etiket": "Plato's Academy, mosaic from Pompeii"
+  },
+  {
+   "soz": "He matched four shapes to four elements. Fire, air, water, and earth. And then he came to a fifth.",
+   "dosya": "Timaeus trans calcidius med manuscript.jpg",
+   "etiket": "Plato's Timaeus, medieval manuscript"
+  },
+  {
+   "soz": "A fifth construction, he wrote, which the God used for the universe.",
+   "tur": "yazi",
+   "ana": "“a fifth construction, which the God used for the universe”",
+   "alt": "Plato, Timaeus",
+   "boy": 104,
+   "bosluk": 0.7
+  },
+  {
+   "soz": "That fifth shape is traditionally this one. Twelve pentagons. In Plato's story, it's the shape of everything.",
+   "tur": "uc",
+   "tel": true,
+   "R": 390
+  },
+  {
+   "soz": "And this wasn't lost wisdom. His book had been translated into Latin long before the first of these bronzes was made.",
+   "dosya": "Timaeus stephanus pages 32 33.jpg",
+   "etiket": "Plato's Timaeus, printed edition"
+  },
+  {
+   "soz": "It gets better. In Geneva, in nineteen eighty-two, archaeologists working at the cathedral found another twelve-sided object.",
+   "dosya": "Cathédrale Saint-Pierre de Genève 2011-06-11.jpg",
+   "mod": "kart",
+   "etiket": "Saint-Pierre Cathedral, Geneva"
+  },
+  {
+   "soz": "This one is solid, with no holes. But it has writing. One name on every face.",
+   "tur": "yazi",
+   "ana": "12 FACES. 12 NAMES.",
+   "boy": 160
+  },
+  {
+   "soz": "They're the twelve signs of the zodiac.",
+   "dosya": "Starry, Starry Night (potw2214a).jpg",
+   "mod": "tam",
+   "odak": [
+    0.5,
+    0.2
+   ],
+   "vurgu": "THE ZODIAC"
+  },
+  {
+   "soz": "So in this same corner of the world, somebody really did connect this shape with the sky.",
+   "dosya": "Milky Way, Silverthorne (Unsplash).jpg",
+   "bosluk": 0.8
+  },
+  {
+   "soz": "Which brings us to the grave I promised you.",
+   "tur": "baslik",
+   "ust": "EXHIBIT E",
+   "ana": "THE GRAVE",
+   "bolum": "Exhibit E: the grave",
+   "bosluk": 0.5
+  },
+  {
+   "soz": "Gellep, in Germany. Around the year three fifty, a wealthy woman is buried.",
+   "dosya": "Roman Britain Stone Coffin.jpg",
+   "etiket": "Roman stone coffin, for illustration"
+  },
+  {
+   "soz": "In her grave lies one of these. And right next to it, a piece of worked bone, about fifteen centimetres long.",
+   "dosya": "Dodecaedron-X-37086-IMG 9257.jpeg",
+   "kirp": [
+    0.1,
+    0.1,
+    0.9,
+    0.95
+   ]
+  },
+  {
+   "soz": "Now, two of the holes on these objects are often bigger and rougher than the rest. Most researchers think they're left over from the casting.",
+   "dosya": "Grand dodecaèdre romain - Lyon.jpg"
+  },
+  {
+   "soz": "But watch what happens if you slide a rod through them.",
+   "tur": "uc",
+   "sap": true,
+   "gir": true,
+   "etiket": "3D illustration of one hypothesis",
+   "bosluk": 0.9
+  },
+  {
+   "soz": "It becomes a head, on a handle. Something you could hold up, in front of other people.",
+   "tur": "uc",
+   "sap": true,
+   "R": 400,
+   "etiket": "3D illustration of one hypothesis"
+  },
+  {
+   "soz": "Less like a tool. More like a sceptre.",
+   "tur": "uc",
+   "sap": true,
+   "R": 430,
+   "etiket": "3D illustration of one hypothesis",
+   "bosluk": 0.6
+  },
+  {
+   "soz": "It's only a possibility. But if it's right, then for almost three centuries, we've been staring at half of it. The other half is simply gone.",
+   "dosya": "Dodecaedron-X-37086-IMG 9259.JPG",
+   "bosluk": 0.9
+  },
+  {
+   "soz": "So, is the case closed?",
+   "tur": "baslik",
+   "ust": "SO...",
+   "ana": "THE VERDICT",
+   "bolum": "The verdict",
+   "bosluk": 0.4
+  },
+  {
+   "soz": "No. And I won't pretend that it is.",
+   "dosya": "Gallo-Roman Museum of Tongres (51232900392).jpg",
+   "kirp": [
+    0.1,
+    0.0,
+    0.9,
+    1
+   ],
+   "mod": "tam"
+  },
+  {
+   "soz": "In twenty twenty-five, two researchers published a detailed new theory. That these were sacred objects, shaped like Plato's universe, and used to seek answers from the gods.",
+   "dosya": "School of Athens Raphael detail 03.jpg",
+   "etiket": "Raphael, The School of Athens (detail)"
+  },
+  {
+   "soz": "It fits the map. It fits the sacred places. It fits the clean, unworn metal.",
+   "dosya": "Dodekaeder-Bad Canstatt148984.jpg"
+  },
+  {
+   "soz": "But it still isn't proven. And the researchers themselves don't claim that it is.",
+   "dosya": "Society of Antiquaries, library.jpg",
+   "etiket": "Society of Antiquaries library, London"
+  },
+  {
+   "soz": "So here's what we can say. It was hard to make. It was local. It was rarely worn. And sometimes, it was buried with care.",
+   "tur": "uc",
+   "yer": "sol",
+   "R": 350,
+   "bilgi": [
+    [
+     "HARD TO MAKE",
+     "skilled bronze casting"
+    ],
+    [
+     "LOCAL",
+     "the north-west, never Italy"
+    ],
+    [
+     "RARELY WORN",
+     "not an everyday tool"
+    ],
+    [
+     "BURIED",
+     "in graves and with treasure"
+    ]
+   ],
+   "etiket": "3D illustration"
+  },
+  {
+   "soz": "And somewhere under a field in France, or Germany, or England, there's probably another one. Maybe still on its handle.",
+   "dosya": "Archaeological excavation, Nälsta, Uppland, Sweden.jpg",
+   "etiket": "Excavation, Sweden (for illustration)"
+  },
+  {
+   "soz": "That's the one that could end the argument.",
+   "dosya": "Bronze dodecahedron.jpg",
+   "bosluk": 0.7
+  },
+  {
+   "soz": "Until then, I want your verdict. Sacred object? Tool? Or something nobody has thought of yet? Tell me in the comments.",
+   "dosya": "Roman dodecahedra (Lyon, Mus Gall-Rom).jpg"
+  },
+  {
+   "soz": "This is Still Unknown. If you like your mysteries with the evidence left in, subscribe. The next case is waiting.",
+   "tur": "yazi",
+   "ana": "STILL UNKNOWN",
+   "alt": "Subscribe for the next case",
+   "boy": 150
+  }
+ ]
+}

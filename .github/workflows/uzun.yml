@@ -1,0 +1,44 @@
+name: Uzun video uret
+on:
+  push:
+    paths: ["uzun/**", "uzun.py", ".github/workflows/uzun.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: uzun
+  cancel-in-progress: true
+jobs:
+  uret:
+    if: github.ref == 'refs/heads/uzun-deneme'
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q kokoro-onnx soundfile pillow numpy
+      - uses: actions/cache@v4
+        with:
+          path: |
+            kokoro-v1.0.onnx
+            voices-v1.0.bin
+          key: kokoro-v1.0
+      - run: |
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          for F in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s $F ] || curl -fL --retry 3 -O $B/$F; done
+      - run: python uzun.py "$(cat uzun/SIRADAKI)"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kontrol
+          path: |
+            cikti-uzun/*.jpg
+            cikti-uzun/*.json
+            cikti-uzun/*-onizleme.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: cikti-uzun/u*[0-9a-z].mp4
+          compression-level: 0
