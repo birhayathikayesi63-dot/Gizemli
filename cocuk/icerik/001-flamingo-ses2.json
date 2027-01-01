@@ -20,8 +20,7 @@
    "mod": "tam",
    "odak": 0.4,
    "bosluk": 0.06,
-   "ikinci": "File:Phoenicopterus ruber (greater flamingo) 4.jpg",
-   "odak2": 0.6,
+   "ikinci": "File:American flamingo (Phoenicopterus ruber) (43886515490).jpg",
    "donus": "pembe"
   },
   {
@@ -65,13 +64,14 @@
   },
   {
    "soz": "Ama sabırlı olmaları gerekir. Bu iş, iki üç yıl sürebilir!",
-   "dosya": "File:American flamingo (Phoenicopterus ruber) (43886515490).jpg",
+   "dosya": "File:Phoenicopterus ruber -National Zoo of Cuba, Havana, Cuba-8a.jpg",
    "mod": "tam",
    "bosluk": 0.06,
    "parla": [
     "2-3 YIL",
     "iki"
-   ]
+   ],
+   "odak": 0.38
   },
   {
    "soz": "Peki, bu yemekleri hiç yemezse ne olur? Rengi yeniden solar!",

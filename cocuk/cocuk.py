@@ -91,7 +91,10 @@ def soru_kare(z, p, sh, son, anlar):
     sec = sh.get("secenek") or [["GÜNEŞ"] * 2, ["YAĞMUR"] * 2, ["YEMEK"] * 2]
     for j, ((ad, im), bas) in enumerate(zip(sec, anlar)):
         q = (p - bas) / .06
-        if q <= 0: continue
+        if q <= 0:  # söylenene kadar kapalı kart
+            y = 460 + j * 270; d.rounded_rectangle((170, y - 105, 910, y + 105), 60, fill=(214, 238, 255), outline=LACI, width=9)
+            d.text((540, y), "?", font=u.yazi(130), fill=(64, 156, 255), anchor="mm"); continue
+        q = .7 + .3 * q
         s_ = min(1, q) * (1 + .12 * math.sin(min(1, q) * math.pi))
         w, h, y = 780 * s_, 230 * s_, 460 + j * 270
         d.rounded_rectangle((u.W / 2 - w / 2, y - h / 2, u.W / 2 + w / 2, y + h / 2), 60, fill=(255, 255, 255), outline=LACI, width=9)
@@ -191,7 +194,7 @@ def donusum(f, i, p):
         f.paste((255, 255, 255), (0, 0), h); f.paste(yeni, (0, 0), m)
     ad, renk, v = ("PEMBE!", (255, 120, 165), q) if q > .12 else ("GRİ", (214, 218, 226), p * (z - b) + .2)
     boy = int(190 * (1 + .35 * math.exp(-max(0, v) * 9) * math.cos(v * 22)))
-    ImageDraw.Draw(f).text((u.W / 2, 330), ad, font=u.yazi(boy), fill=renk, stroke_width=14, stroke_fill=(255, 255, 255) if q > .12 else LACI, anchor="mm")
+    ImageDraw.Draw(f).text((u.W / 2 if q > .12 else 770, 270), ad, font=u.yazi(boy), fill=renk, stroke_width=14, stroke_fill=(255, 255, 255) if q > .12 else LACI, anchor="mm")
     return f
 
 
