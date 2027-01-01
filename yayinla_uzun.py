@@ -1,5 +1,5 @@
 """uzun-onay.txt içindeki "slug çalışma_no 2027-01-02T17:00:00Z" satırlarını Zernio'ya planlar. Aynı slug iki kez planlanmaz (uzun-durum.json)."""
-import json, pathlib, subprocess, urllib.request
+import json, pathlib, subprocess, urllib.error, urllib.request
 import yayinla as y
 
 DURUM = pathlib.Path("uzun-durum.json")
@@ -33,6 +33,20 @@ def main():
         if d["durum"] == "planlandi":
             p = y.istek(f"/posts/{d['post_id']}"); p = p.get("data", p)
             print("DURUM", slug, json.dumps(p, ensure_ascii=False)[:1500])
+            pl = (p.get("platforms") or [{}])[0]
+            if p.get("status") == "published":
+                d.update(durum="yayinda", url=pl.get("platformPostUrl"))
+            elif p.get("status") in ("failed", "partial", "cancelled"):
+                d.update(durum="hata", neden=str(pl.get("error"))[:500])
+        if d["durum"] == "yayinda" and d.get("kapak") and not d.get("kapak_tamam"):
+            q = urllib.request.Request(f"https://zernio.com/api/v1/posts/{d['post_id']}/update-metadata", json.dumps({"platform": "youtube", "thumbnailUrl": d["kapak"]}).encode(),
+                                       {"Authorization": f"Bearer {y.ANAHTAR}", "Content-Type": "application/json", "User-Agent": "StillUnknownBot/1.0"})
+            try:
+                with urllib.request.urlopen(q, timeout=90) as c:
+                    print("KAPAK", c.read().decode()[:400]); d["kapak_tamam"] = True
+            except urllib.error.HTTPError as e:
+                d["kapak_hata"] = e.read().decode(errors="replace")[:400]; print("KAPAK OLMADI", e.code, d["kapak_hata"])
+    DURUM.write_text(json.dumps(durum, indent=1))
     ks = [a for a in y.istek("/accounts?platform=youtube")["data"] if a["platform"] == "youtube" and "stillunknown" in json.dumps(a).lower().replace(" ", "")]
     if len(ks) != 1:
         raise SystemExit(f"Tam bir Still Unknown kanalı olmalı, bulunan: {len(ks)}")
@@ -48,15 +62,14 @@ def main():
         ic = json.loads(pathlib.Path(f"uzun/{slug}.json").read_text(encoding="utf-8"))
         rap = json.loads(pathlib.Path("indir/kontrol/rapor.json").read_text(encoding="utf-8"))
         medya = {"type": "video", "url": yukle(v, "video/mp4")}
-        kapak = pathlib.Path(f"uzun/{slug}.jpg")
-        if kapak.exists():
-            medya["thumbnail"] = yukle(kapak, "image/jpeg")
+        # kapak yayından sonra ayrıca konur; kanal telefonla doğrulanmamışsa bile video yayınlansın
+        kapak = yukle(pathlib.Path("indir/kontrol/kapak.jpg"), "image/jpeg")
         p = y.istek("/posts", {"content": metin(ic, rap), "tags": ic["etiketler"], "mediaItems": [medya],
             "platforms": [{"platform": "youtube", "accountId": ks[0]["id"], "platformOptions": {
                 "title": ic["baslik"], "visibility": "public", "categoryId": "27", "madeForKids": False,
                 "defaultLanguage": "en", "defaultAudioLanguage": "en", "containsSyntheticMedia": False}}],
             "scheduledFor": slot, "timezone": "UTC"}, **{"Idempotency-Key": f"{slug}-{no}"})
-        durum[slug] = {"durum": "planlandi", "slot": slot, "post_id": p.get("id")}
+        durum[slug] = {"durum": "planlandi", "slot": slot, "post_id": p.get("id"), "kapak": kapak}
         DURUM.write_text(json.dumps(durum, indent=1))
         print("Planlandı:", slug, slot, json.dumps(p, ensure_ascii=False)[:1200])
 
