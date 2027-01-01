@@ -1,13 +1,13 @@
 {
- "ozet": "31600f000b",
- "video": "002-ahtapot-31600f000b.mp4",
- "sure": 40.4,
+ "ozet": "9877e67a67",
+ "video": "002-ahtapot-9877e67a67.mp4",
+ "sure": 42.2,
  "lufs": -16.5,
  "ses": "aac",
  "kunye": [
   {
    "sahne": 1,
-   "soz": "Ahtapotun tam üç tane kalbi var!",
+   "soz": "Bu hayvanın tam üç kalbi var!",
    "bas": 0,
    "dosya": "File:Octopus vulgaris - Justin Philbois - 322883970.jpeg",
    "lisans_ad": "CC0",
@@ -17,8 +17,8 @@
   },
   {
    "sahne": 2,
-   "soz": "Peki, kanı ne renk? Kırmızı mı, yeşil mi, yoksa mavi mi?",
-   "bas": 2.42,
+   "soz": "Peki, sence kanı hangi renk? Kırmızı mı, yeşil mi, yoksa mavi mi?",
+   "bas": 3.55,
    "dosya": "File:Octopus cyanea 393020925.jpg",
    "lisans_ad": "CC BY 4.0",
    "yazar": "Matt Muir",
@@ -28,7 +28,7 @@
   {
    "sahne": 3,
    "soz": "Doğru cevap, mavi!",
-   "bas": 8.16,
+   "bas": 10.01,
    "dosya": "File:Octopus vulgaris - Raffaele Maiorano - 157304261.jpeg",
    "lisans_ad": "CC0",
    "yazar": "Raffaele Maiorano",
@@ -38,7 +38,7 @@
   {
    "sahne": 4,
    "soz": "Ama mavi kan, oksijeni bizim kanımız kadar kolay taşıyamaz.",
-   "bas": 9.44,
+   "bas": 11.28,
    "dosya": "File:Octopus cyanea 138900133.jpg",
    "lisans_ad": "CC BY 4.0",
    "yazar": "klukoff",
@@ -48,7 +48,7 @@
   {
    "sahne": 5,
    "soz": "Bu yüzden iki kalp, kanı solungaçlara gönderir.",
-   "bas": 14.82,
+   "bas": 16.67,
    "dosya": "File:Giant Pacific Octopus.jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "Karen from Los Angeles, USA",
@@ -58,7 +58,7 @@
   {
    "sahne": 6,
    "soz": "Üçüncü kalp ise, kanı bütün vücuda pompalar.",
-   "bas": 19.26,
+   "bas": 21.1,
    "dosya": "File:Giant Pacific Octopus (Octopus dofleini) (7007259144).jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "Cliff from Arlington, Virginia, USA",
@@ -68,7 +68,7 @@
   {
    "sahne": 7,
    "soz": "Şimdi, en şaşırtıcı kısım! Ahtapot yüzerken, bu kalp durur.",
-   "bas": 22.42,
+   "bas": 24.26,
    "dosya": "File:Octopus cyanea 251606691.jpg",
    "lisans_ad": "CC BY 4.0",
    "yazar": "Pauline Walsh Jacobson",
@@ -78,7 +78,7 @@
   {
    "sahne": 8,
    "soz": "Ahtapot da çabuk yorulur. O yüzden, yüzmek yerine yürümeyi sever!",
-   "bas": 28.17,
+   "bas": 30.02,
    "dosya": "File:Octopus-vulgaris-3.jpg",
    "lisans_ad": "CC0",
    "yazar": "MartinThoma",
@@ -88,7 +88,7 @@
   {
    "sahne": 9,
    "soz": "Üç kalp, mavi kan, sekiz kol. Tam bir süper kahraman!",
-   "bas": 33.41,
+   "bas": 35.25,
    "dosya": "File:Octopus' Hugging Face (52543964660).jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "Steve Jurvetson from Los Altos, USA",
