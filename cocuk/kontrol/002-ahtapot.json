@@ -1,8 +1,8 @@
 {
- "ozet": "9877e67a67",
- "video": "002-ahtapot-9877e67a67.mp4",
- "sure": 42.2,
- "lufs": -16.5,
+ "ozet": "84ebe2efe0",
+ "video": "002-ahtapot-84ebe2efe0.mp4",
+ "sure": 37.1,
+ "lufs": -15.1,
  "ses": "aac",
  "kunye": [
   {
@@ -18,7 +18,7 @@
   {
    "sahne": 2,
    "soz": "Peki, sence kanı hangi renk? Kırmızı mı, yeşil mi, yoksa mavi mi?",
-   "bas": 3.55,
+   "bas": 3.53,
    "dosya": "File:Octopus cyanea 393020925.jpg",
    "lisans_ad": "CC BY 4.0",
    "yazar": "Matt Muir",
@@ -28,7 +28,7 @@
   {
    "sahne": 3,
    "soz": "Doğru cevap, mavi!",
-   "bas": 10.01,
+   "bas": 9.57,
    "dosya": "File:Octopus vulgaris - Raffaele Maiorano - 157304261.jpeg",
    "lisans_ad": "CC0",
    "yazar": "Raffaele Maiorano",
@@ -38,7 +38,7 @@
   {
    "sahne": 4,
    "soz": "Ama mavi kan, oksijeni bizim kanımız kadar kolay taşıyamaz.",
-   "bas": 11.28,
+   "bas": 11.01,
    "dosya": "File:Octopus cyanea 138900133.jpg",
    "lisans_ad": "CC BY 4.0",
    "yazar": "klukoff",
@@ -48,7 +48,7 @@
   {
    "sahne": 5,
    "soz": "Bu yüzden iki kalp, kanı solungaçlara gönderir.",
-   "bas": 16.67,
+   "bas": 15.0,
    "dosya": "File:Giant Pacific Octopus.jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "Karen from Los Angeles, USA",
@@ -58,7 +58,7 @@
   {
    "sahne": 6,
    "soz": "Üçüncü kalp ise, kanı bütün vücuda pompalar.",
-   "bas": 21.1,
+   "bas": 18.72,
    "dosya": "File:Giant Pacific Octopus (Octopus dofleini) (7007259144).jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "Cliff from Arlington, Virginia, USA",
@@ -68,7 +68,7 @@
   {
    "sahne": 7,
    "soz": "Şimdi, en şaşırtıcı kısım! Ahtapot yüzerken, bu kalp durur.",
-   "bas": 24.26,
+   "bas": 22.04,
    "dosya": "File:Octopus cyanea 251606691.jpg",
    "lisans_ad": "CC BY 4.0",
    "yazar": "Pauline Walsh Jacobson",
@@ -78,7 +78,7 @@
   {
    "sahne": 8,
    "soz": "Ahtapot da çabuk yorulur. O yüzden, yüzmek yerine yürümeyi sever!",
-   "bas": 30.02,
+   "bas": 27.27,
    "dosya": "File:Octopus-vulgaris-3.jpg",
    "lisans_ad": "CC0",
    "yazar": "MartinThoma",
@@ -88,7 +88,7 @@
   {
    "sahne": 9,
    "soz": "Üç kalp, mavi kan, sekiz kol. Tam bir süper kahraman!",
-   "bas": 35.25,
+   "bas": 31.45,
    "dosya": "File:Octopus' Hugging Face (52543964660).jpg",
    "lisans_ad": "CC BY 2.0",
    "yazar": "Steve Jurvetson from Los Altos, USA",
