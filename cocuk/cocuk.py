@@ -73,12 +73,12 @@ def simge(ad):
     return im
 
 
-def soru_kare(z, p, sh):
+def soru_kare(z, p, sh, son):
     """Üç seçenek sırayla zıplar, konuşma bitince 3-2-1 sayar."""
     f = z.crop((110, 180, 110 + u.W, 180 + u.H)).copy(); d = ImageDraw.Draw(f)
     d.text((u.W / 2, 250), sh.get("ust", "SENCE NEDEN?"), font=u.yazi(104), fill=u.BEYAZ, stroke_width=11, stroke_fill=LACI, anchor="mm")
     sec = sh.get("secenek") or [["GÜNEŞ"] * 2, ["YAĞMUR"] * 2, ["YEMEK"] * 2]
-    for j, ((ad, im), bas) in enumerate(zip(sec, (.20, .32, .46))):
+    for j, ((ad, im), bas) in enumerate(zip(sec, (.28 * son, .46 * son, .66 * son))):
         q = (p - bas) / .06
         if q <= 0: continue
         s_ = min(1, q) * (1 + .12 * math.sin(min(1, q) * math.pi))
@@ -87,8 +87,8 @@ def soru_kare(z, p, sh):
         if q >= 1:
             ik = simge(im).resize((170, 170), Image.LANCZOS); f.paste(ik, (195, y - 85), ik)
             d.text((620, y), ad, font=u.yazi(96), fill=LACI, anchor="mm")
-    if p > .70:
-        q = (p - .70) / .30 * 3; n = 3 - min(2, int(q)); g = 1.35 - .35 * min(1, (q % 1) / .3)
+    if p > son:
+        q = (p - son) / (1 - son) * 3; n = 3 - min(2, int(q)); g = 1.35 - .35 * min(1, (q % 1) / .3)
         r = 125 * g
         d.ellipse((800 - r, 1560 - r, 800 + r, 1560 + r), fill=u.SARI, outline=LACI, width=12)
         d.text((800, 1560), str(n), font=u.yazi(int(150 * g)), fill=LACI, anchor="mm")
@@ -136,10 +136,32 @@ def karakter(agiz, goz):
 KAR = {(a, g): karakter(a, g) for a in range(3) for g in (0, 1)}
 
 
+def sus_kisalt(a, en_cok=.16):
+    """Cümle içindeki uzun sessizlikleri kısaltır."""
+    n = int(.02 * u.HZ); g = np.array([np.abs(a[j:j + n]).max() for j in range(0, len(a), n)]); esik = .025 * np.abs(a).max()
+    tut, sus = [], 0
+    for j, v in enumerate(g):
+        sus = 0 if v > esik else sus + 1
+        if sus * .02 <= en_cok: tut.append(a[j * n:(j + 1) * n])
+    return np.concatenate(tut)
+
+
+SURE = []
+_kelime = u.kelime_zamanla
+
+
+def kelime_zamanla(metin, bas, bit):
+    SURE.append(bit - bas)
+    return _kelime(metin, bas, bit)
+
+
+u.kelime_zamanla = kelime_zamanla
+
+
 def kare(haz, p, i):
     mod, z, k = haz
     if mod == "soru":
-        f = soru_kare(z, p, SAHNE[i])
+        f = soru_kare(z, p, SAHNE[i], SURE[i] / (SURE[i] + SAHNE[i]["bosluk"]))
     else:
         if mod == "kart":
             k, gri = k
@@ -198,7 +220,7 @@ def muzik(n, tohum, kesimler):
         y[b:b + m] += (guc * np.sin(2 * np.pi * hz * t) * np.exp(-t * 5 / sure) * np.minimum(1, t / .003))[:m]
     for j, sh in enumerate(SAHNE):
         if sh["mod"] == "soru":
-            for q in range(3): cal(kesimler[j] - 1.42 + q * .47, 880, .12, 1.4)  # tik tak
+            for q in range(3): cal(kesimler[j] - sh["bosluk"] * (1 - q / 3) + .08, 880, .12, 1.4)  # tik tak
             for q, h in enumerate((784, 988, 1319)): cal(kesimler[j] + q * .09, h, .6, 1.3)  # doğru cevap
         if sh.get("efekt") == "pembe":
             for q in range(9): cal(kesimler[j - 1] + .9 + q * .16, 523 * 2 ** ([0, 2, 4, 7, 9, 12, 14, 16, 19][q] / 12), .4, .7)
@@ -247,9 +269,12 @@ if not u.SAHTE:
 
     u.seslendir = seslendir
 
+_ses = u.seslendir
+u.seslendir = lambda *k: sus_kisalt(_ses(*k))
+
 if __name__ == "__main__":
     for y in sorted((KOK / "icerik").glob("*.json")):
         if sys.argv[1:] and y.stem not in sys.argv[1:]: continue
         ic = json.loads(y.read_text(encoding="utf-8"))
-        SAHNE[:] = ic["sahneler"]; SIRADAKI[0] = ic.get("siradaki", ""); _sayac[:] = [0, 0]
+        SAHNE[:] = ic["sahneler"]; SURE.clear(); SIRADAKI[0] = ic.get("siradaki", ""); _sayac[:] = [0, 0]
         u.uret(y)

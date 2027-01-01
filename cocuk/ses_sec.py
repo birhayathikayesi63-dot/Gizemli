@@ -2,7 +2,7 @@
 Ücretsiz katman günde yaklaşık 10 istek verdiği için bütün metin tek istekte okunur."""
 import base64, json, os, pathlib, time, urllib.error, urllib.request
 ANAHTAR = os.environ.get("GEMINI_API_KEY", "").strip()
-STIL = "warm, playful Turkish storyteller talking to young children, lively expressive intonation, curious and smiling"
+STIL = "adorable, childlike cartoon friend with a slight playful lisp, giggly, full of wonder, lively sing-song intonation, never flat"
 
 
 def oku(metin, ses, stil=STIL):
@@ -24,7 +24,7 @@ if __name__ == "__main__":
         print("::notice::GEMINI_API_KEY henüz eklenmemiş.")
     else:
         ic = json.loads(pathlib.Path("cocuk/icerik/001-flamingo.json").read_text(encoding="utf-8"))
-        metin = " <short pause> ".join(s["soz"] for s in ic["sahneler"])
+        metin = " ".join(s["soz"] for s in ic["sahneler"])
         k = pathlib.Path("cocuk/ornek"); k.mkdir(exist_ok=True)
-        for n, ses in enumerate(("Sulafat", "Leda", "Puck"), 1):
+        for n, ses in enumerate(("Leda", "Puck", "Sadachbia"), 1):
             (k / f"ses-{n}-{ses}.wav").write_bytes(oku(metin, ses)); print("tamam", ses); time.sleep(25)
