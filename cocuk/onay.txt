@@ -1,3 +1,4 @@
 # slug ozet yayin-saati(UTC)
 001-flamingo 1b39c8ebdb 2027-01-01T16:30:00Z
 002-ahtapot 84ebe2efe0 2027-01-02T08:00:00Z
+003-penguen f6adb860ac 2027-01-03T14:00:00Z
