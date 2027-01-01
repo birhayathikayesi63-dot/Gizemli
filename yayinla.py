@@ -79,12 +79,10 @@ def main():
             except RuntimeError as e:
                 hata.append(f"{slug}: {e}")
     yaz()
-    kanallar = [a for a in istek("/accounts?platform=youtube")["data"] if a["platform"] == "youtube"]
-    if len(kanallar) != 1:  # yanlış kanala asla yükleme
-        raise SystemExit(f"Zernio'da tam bir YouTube kanalı bağlı olmalı, bulunan: {len(kanallar)}")
-    ad = json.dumps(kanallar[0]).lower().replace(" ", "")
-    if "stillunknown" not in ad:
-        raise SystemExit(f"Bağlı kanal Still Unknown değil: {kanallar[0].get('username')}")
+    kanallar = [a for a in istek("/accounts?platform=youtube")["data"] if a["platform"] == "youtube"
+                and "stillunknown" in json.dumps(a).lower().replace(" ", "")]
+    if len(kanallar) != 1:  # yanlış kanala asla yükleme (başka kanallar da bağlı olabilir)
+        raise SystemExit(f"Zernio'da tam bir Still Unknown kanalı bağlı olmalı, bulunan: {len(kanallar)}")
     onay = {tuple(s.split()[:2]) for s in pathlib.Path("onay.txt").read_text().splitlines() if s.strip() and s[0] != "#"}
     hazir = []
     for f in sorted(pathlib.Path("kontrol").glob("*.json")):
