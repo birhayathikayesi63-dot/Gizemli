@@ -1,25 +1,33 @@
-kategori:Category:Racetrack Playa
-kategori:Category:Sailing stones
-ilk:Racetrack Playa
-ilk:Racetrack
-ilk:Sailing stone
-ilk:Death Valley Racetrack
-kategori:Category:Saturn's hexagon
-kategori:Category:Hexagon on Saturn
-ilk:Saturn hexagon
-ilk:Saturn's hexagon
-ilk:Saturn north pol
-ilk:Saturn's north
-ilk:Saturn from Cassini
-ilk:Cassini Saturn
-ilk:Voyager 2
-kategori:Category:Photographs of Saturn by Cassini-Huygens
-kategori:Category:Great Pyramid of Giza
-kategori:Category:Interior of the Great Pyramid of Giza
-kategori:Category:Grand Gallery of the Great Pyramid of Giza
-kategori:Category:King's Chamber of the Great Pyramid of Giza
-ilk:Great Pyramid of Giza
-ilk:Grand Gallery
-ilk:ScanPyramids
-kategori:Category:ScanPyramids
-ilk:Kheops
+ilk:Racetrack-Playa
+ilk:Moving rock
+ilk:Sailing Stones
+ilk:Sailing stones
+ilk:Sliding rock
+ilk:Sliding stone
+ilk:Runningrock
+ilk:Racetrackplaya
+ilk:Racetrack playa
+ilk:Racetrack Playa in Death Valley
+kategori:Category:Moving rocks
+kategori:Category:Sailing stones of Racetrack Playa
+kategori:Category:Racetrack Playa moving rocks
+ilk:Death Valley moving
+ilk:The Racetrack
+ilk:Voyager spacecraft
+ilk:Voyager Saturn
+ilk:Saturn (planet)
+ilk:Cassini spacecraft
+ilk:Saturn south pol
+kategori:Category:Interior of the Pyramid of Khufu
+kategori:Category:Grand Gallery (Pyramid of Khufu)
+kategori:Category:Entrance of the Great Pyramid of Giza
+kategori:Category:Interior of the Great Pyramid
+kategori:Category:Grand Gallery of Khufu's Pyramid
+ilk:Great Pyramid
+ilk:Pyramid of Khufu
+ilk:Pyramid of Cheops
+ilk:Inside the Great Pyramid
+ilk:Khufu
+ilk:Cheops
+ilk:King's Chamber
+ilk:Brooklyn Museum Great Pyramid
