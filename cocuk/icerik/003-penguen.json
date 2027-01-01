@@ -1,0 +1,101 @@
+{
+ "baslik": "Penguenler Neden Üşümez?",
+ "aciklama": "Dışarısı buz gibi, ama penguenlerin üç süper sırrı var! Hangisini biliyordun?",
+ "etiketler": [
+  "penguen",
+  "çocuklar için bilim",
+  "hayvanlar",
+  "meraklı sorular"
+ ],
+ "kaynaklar": [
+  "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/",
+  "https://theconversation.com/curious-kids-how-can-penguins-stay-warm-in-the-freezing-cold-waters-of-antarctica-116831"
+ ],
+ "siradaki": "Kediler neden mırıldanır?",
+ "sahneler": [
+  {
+   "soz": "Hava eksi altmış derece bile olsa, bu penguen üşümez!",
+   "dosya": "File:Aptenodytes forsteri -Antarctica -blzzard-8.jpg",
+   "mod": "tam",
+   "bosluk": 0.06,
+   "odak": 0.5,
+   "parla": [
+    "-60°",
+    "eksi"
+   ]
+  },
+  {
+   "soz": "Sence sırrı ne? Tüyleri mi, yağları mı, yoksa sarılmaları mı?",
+   "dosya": "File:Aptenodytes forsteri -Snow Hill Island, Antarctica -two-8.jpg",
+   "mod": "soru",
+   "bosluk": 1.1,
+   "ust": "SIRRI NE?",
+   "secenek": [
+    [
+     "TÜYLERİ",
+     ""
+    ],
+    [
+     "YAĞLARI",
+     ""
+    ],
+    [
+     "SARILMALARI",
+     ""
+    ]
+   ]
+  },
+  {
+   "soz": "Şaşırtıcı cevap, hepsi!",
+   "dosya": "File:Aptenodytes forsteri -Snow Hill Island, Antarctica -adults and juvenile-8.jpg",
+   "mod": "tam",
+   "bosluk": 0.06,
+   "parla": [
+    "HEPSİ!",
+    "hepsi",
+    230
+   ]
+  },
+  {
+   "soz": "Sık tüyleri, sıcak havayı içeride tutar.",
+   "dosya": "File:Aptenodytes forsteri (Emperor Penguin) (48718941293).jpg",
+   "mod": "kart",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Derisinin altındaki kalın yağ, onu battaniye gibi sarar.",
+   "dosya": "File:Emperor Penguin imported from iNaturalist photo 49216714 on 12 April 2026 (cropped).jpg",
+   "mod": "kart",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Hava çok soğuyunca da, birbirlerine sokulurlar.",
+   "dosya": "File:2007 Snow-Hill-Island Luyten-De-Hauwere-Emperor-Penguin-44.jpg",
+   "mod": "kart",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Ortası o kadar ısınır ki, yirmi dört dereceyi bulabilir!",
+   "dosya": "File:2007 Snow-Hill-Island Luyten-De-Hauwere-Emperor-Penguin-14.jpg",
+   "mod": "tam",
+   "bosluk": 0.06,
+   "parla": [
+    "24 DERECE",
+    "yirmi",
+    230
+   ]
+  },
+  {
+   "soz": "Üstelik sırayla yer değiştirirler. Kimse hep kenarda kalmaz!",
+   "dosya": "File:Aptenodytes forsteri -Antarctica -blizzard-8b.jpg",
+   "mod": "kart",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Yani penguenlerin en sıcak montu, arkadaşları!",
+   "dosya": "File:Emperor Penguins - 11279002073.jpg",
+   "mod": "kart",
+   "bosluk": 0.06
+  }
+ ]
+}
