@@ -32,3 +32,10 @@ Fotoğraf sözle uyuşuyor mu, yanlış nesne/kişi/yer yok mu; yazılar okunuyo
 
 ## Fotoğraf seçimi
 Commons araması GitHub'dan sık sık "meşgul" döner. Belirli bir konu için `galeri.txt` dosyasına kategori veya dosya adı başlangıcı yazıp gönder; `fotograf/galeri-N.jpg` içinden bakıp `galeri.json` listesindeki tam adı sahnenin `dosya` alanına yaz. En güvenilir yol budur.
+
+## Öğrenilenler
+Son güncelleme: 1 Ocak 2027. Yalnızca 2 video yayında; bunlar ilk izlenim, kesin sonuç değil.
+- "Romans Made Over 100 of These. Nobody Knows Why." ilk gecesinde 1.093 izlenme, 6 beğeni aldı; şu an en iyisi.
+- "This 2,000-Year-Old Machine Predicted Eclipses" 95 izlenme, 3 beğenide kaldı.
+- Olası ders: elle tutulur tek nesne + rakam + "kimse bilmiyor" başlığı, cevabı başlıkta veren başlıktan iyi açıyor.
+- Sıradaki deneme: çözülmüş gizem (005), uzay (006), gizli oda (007). Sonuçları karşılaştır.
