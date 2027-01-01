@@ -1,0 +1,17 @@
+name: Ses secimi
+on:
+  push:
+    branches: [cocuk-deneme]
+    paths: ["cocuk/ses_sec.py", ".github/workflows/ses-sec.yml"]
+permissions:
+  contents: write
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 cocuk/ses_sec.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: python3 -c "import kaydet; kaydet.kimlik(); kaydet.dala_yaz(['cocuk/ornek'], 'Ses ornekleri')"
