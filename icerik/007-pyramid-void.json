@@ -19,7 +19,8 @@
  "sahneler": [
   {
    "soz": "Inside the Great Pyramid, there's a space no one alive has entered.",
-   "dosya": "File:Great Pyramid of Giza and Egyptian sky.jpg"
+   "dosya": "File:Great Pyramid of Giza and Egyptian sky.jpg",
+   "vurgu": "HIDDEN SPACE"
   },
   {
    "soz": "It's about a hundred feet long, above the Grand Gallery.",
@@ -33,7 +34,8 @@
   },
   {
    "soz": "Muons pass through solid stone. Where there's a gap, more get through.",
-   "dosya": "File:Great Pyramid of Giza.JPG"
+   "dosya": "File:Great Pyramid of Giza.JPG",
+   "odak": 0.65
   },
   {
    "soz": "So scientists put detectors inside, and counted.",
@@ -56,5 +58,6 @@
    "soz": "Now a team is scanning it with sound.",
    "dosya": "File:Cheops Pyramid (4314345022).jpg"
   }
- ]
+ ],
+ "kapanis": "What would you hope is in there?"
 }

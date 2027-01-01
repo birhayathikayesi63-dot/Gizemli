@@ -24,7 +24,7 @@ Sahibi Türkçe konuşur, telefondan bağlanır; ona kısa ve sade Türkçe yaz.
 - Kalite yetişmiyorsa az video yayınla; doldurmak için zayıf video onaylama.
 
 ## İçerik alanları
-`baslik` (en çok 100 karakter), `aciklama`, `etiketler`, `kaynaklar`, isteğe bağlı `ses`, `hiz`, `yapay_gorsel`; `sahneler`: `soz`, `ara` (İngilizce kısa fotoğraf araması), isteğe bağlı `dosya`, `vurgu` (üstte büyük yazı), `mod` (`tam` veya `kart`), `bosluk`.
+`baslik` (en çok 100 karakter), `aciklama`, `etiketler`, `kaynaklar`, isteğe bağlı `ses`, `hiz`, `yapay_gorsel`, `kapanis` (son ekrandaki kısa yazı, her videoda farklı); `sahneler`: `soz`, `ara` (İngilizce kısa fotoğraf araması), isteğe bağlı `dosya`, `vurgu` (üstte büyük yazı), `mod` (`tam`, `genis` = yatay fotoğraf büyük, `kart` = fotoğrafın tamamı, yalnızca şema ve karşılaştırma için), `odak` (konunun yatay yeri, 0 sol, 1 sağ), `bosluk`.
 Rakamları `soz` içinde yazıyla yaz ("nineteen oh eight" gibi okunuş gerekiyorsa).
 
 ## Onay kontrol listesi

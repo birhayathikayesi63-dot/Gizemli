@@ -18,17 +18,19 @@
  "sahneler": [
   {
    "soz": "This is Saturn's north pole. Yes, that's a hexagon.",
-   "dosya": "File:Saturn - July 24 2013 (48594309686).jpg"
+   "dosya": "File:Saturn - July 24 2013 (48594309686).jpg",
+   "vurgu": "HEXAGON"
   },
   {
    "soz": "Two Earths would fit across it.",
    "dosya": "File:PIA20513 - Basking in Light.jpg",
-   "vurgu": "2 EARTHS",
-   "mod": "kart"
+   "mod": "genis",
+   "odak": 0.2
   },
   {
    "soz": "Voyager caught the first glimpse in the early eighties.",
-   "dosya": "File:Voyager spacecraft.jpg"
+   "dosya": "File:Voyager spacecraft.jpg",
+   "odak": 0.38
   },
   {
    "soz": "When Cassini arrived, the pole was in winter darkness.",
@@ -41,12 +43,15 @@
   },
   {
    "soz": "It's a jet stream, bent into six sides.",
-   "dosya": "File:Saturn's Hex Color 2013.jpg"
+   "dosya": "File:Saturn's Hex Color 2013.jpg",
+   "mod": "genis",
+   "odak": 0.5
   },
   {
    "soz": "In the middle, a storm with an eye fifty times bigger than a hurricane's.",
    "dosya": "File:Saturn north polar vortex false color.jpg",
-   "vurgu": "50x"
+   "vurgu": "50x",
+   "mod": "genis"
   },
   {
    "soz": "In four years, it turned from blue to gold.",
@@ -61,5 +66,6 @@
    "soz": "But why only the north pole? Saturn is keeping that to itself.",
    "dosya": "File:Saturn's northern hemisphere (close-up).jpg"
   }
- ]
+ ],
+ "kapanis": "More strange worlds soon"
 }

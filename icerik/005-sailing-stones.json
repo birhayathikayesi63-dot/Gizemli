@@ -27,34 +27,39 @@
   {
    "soz": "For over sixty years, no one ever saw one move.",
    "dosya": "File:Racetrack, Death Valley National Park.jpg",
-   "mod": "kart"
+   "odak": 0.55
   },
   {
    "soz": "Hurricane winds? Slippery algae?",
-   "dosya": "File:Racetrack playa mud tracks.jpg"
+   "dosya": "File:Racetrack playa mud tracks.jpg",
+   "odak": 0.3
   },
   {
    "soz": "So one team put GPS on fifteen rocks, and waited two years.",
    "dosya": "File:Racetrack9.jpg",
-   "mod": "kart"
+   "odak": 0.75
   },
   {
    "soz": "Then a shallow pond formed, and froze.",
-   "dosya": "File:Racetrack17.jpg"
+   "dosya": "File:Racetrack15.jpg",
+   "odak": 0.62
   },
   {
    "soz": "By midday the ice broke into sheets, thin as window glass.",
-   "dosya": "File:Racetrack11.jpg",
-   "mod": "kart"
+   "dosya": "File:Racetrack11.jpg"
   },
   {
    "soz": "A light breeze pushed the ice. The ice pushed the rocks. More than sixty, in one day.",
    "dosya": "File:Racetrack playa 2013-12-20.jpg",
-   "vurgu": "DEC 20, 2013"
+   "vurgu": "DEC 20, 2013",
+   "mod": "genis",
+   "odak": 0.3
   },
   {
    "soz": "They crept so slowly that tourists may have watched, and never noticed.",
-   "dosya": "File:Racetrack13.jpg"
+   "dosya": "File:Racetrack13.jpg",
+   "odak": 0.66
   }
- ]
+ ],
+ "kapanis": "Solved. The next one isn't."
 }

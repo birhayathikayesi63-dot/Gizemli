@@ -9,6 +9,7 @@ SAHTE = os.environ.get("SAHTE") == "1"
 KOK = pathlib.Path(__file__).parent
 CIKTI = KOK / "cikti"
 UA = "StillUnknownBot/1.0 (https://github.com/birhayathikayesi63-dot/gizemli)"
+KAPANIS = 1.4  # kapanış yazısının süresi (sn)
 SARI, BEYAZ = (255, 209, 64), (255, 255, 255)
 _k = None
 
@@ -187,24 +188,29 @@ def yazi(boy):
     return ImageFont.truetype(str(KOK / "font" / "Poppins-Bold.ttf"), boy)
 
 
-def sahne_hazirla(r, mod):
-    """tam: ekranı kaplar, kamera gezer. kart: bulanık zeminde bütün fotoğraf."""
+def sahne_hazirla(r, mod, odak=.5):
+    """tam: ekranı kaplar, kamera gezer. genis: yatay fotoğrafın ortası büyük kart.
+    kart: bulanık zeminde bütün fotoğraf. odak: konunun yatay yeri (0 sol, 1 sağ)."""
     r = ImageOps.autocontrast(r, cutoff=.3)
     oran = r.width / r.height
     if mod is None:
-        mod = "kart" if oran > 1.9 or (oran > 1.2 and r.height < 1000) else "tam"
-    if mod == "kart":
+        mod = "genis" if oran > 1.9 or (oran > 1.2 and r.height < 1000) else "tam"
+    if mod in ("kart", "genis"):
         z = ImageOps.fit(r, (270, 480)).filter(ImageFilter.GaussianBlur(12)).resize((1300, 2311))
-        z = Image.eval(z, lambda v: int(v * .42))
-        k = ImageOps.contain(r, (1160, 1150), Image.LANCZOS)
-        return mod, z, k
+        z = Image.eval(z, lambda v: int(v * .6))
+        if mod == "genis" and oran > .8:  # yalnızca yanlardan kırpar
+            g = round(r.height * .8)
+            sol = round(min(max(r.width * odak - g / 2, 0), r.width - g))
+            r = r.crop((sol, 0, sol + g, r.height))
+        k = ImageOps.contain(r, (1160, 1450 if mod == "genis" else 1150), Image.LANCZOS)
+        return mod, z, k, odak
     o = max(1240 / r.width, 2204 / r.height)
     b = r.resize((math.ceil(r.width * o), math.ceil(r.height * o)), Image.LANCZOS)
-    return mod, b, None
+    return mod, b, None, odak
 
 
 def kare(haz, p, i):
-    mod, b, k = haz
+    mod, b, k, odak = haz
     e = p * p * (3 - 2 * p) * .5 + p * .5
     yon = 1 if i % 2 == 0 else -1
     if mod == "tam":
@@ -215,7 +221,7 @@ def kare(haz, p, i):
             vh = b.height; vw = vh * W / H
         bos = b.width - vw
         gez = min(bos, 620)
-        x = bos / 2 + yon * gez * (e - .5)
+        x = min(max(bos * odak + yon * gez * (e - .5), 0), bos)
         y = (b.height - vh) * (.5 + .3 * yon * (e - .5))
         f = b.transform((W, H), Image.AFFINE, (vw / W, 0, x, 0, vh / H, y), Image.BICUBIC)
     else:
@@ -280,13 +286,13 @@ def vurgu_ciz(f, metin, q):
     d.text((W / 2, 330), metin, font=yazi(boy), fill=SARI, stroke_width=10, stroke_fill=(0, 0, 0), anchor="mm")
 
 
-def kapanis(f, q):
+def kapanis(f, q, soz):
     k = min(1, q / .35)
     f = Image.blend(f, Image.new("RGB", f.size, (6, 8, 14)), .78 * k)
     d = ImageDraw.Draw(f)
     r = lambda c: tuple(int(v * k) for v in c)
     d.text((W / 2, 840), "STILL UNKNOWN", font=yazi(112), fill=r(SARI), anchor="mm")
-    d.text((W / 2, 980), "Follow for the next mystery", font=yazi(56), fill=r(BEYAZ), anchor="mm")
+    d.text((W / 2, 980), soz, font=yazi(56), fill=r(BEYAZ), anchor="mm")
     return f
 
 
@@ -330,16 +336,16 @@ def uret(yol):
         r, bilgi, liste = gorsel_bul(s, kullanilan)
         ses = seslendir(s["soz"], ic.get("ses", "am_michael"), ic.get("hiz", 1.05))
         bos = s.get("bosluk", .22)
-        gor.append({"s": s, "haz": sahne_hazirla(r, s.get("mod")), "bilgi": bilgi, "liste": liste,
+        gor.append({"s": s, "haz": sahne_hazirla(r, s.get("mod"), s.get("odak", .5)), "bilgi": bilgi, "liste": liste,
                     "bas": 0 if i == 0 else t - .08, "gr": kelime_zamanla(s["soz"], t, t + len(ses) / HZ)})
         parca += [ses, np.zeros(int(bos * HZ), np.float32)]
         t += len(ses) / HZ + bos
         gor[-1]["bit"] = t - .08
         print(f"  {i+1}. {bilgi['dosya']} [{bilgi['lisans_ad']}]")
     kap = t
-    t += 1.9
+    t += KAPANIS
     gor[-1]["bit"] = t
-    parca.append(np.zeros(int(1.9 * HZ), np.float32))
+    parca.append(np.zeros(int(KAPANIS * HZ), np.float32))
     x = np.concatenate(parca)
     m = muzik(len(x), int(ozet, 16) % 2 ** 32, [g["bas"] for g in gor[1:]] + [kap])
     import wave
@@ -375,7 +381,7 @@ def uret(yol):
                 if gr[0][1] <= z < gr[-1][2] + .12 and not any(h[0][1] <= z for h in g["gr"] if h[0][1] > gr[0][1]):
                     altyazi(ImageDraw.Draw(f), gr, z)
         else:
-            f = kapanis(f, z - kap)
+            f = kapanis(f, z - kap, ic.get("kapanis", "Follow for the next mystery"))
         if j in orta:
             kucuk.append(f.resize((270, 480)))
         ff.stdin.write(f.tobytes())
