@@ -1,0 +1,22 @@
+name: Cocuk yayinla
+on:
+  push:
+    branches: [cocuk-deneme]
+    paths: ["cocuk/onay.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: cocuk-yayinla
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 cocuk/yayinla.py
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      - if: always()
+        run: |
+          [ -f cocuk/durum.json ] || exit 0
+          python3 -c "import kaydet; kaydet.kimlik(); kaydet.dala_yaz(['cocuk/durum.json'], 'Cocuk yayin durumu')"

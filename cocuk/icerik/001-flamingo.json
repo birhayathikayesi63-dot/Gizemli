@@ -88,5 +88,13 @@
    "bosluk": 0.06
   }
  ],
- "okuma": "001-flamingo.wav"
+ "okuma": "001-flamingo.wav",
+ "ek_kunye": [
+  {
+   "dosya": "File:American flamingo (Phoenicopterus ruber) (43886515490).jpg",
+   "lisans_ad": "CC BY 2.0",
+   "yazar": "Andrew Cannizzaro",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:American_flamingo_(Phoenicopterus_ruber)_(43886515490).jpg"
+  }
+ ]
 }
