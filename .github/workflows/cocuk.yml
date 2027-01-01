@@ -6,7 +6,17 @@ on:
 permissions:
   contents: write
 jobs:
+  ornek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q piper-tts && python cocuk/ornek.py
+      - run: python3 -c "import kaydet; kaydet.kimlik(); kaydet.dala_yaz(['cocuk/ornek'], 'Ses ornekleri')"
   cocuk:
+    strategy:
+      fail-fast: false
+      matrix:
+        video: [001-flamingo, 002-ahtapot]
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -18,12 +28,13 @@ jobs:
       - run: |
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q chatterbox-tts faster-whisper "setuptools<81"
-      - run: python cocuk/cocuk.py
+      - run: python cocuk/cocuk.py ${{ matrix.video }}
       - if: always()
         run: |
-          python - <<'PY'
-          import sys; sys.path.insert(0, ".")
-          import kaydet, subprocess
-          kaydet.kimlik(); subprocess.run("git rm -rq --cached cocuk/cikti; git add -f cocuk/cikti/*.mp4 cocuk/ses", shell=True)
-          import pathlib; pathlib.Path("cocuk/kontrol").mkdir(exist_ok=True); pathlib.Path("cocuk/kontrol/.gitkeep").touch(); kaydet.dala_yaz(["cocuk/kontrol"], "Cocuk denemesi videosu")
-          PY
+          mkdir -p cocuk/ses cocuk/cikti cocuk/kontrol
+          if ls -t cocuk/cikti/${{ matrix.video }}-*.mp4 >/dev/null 2>&1; then
+            YENI=$(python -c "import sys; sys.path.insert(0,'.'); import uret, pathlib; print(uret.ozet_al(pathlib.Path('cocuk/icerik/${{ matrix.video }}.json')))")
+            for f in cocuk/cikti/${{ matrix.video }}-*.mp4; do case "$f" in *$YENI*) git add -f "$f";; *) git rm -q --cached "$f" || true;; esac; done
+          fi
+          git add cocuk/ses || true
+          python -c "import sys; sys.path.insert(0,'.'); import kaydet; kaydet.kimlik(); kaydet.dala_yaz(['cocuk/kontrol'], 'Cocuk denemesi: ${{ matrix.video }}')"

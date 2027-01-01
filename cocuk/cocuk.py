@@ -34,6 +34,8 @@ def zemin(n):
 def sahne_hazirla(r, mod):
     n = _sayac[1]; _sayac[1] += 1
     sh = SAHNE[n]
+    if "kirp" in sh:
+        a, b, c, e = sh["kirp"]; r = r.crop((int(a * r.width), int(b * r.height), int(c * r.width), int(e * r.height)))
     if mod == "tam":
         if "odak" in sh and r.width > r.height * .65:  # konu kadrajın ortasında kalsın
             g = int(r.height * .62); x = int(min(max(0, sh["odak"] * r.width - g / 2), r.width - g))
@@ -52,7 +54,10 @@ def cerceve(k):
 
 def simge(ad):
     im = Image.new("RGBA", (200, 200)); d = ImageDraw.Draw(im)
-    if ad == "GÜNEŞ":
+    if ad[0] == "#":
+        d.polygon([(100, 14), (44, 112), (156, 112)], fill=ad); d.ellipse((38, 72, 162, 190), fill=ad)
+        d.arc((62, 98, 138, 168), 100, 180, fill=(255, 255, 255), width=10)
+    elif ad == "GÜNEŞ":
         for j in range(12):
             c, s_ = math.cos(j * math.pi / 6), math.sin(j * math.pi / 6)
             d.line((100 + 62 * c, 100 + 62 * s_, 100 + 90 * c, 100 + 90 * s_), fill=(255, 160, 40), width=12)
@@ -68,18 +73,19 @@ def simge(ad):
     return im
 
 
-def soru_kare(z, p):
+def soru_kare(z, p, sh):
     """Üç seçenek sırayla zıplar, konuşma bitince 3-2-1 sayar."""
     f = z.crop((110, 180, 110 + u.W, 180 + u.H)).copy(); d = ImageDraw.Draw(f)
-    d.text((u.W / 2, 250), "SENCE NEDEN?", font=u.yazi(112), fill=u.BEYAZ, stroke_width=11, stroke_fill=LACI, anchor="mm")
-    for j, (ad, bas) in enumerate((("GÜNEŞ", .20), ("YAĞMUR", .32), ("YEMEK", .46))):
+    d.text((u.W / 2, 250), sh.get("ust", "SENCE NEDEN?"), font=u.yazi(104), fill=u.BEYAZ, stroke_width=11, stroke_fill=LACI, anchor="mm")
+    sec = sh.get("secenek") or [["GÜNEŞ"] * 2, ["YAĞMUR"] * 2, ["YEMEK"] * 2]
+    for j, ((ad, im), bas) in enumerate(zip(sec, (.20, .32, .46))):
         q = (p - bas) / .06
         if q <= 0: continue
         s_ = min(1, q) * (1 + .12 * math.sin(min(1, q) * math.pi))
         w, h, y = 780 * s_, 230 * s_, 460 + j * 270
         d.rounded_rectangle((u.W / 2 - w / 2, y - h / 2, u.W / 2 + w / 2, y + h / 2), 60, fill=(255, 255, 255), outline=LACI, width=9)
         if q >= 1:
-            ik = SIMGE[ad].resize((170, 170), Image.LANCZOS); f.paste(ik, (195, y - 85), ik)
+            ik = simge(im).resize((170, 170), Image.LANCZOS); f.paste(ik, (195, y - 85), ik)
             d.text((620, y), ad, font=u.yazi(96), fill=LACI, anchor="mm")
     if p > .70:
         q = (p - .70) / .30 * 3; n = 3 - min(2, int(q)); g = 1.35 - .35 * min(1, (q % 1) / .3)
@@ -89,7 +95,18 @@ def soru_kare(z, p):
     return f
 
 
-SIMGE = {a: simge(a) for a in ("GÜNEŞ", "YAĞMUR", "YEMEK")}
+def kalpler(f, n, t, dur):
+    """Atan kalpler; dur=1 olunca grileşip durur."""
+    renk = tuple(int(a * (1 - dur) + b * dur) for a, b in zip((255, 64, 92), (150, 155, 165)))
+    bas = {3: (-1, 0, 1), 2: (-.5, .5), 1: (0,)}[n]; taban = 150 if n == 1 else 112
+    for j, x in enumerate(bas):
+        v = (t * 1.5 + j * .12) % 1
+        b = taban * (1 + .16 * (1 - dur) * (math.exp(-v * 9) + .6 * math.exp(-((v - .28) * 9) ** 2)))
+        q = np.linspace(0, 2 * np.pi, 60); X = 16 * np.sin(q) ** 3; Y = 13 * np.cos(q) - 5 * np.cos(2 * q) - 2 * np.cos(3 * q) - np.cos(4 * q)
+        cx, cy = u.W / 2 + x * 270, 300
+        d = ImageDraw.Draw(f); pt = lambda o: [(cx + xx * o / 16, cy - yy * o / 16) for xx, yy in zip(X, Y)]
+        d.polygon(pt(b + 20), fill=(255, 255, 255)); d.polygon(pt(b), fill=renk)
+        d.ellipse((cx - b * .62, cy - b * .55, cx - b * .3, cy - b * .28), fill=(255, 255, 255))
 _eski_hazirla, _eski_kare = u.sahne_hazirla, u.kare
 u.sahne_hazirla = sahne_hazirla
 
@@ -122,7 +139,7 @@ KAR = {(a, g): karakter(a, g) for a in range(3) for g in (0, 1)}
 def kare(haz, p, i):
     mod, z, k = haz
     if mod == "soru":
-        f = soru_kare(z, p)
+        f = soru_kare(z, p, SAHNE[i])
     else:
         if mod == "kart":
             k, gri = k
@@ -134,6 +151,8 @@ def kare(haz, p, i):
             haz = (mod, z, cerceve(k))
         f = _eski_kare(haz, p, i)
     _sayac[0] += 1; t = _sayac[0] / u.FPS
+    if SAHNE[i].get("kalp"):
+        kalpler(f, SAHNE[i]["kalp"], t, min(1, max(0, (p - .72) / .1)) if SAHNE[i].get("dur") else 0)
     a = int(1.5 + 1.5 * math.sin(t * 17) * math.cos(t * 5.3)) % 3
     zip_ = 110 * math.sin(math.pi * p / .16) if p < .16 else 0  # her sahnede sevinçle zıplar
     k = KAR[(a, t % 3.4 < .14)].rotate(4 * math.sin(t * 2.6) + zip_ / 9, resample=Image.BICUBIC)
@@ -195,18 +214,24 @@ if not u.SAHTE:
     torch.load = lambda *a, **k: _yukle(*a, **{**k, "map_location": "cpu"})  # kütüphane ekran kartı arıyor
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
     from faster_whisper import WhisperModel
-    tts, kulak = ChatterboxMultilingualTTS.from_pretrained(device="cpu"), WhisperModel("small", device="cpu", compute_type="int8")
+    import inspect, urllib.request
+    ek = {"t3_model": "v3"} if "t3_model" in inspect.signature(ChatterboxMultilingualTTS.from_pretrained).parameters else {}
+    print("  ses modeli", ek or "standart")
+    tts, kulak = ChatterboxMultilingualTTS.from_pretrained(device="cpu", **ek), WhisperModel("small", device="cpu", compute_type="int8")
+    ORNEK = "turkce-ornek.flac"  # modeli yapan firmanın kendi Türkçe örnek konuşmacısı: yabancı aksanı önler
+    urllib.request.urlretrieve("https://storage.googleapis.com/chatterbox-demo-samples/mtl_prompts/tr_m.flac", ORNEK)
+    tts.prepare_conditionals(ORNEK, exaggeration=.55)
     sade = lambda s: re.sub(r"[^\w ]", "", s.replace("I", "ı").replace("İ", "i").lower())
 
     def seslendir(metin, ses, hiz):
         """Her cümleyi birkaç kez okutur, geri dinleyip en temiz olanı seçer; beğenileni saklar."""
-        yol = KOK / "ses" / (hashlib.sha256(metin.encode()).hexdigest()[:12] + ".npz")
+        yol = KOK / "ses" / (hashlib.sha256(("tr_m|" + metin).encode()).hexdigest()[:12] + ".npz")
         if yol.exists():
             return np.load(yol)["a"].astype(np.float32) / 32767
         en = (0, None)
         for tohum in (11, 22, 33, 44, 55):
             torch.manual_seed(tohum)
-            a = tts.generate(metin, language_id="tr", exaggeration=.65, cfg_weight=.35).squeeze(0).numpy().astype(np.float32)
+            a = tts.generate(metin, language_id="tr", exaggeration=.55, cfg_weight=.5).squeeze(0).numpy().astype(np.float32)
             i = np.flatnonzero(np.abs(a) > .02); a = a[max(0, i[0] - 480): i[-1] + 1440]
             duy = " ".join(s.text for s in kulak.transcribe(np.interp(np.arange(0, len(a), 1.5), np.arange(len(a)), a).astype(np.float32), language="tr", beam_size=5)[0])
             puan = difflib.SequenceMatcher(None, sade(metin), sade(duy.replace("2-3", "iki üç"))).ratio()
@@ -224,6 +249,7 @@ if not u.SAHTE:
 
 if __name__ == "__main__":
     for y in sorted((KOK / "icerik").glob("*.json")):
+        if sys.argv[1:] and y.stem not in sys.argv[1:]: continue
         ic = json.loads(y.read_text(encoding="utf-8"))
         SAHNE[:] = ic["sahneler"]; SIRADAKI[0] = ic.get("siradaki", ""); _sayac[:] = [0, 0]
         u.uret(y)

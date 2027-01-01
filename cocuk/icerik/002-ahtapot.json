@@ -1,0 +1,18 @@
+{
+ "baslik": "Ahtapotun Neden 3 Kalbi Var?",
+ "aciklama": "Üç kalp, mavi kan, sekiz kol! Ahtapotun kalpleri ne işe yarar? Cevabı bulabilecek misin?",
+ "etiketler": ["ahtapot", "çocuklar için bilim", "deniz hayvanları", "meraklı sorular"],
+ "kaynaklar": ["https://www.livescience.com/how-many-hearts-does-an-octopus-have", "https://www.discoverwildlife.com/animal-facts/marine-animals/why-octopuses-have-three-hearts-when-three-are-better-than-one"],
+ "siradaki": "Penguenler neden üşümez?",
+ "sahneler": [
+  {"soz": "Ahtapotun tam üç tane kalbi var!", "dosya": "File:Octopus vulgaris - Justin Philbois - 322883970.jpeg", "mod": "tam", "odak": 0.5, "kalp": 3, "bosluk": 0.12},
+  {"soz": "Peki, kanı ne renk? Kırmızı mı, yeşil mi, yoksa mavi mi?", "dosya": "File:Octopus cyanea 393020925.jpg", "mod": "soru", "ust": "KANI NE RENK?", "secenek": [["KIRMIZI", "#e8404f"], ["YEŞİL", "#45b85c"], ["MAVİ", "#3c96ff"]], "bosluk": 1.5},
+  {"soz": "Doğru cevap, mavi!", "dosya": "File:Octopus vulgaris - Raffaele Maiorano - 157304261.jpeg", "mod": "kart", "vurgu": "MAVİ!", "bosluk": 0.15},
+  {"soz": "Ama mavi kan, oksijeni bizim kanımız kadar kolay taşıyamaz.", "dosya": "File:Octopus cyanea 138900133.jpg", "mod": "kart", "bosluk": 0.15},
+  {"soz": "Bu yüzden iki kalp, kanı solungaçlara gönderir.", "dosya": "File:Giant Pacific Octopus.jpg", "mod": "kart", "kalp": 2, "bosluk": 0.12},
+  {"soz": "Üçüncü kalp ise, kanı bütün vücuda pompalar.", "dosya": "File:Giant Pacific Octopus (Octopus dofleini) (7007259144).jpg", "mod": "kart", "kalp": 1, "bosluk": 0.2},
+  {"soz": "Şimdi, en şaşırtıcı kısım! Ahtapot yüzerken, bu kalp durur.", "dosya": "File:Octopus cyanea 251606691.jpg", "mod": "kart", "kirp": [0, 0, 1, 0.9], "kalp": 1, "dur": true, "bosluk": 0.15},
+  {"soz": "Ahtapot da çabuk yorulur. O yüzden, yüzmek yerine yürümeyi sever!", "dosya": "File:Octopus-vulgaris-3.jpg", "mod": "kart", "bosluk": 0.15},
+  {"soz": "Üç kalp, mavi kan, sekiz kol. Tam bir süper kahraman!", "dosya": "File:Octopus' Hugging Face (52543964660).jpg", "mod": "kart", "bosluk": 0.1}
+ ]
+}
