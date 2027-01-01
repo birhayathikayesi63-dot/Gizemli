@@ -1,48 +1,54 @@
-kategori:Category:Roman dodecahedra
-kategori:Category:Gallo-Roman dodecahedra
-kategori:Category:Roman dodecahedron
-kategori:Category:Roman dodecahedra in Germany
-kategori:Category:Roman dodecahedra in France
-ilk:Roman dodecahedr
-ilk:Dodecahedron
-ilk:Dodekaeder
-ilk:Pentagondodekaeder
-ilk:Dodécaèdre
-ilk:Dodecaèdre
-ilk:Dodecaedr
-ilk:Römischer Dodekaeder
-ilk:Roman icosahedron
-ilk:Gallo-Roman
-ilk:Society of Antiquaries
-ilk:Norton Disney
-ilk:Roman coin hoard
-ilk:Roman surveyor
-ilk:Groma
-ilk:Nålebinding
-ilk:Nalbinding
-ilk:Roman candle
-ilk:Roman bronze
+ilk:Knitting
+ilk:Knitted glove
+ilk:Hand knitting
+ilk:Gloves
+ilk:Candle in
+ilk:Candle flame
+ilk:Burning candle
+ilk:Beeswax
+ilk:Bronze casting
+ilk:Bronze pour
+ilk:Molten bronze
+ilk:Molten metal
+ilk:Foundry
+ilk:Zodiac mosaic
+ilk:Zodiac
+ilk:Milky Way
+ilk:Starry
+ilk:Lincolnshire field
+ilk:Lincolnshire
+ilk:Hertfordshire field
+ilk:Ploughed field
+ilk:Cathédrale Saint-Pierre de Genève
+ilk:Geneva Cathedral
+ilk:Genève, cathédrale
+ilk:St. Pierre Cathedral
+ilk:Roman sock
+ilk:Sock
+ilk:Theodolite
+ilk:Dioptra
+ilk:Roman army
+ilk:Roman legion
+ilk:Roman soldiers
+ilk:Forum Romanum
+ilk:Roman Forum
+ilk:Colosseum
+ilk:Pliny
+ilk:Vitruvius
+ilk:Papyrus
+ilk:Krefeld
+ilk:Gellep
+ilk:Roman glass
+ilk:Druids
+ilk:Stonehenge
 ilk:Plato
-ilk:Timaeus
-ilk:Kepler solid
-ilk:Platonic solid
-ilk:Druid
-ilk:Roman dice
-ilk:Roman grave
-ilk:Óc Eo
-ilk:Oc Eo
-ilk:Lincoln Museum
-ilk:Saalburg
-ilk:Hadrian's Wall
-ilk:Roman Gaul
-ilk:Gallic Empire
-ilk:Roman road
-ilk:Lost wax
-ilk:Lost-wax
-ilk:Jublains
-ilk:Archaeological excavation
-ilk:Knitting glove
-ilk:Roman villa mosaic
-ilk:Coptic sock
-ilk:Roman zodiac
-ilk:Roman temple
+ilk:Head of Plato
+ilk:School of Athens
+ilk:Roman Britain
+ilk:Trier Porta Nigra
+ilk:Porta Nigra
+ilk:Gladiator mosaic
+ilk:Roman mosaic
+ilk:Carved stone ball
+ilk:Lydney
+ilk:Postumus
