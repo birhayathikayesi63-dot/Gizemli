@@ -2,6 +2,6 @@
 002-dodecahedron 315b4378d5
 003-tunguska 2e282fa7d9
 004-voynich b6534b4722
-005-sailing-stones f6edb9c0d5
-006-saturn-hexagon 96d63d72b2
-007-pyramid-void 2f5c46ca6e
+005-sailing-stones ac1ba03c55
+006-saturn-hexagon e785c90319
+007-pyramid-void 3e6cd36496
