@@ -1,0 +1,65 @@
+{
+ "baslik": "Saturn Has a Hexagon Twice as Wide as Earth",
+ "aciklama": "A six-sided jet stream has circled Saturn's north pole for decades. Cassini saw it in the dark, watched the Sun rise over it and saw it change color. Lab experiments can copy the shape, but why it lasts so long, and why only the north has one, is still being worked out.",
+ "etiketler": [
+  "saturn",
+  "saturn hexagon",
+  "cassini",
+  "space facts",
+  "nasa images",
+  "shorts"
+ ],
+ "kaynaklar": [
+  "https://science.nasa.gov/mission/cassini/science/saturn/hexagon-in-motion",
+  "https://www.jpl.nasa.gov/news/nasas-cassini-spacecraft-obtains-best-views-of-saturn-hexagon/",
+  "https://en.wikipedia.org/wiki/Saturn%27s_hexagon"
+ ],
+ "ses": "am_fenrir",
+ "sahneler": [
+  {
+   "soz": "This is the north pole of Saturn. Yes, that is a hexagon.",
+   "dosya": "File:PIA20513 - Basking in Light.jpg",
+   "mod": "kart"
+  },
+  {
+   "soz": "You could fit two Earths across it, side by side.",
+   "dosya": "File:Saturn - July 24 2013 (48594309686).jpg",
+   "vurgu": "2 EARTHS"
+  },
+  {
+   "soz": "Voyager caught the first glimpse in the early eighties.",
+   "dosya": "File:Voyager spacecraft.jpg"
+  },
+  {
+   "soz": "When Cassini arrived, the pole was in winter darkness.",
+   "dosya": "File:Cassini Saturn Orbit Insertion.jpg"
+  },
+  {
+   "soz": "So it looked in infrared. And there it was.",
+   "dosya": "File:PIA09188.jpg",
+   "mod": "kart"
+  },
+  {
+   "soz": "It's a jet stream, bent into six sides.",
+   "dosya": "File:Saturn's Hex Color 2013.jpg"
+  },
+  {
+   "soz": "In the middle, a storm. Its eye is fifty times bigger than a hurricane's.",
+   "dosya": "File:Saturn north polar vortex false color.jpg",
+   "vurgu": "50x"
+  },
+  {
+   "soz": "In four years, the hexagon turned from blue to gold.",
+   "dosya": "File:PIA21049 Changing Colors in Saturn's North.jpg",
+   "mod": "kart"
+  },
+  {
+   "soz": "Scientists can copy the shape in a spinning tank of water.",
+   "dosya": "File:Saturn north polar hexagon 2012-11-27.jpg"
+  },
+  {
+   "soz": "But why only the north pole has one? Saturn is keeping that to itself.",
+   "dosya": "File:Saturn's northern hemisphere (close-up).jpg"
+  }
+ ]
+}

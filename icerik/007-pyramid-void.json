@@ -1,0 +1,60 @@
+{
+ "baslik": "There's a Hidden Space Inside the Great Pyramid",
+ "aciklama": "In 2017, particles from space revealed a large void above the Grand Gallery of the Great Pyramid. A smaller corridor nearby was seen by camera in 2023. The big one has never been entered, and its purpose is not known.",
+ "etiketler": [
+  "great pyramid",
+  "ancient egypt",
+  "scanpyramids",
+  "archaeology",
+  "hidden chamber",
+  "shorts"
+ ],
+ "kaynaklar": [
+  "https://www.livescience.com/cosmic-rays-reveal-hidden-30-foot-long-corridor-in-egypts-great-pyramid",
+  "https://en.wikipedia.org/wiki/ScanPyramids",
+  "https://www.arabnews.com/middle-east/egyptian-team-begins-new-phase-of-research-into-hidden-void-in-great-pyramid-3014264",
+  "https://www.ancient-origins.net/news-history-archaeology/great-pyramid-big-void-nine-years-scanpyramids-sound-waves-00128508"
+ ],
+ "ses": "am_michael",
+ "sahneler": [
+  {
+   "soz": "Inside the Great Pyramid, there's a space no one alive has entered.",
+   "dosya": "File:Great Pyramid of Giza and Egyptian sky.jpg"
+  },
+  {
+   "soz": "It's about a hundred feet long, above the Grand Gallery.",
+   "dosya": "File:Kheops-coupe.jpg",
+   "vurgu": "100 FEET",
+   "mod": "kart"
+  },
+  {
+   "soz": "Nobody drilled to find it. They used particles from space.",
+   "dosya": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (47902754851).jpg"
+  },
+  {
+   "soz": "Muons rain down through solid stone. Where there's a gap, more get through.",
+   "dosya": "File:Great Pyramid of Giza.JPG"
+  },
+  {
+   "soz": "So scientists put detectors inside, and counted.",
+   "dosya": "File:Detectors installed in the DC and in the MC.png",
+   "mod": "kart"
+  },
+  {
+   "soz": "The same trick exposed a smaller corridor behind the old entrance.",
+   "dosya": "File:Giseh 51.jpg"
+  },
+  {
+   "soz": "In twenty twenty-three, a tiny camera slipped in. It looked empty.",
+   "dosya": "File:Entrée-grande-pyramide.jpg"
+  },
+  {
+   "soz": "But the big one? No camera has reached it. A ramp? A chamber? There's no proof of either.",
+   "dosya": "File:Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (40936205113).jpg"
+  },
+  {
+   "soz": "Now a team is scanning it with sound, without moving a single stone.",
+   "dosya": "File:Khufu, Khafre, Menkaure (30940763388).jpg"
+  }
+ ]
+}
