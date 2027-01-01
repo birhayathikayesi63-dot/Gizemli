@@ -1,0 +1,24 @@
+name: Uzun yayinla
+on:
+  push:
+    paths: ["uzun-onay.txt"]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: uzun-yayinla
+jobs:
+  yayinla:
+    if: github.ref == 'refs/heads/uzun-deneme'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 yayinla_uzun.py
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+      - if: always()
+        run: |
+          [ -f uzun-durum.json ] || exit 0
+          python3 -c "import kaydet; kaydet.kimlik(); kaydet.dala_yaz(['uzun-durum.json'], 'Uzun yayin durumu')"
