@@ -20,6 +20,14 @@
   "https://nunc.ch/en/gallo-roman-dodecahedron-twelve-faces-zero-answers/",
   "https://en.wikipedia.org/wiki/History_of_knitting"
  ],
+ "kapak": {
+  "dosya": "Dodekaeder-Bad Canstatt148984.jpg",
+  "satir": [
+   "130 FOUND",
+   "NOBODY",
+   "KNOWS WHY"
+  ]
+ },
  "ses": "bm_george",
  "hiz": 1.0,
  "son_ekran": 10,
@@ -42,6 +50,12 @@
   {
    "soz": "No Roman writer mentions it. No Roman picture shows it.",
    "dosya": "Roman Papyrus Scroll Fragment of the Odyssey, Egypt, 100-1 BC (10455069624).jpg",
+   "kirp": [
+    0.2,
+    0.3,
+    0.8,
+    0.82
+   ],
    "etiket": "Ancient papyrus scroll"
   },
   {
@@ -83,6 +97,12 @@
    "soz": "It's the first one on record. And the puzzle has been open ever since.",
    "dosya": "Much Hadham Galllo-Roman dodecahedron.jpg",
    "mod": "kart",
+   "kirp": [
+    0.02,
+    0.31,
+    0.99,
+    0.66
+   ],
    "etiket": "A different Hertfordshire find, Much Hadham"
   },
   {
@@ -235,6 +255,12 @@
    "soz": "Wrap yarn around the knobs, pull it through a hole, and you can make the finger of a glove. People have done it, on camera, with modern copies.",
    "dosya": "Gloves, 19th century (CH 18606535).jpg",
    "mod": "kart",
+   "kirp": [
+    0,
+    0,
+    1,
+    0.5
+   ],
    "etiket": "Gloves, 19th century"
   },
   {
@@ -258,7 +284,7 @@
    "soz": "That's more than six hundred years after the last of these objects was in use.",
    "tur": "yazi",
    "ana": "600+ YEARS TOO EARLY",
-   "boy": 150
+   "boy": 116
   },
   {
    "soz": "Second, the holes. On a knitting frame, the size of the tube comes from the knobs, not from the hole. So why make every hole different?",
@@ -342,7 +368,11 @@
    "soz": "None of these is impossible. But none of them has the evidence.",
    "tur": "liste",
    "ust": "THE SUSPECTS",
-   "yeni": 4,
+   "yeni": [
+    2,
+    3,
+    4
+   ],
    "madde": [
     [
      "Measuring tool",
@@ -447,9 +477,8 @@
   },
   {
    "soz": "So what was lying around them when they were buried?",
-   "dosya": "Archaeological excavation at Magasini st, Tartu. 2025. Kaseorg, M. (2).jpg",
-   "mod": "kart",
-   "etiket": "Excavation, Estonia (for illustration)"
+   "dosya": "Archaeological excavation, Alvastra, Östergötland, Sweden.jpg",
+   "etiket": "Excavation, Sweden (for illustration)"
   },
   {
    "soz": "More than half come from towns and settlements. Others come from army camps.",
@@ -458,11 +487,13 @@
    "veri": [
     [
      "Towns and settlements",
-     52
+     52,
+     "over 50%"
     ],
     [
      "Army camps",
-     19
+     19,
+     "under 20%"
     ],
     [
      "Sacred places",
@@ -497,11 +528,13 @@
    "veri": [
     [
      "Towns and settlements",
-     52
+     52,
+     "over 50%"
     ],
     [
      "Army camps",
-     19
+     19,
+     "under 20%"
     ],
     [
      "Sacred places",
@@ -559,7 +592,7 @@
   },
   {
    "soz": "It's the second to last day of the dig.",
-   "dosya": "Archaeological excavation at Magasini st, Tartu. 2025. Kaseorg, M. (5).jpg",
+   "dosya": "Archaeological excavation at Magasini st, Tartu. 2025. Kaseorg, M. (3).jpg",
    "mod": "kart",
    "etiket": "Excavation, Estonia (for illustration)"
   },
@@ -578,7 +611,7 @@
     ],
     [
      "NO WEAR",
-     "not even a scratch of use"
+     "according to the finders"
     ]
    ],
    "etiket": "3D illustration, not the actual find"
@@ -676,7 +709,7 @@
    "soz": "This one is solid, with no holes. But it has writing. One name on every face.",
    "tur": "yazi",
    "ana": "12 FACES. 12 NAMES.",
-   "boy": 160
+   "boy": 124
   },
   {
    "soz": "They're the twelve signs of the zodiac.",

@@ -244,7 +244,7 @@ def grafik(s, q, sure, t):
             x = 1130 if yer == "sol" else 130
             y = 230 + n * 190
             d.text((x - 30 * (1 - kk), y), b, font=sigdir(d, b, 96, 720), fill=karistir((30, 33, 46), SARI, kk), anchor="ls") if kk else 0
-            d.text((x - 30 * (1 - kk), y + 54), a, font=sigdir(d, a, 40, 720), fill=karistir((30, 33, 46), BEYAZ, kk), anchor="ls") if kk else 0
+            d.text((x - 30 * (1 - kk), y + 62), a, font=sigdir(d, a, 40, 720), fill=karistir((30, 33, 46), BEYAZ, kk), anchor="ls") if kk else 0
     elif tur == "baslik":
         uc_boyut(f, t, W / 2, 500, 430, True)
         f = Image.blend(f, zemin(), .80); d = ImageDraw.Draw(f)
@@ -255,8 +255,8 @@ def grafik(s, q, sure, t):
         d.text((W / 2, 130), s["ust"], font=yazi(58), fill=SARI, anchor="mm")
         for n, (m, durum) in enumerate(s["madde"]):
             y = 250 + n * 118
-            yeni = n == s.get("yeni", -1)
-            kk = max(0, min(1, (q - .5) / .5)) if yeni else 1
+            yl = s.get("yeni", -1); yl = yl if isinstance(yl, list) else [yl]; yeni = n in yl
+            kk = max(0, min(1, (q - .5 - .5 * yl.index(n)) / .5)) if yeni else 1
             on = durum == "x"
             renk = karistir(BEYAZ, (118, 122, 136), kk) if on else BEYAZ
             fo = yazi(58); g = d.textlength(m, font=fo)
@@ -270,14 +270,14 @@ def grafik(s, q, sure, t):
                 d.ellipse((328, y - 22, 372, y + 22), outline=SARI, width=6)
     elif tur == "cubuk":
         d.text((W / 2, 120), s["ust"], font=sigdir(d, s["ust"], 56, 1700), fill=SARI, anchor="mm")
-        mx = max(v for _, v in s["veri"]); ara = min(118, 740 / len(s["veri"]))
-        for n, (m, v) in enumerate(s["veri"]):
+        mx = max(v[1] for v in s["veri"]); ara = min(118, 740 / len(s["veri"]))
+        for n, (m, v, *oz) in enumerate(s["veri"]):
             y = 225 + n * ara
             kk = max(0, min(1, (q - .2 - n * .16) / .8)); kk = 1 - (1 - kk) ** 3
             o = s.get("one") is None or n in s["one"]
             d.text((640, y), m, font=yazi(40), fill=BEYAZ if o else (130, 134, 148), anchor="rm")
             d.rectangle((670, y - 27, 670 + max(6, 920 * v / mx * kk), y + 27), fill=SARI if o else (84, 90, 110))
-            d.text((690 + 920 * v / mx * kk, y), s.get("onek", "") + (f"{v * kk:.0f}" if v == int(v) else f"{v * kk:.1f}") + s.get("birim", "%"),
+            d.text((690 + 920 * v / mx * kk, y), oz[0] if oz else (f"{v * kk:.0f}" if v == int(v) else f"{v * kk:.1f}") + "%",
                    font=yazi(40), fill=BEYAZ if o else (130, 134, 148), anchor="lm")
     elif tur == "yazi":
         if s.get("nesne", True):
@@ -381,12 +381,29 @@ def parca_ciz(a):
     return i, kucuk
 
 
+def kapak_yap(r, satir):
+    r = ImageOps.autocontrast(r.convert("RGB"), cutoff=.3)
+    o = 800 / r.height; r = r.resize((int(r.width * o), 800), Image.LANCZOS)
+    f = Image.new("RGB", (1280, 720), (0, 0, 0))
+    x = 1280 - r.width + int(r.width * .06)
+    m = Image.fromarray((np.clip(np.linspace(-.05, 3.2, r.width), 0, 1) * 255).astype(np.uint8)[None].repeat(800, 0))
+    f.paste(r, (x, -40), m); d = ImageDraw.Draw(f)
+    y = 190
+    for n, t in enumerate(satir):
+        fo = sigdir(d, t, 76 if n == 0 else 124, 660)
+        d.text((48, y), t, font=fo, fill=BEYAZ if n == 0 else SARI, stroke_width=10, stroke_fill=(0, 0, 0), anchor="lm"); y += 150
+    return f
+
+
 def main(slug):
     ic = json.loads((KOK / "uzun" / f"{slug}.json").read_text(encoding="utf-8"))
     (CIKTI / "p").mkdir(parents=True, exist_ok=True)
     SON = ic.get("son_ekran", 12)
     bellek, kul, gor, parca, t, bolum = {}, set(), [], [np.zeros(int(.15 * HZ), np.float32)], .15, []
     eksik = []
+    if ic.get("kapak"):
+        r, _, _ = gorsel_bul({"dosya": "File:" + ic["kapak"]["dosya"]}, set())
+        kapak_yap(r, ic["kapak"]["satir"]).save(CIKTI / "kapak.jpg", quality=92)
     for i, s in enumerate(ic["sahneler"]):
         g = {"s": s}
         if s.get("tur", "foto") == "foto":
