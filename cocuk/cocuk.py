@@ -99,8 +99,10 @@ def soru_kare(z, p, sh, son, anlar):
         w, h, y = 780 * s_, 230 * s_, 460 + j * 270
         d.rounded_rectangle((u.W / 2 - w / 2, y - h / 2, u.W / 2 + w / 2, y + h / 2), 60, fill=(255, 255, 255), outline=LACI, width=9)
         if q >= 1:
-            ik = simge(im).resize((170, 170), Image.LANCZOS); f.paste(ik, (195, y - 85), ik)
-            d.text((620, y), ad, font=u.yazi(96), fill=LACI, anchor="mm")
+            boy = 96  # simge boşsa yazı ortada
+            if im: ik = simge(im).resize((170, 170), Image.LANCZOS); f.paste(ik, (195, y - 85), ik)
+            while d.textlength(ad, font=u.yazi(boy)) > (530 if im else 690): boy -= 4
+            d.text((620 if im else 540, y), ad, font=u.yazi(boy), fill=LACI, anchor="mm")
     if p > son:
         q = (p - son) / (1 - son) * 3; n = 3 - min(2, int(q)); g = 1.35 - .35 * min(1, (q % 1) / .3)
         r = 125 * g
@@ -329,6 +331,11 @@ def okuma_hazirla(yol):
     return out
 
 
+def okuma_adi(slug, ic):
+    """Metin değişince ad da değişir, böylece eski ses kullanılmaz."""
+    return f"{slug}-{hashlib.sha1(' '.join(s['soz'] for s in ic['sahneler']).encode()).hexdigest()[:8]}.okuma.wav"
+
+
 PARCA = {}
 u.seslendir = lambda metin, *_: PARCA[metin]
 
@@ -336,5 +343,5 @@ if __name__ == "__main__":
     for y in sorted((KOK / "icerik").glob("*.json")):
         if sys.argv[1:] and y.stem not in sys.argv[1:]: continue
         ic = json.loads(y.read_text(encoding="utf-8"))
-        SAHNE[:] = ic["sahneler"]; SURE.clear(); ZAMAN.clear(); IKINCI.clear(); PARCA.update(okuma_hazirla(KOK / "ornek" / ic["okuma"])); SIRADAKI[0] = ic.get("siradaki", ""); _sayac[:] = [0, 0]
+        SAHNE[:] = ic["sahneler"]; SURE.clear(); ZAMAN.clear(); IKINCI.clear(); PARCA.update(okuma_hazirla(KOK / "cikti" / okuma_adi(y.stem, ic))); SIRADAKI[0] = ic.get("siradaki", ""); _sayac[:] = [0, 0]
         u.uret(y)

@@ -1,10 +1,10 @@
-kategori:Category:Octopus vulgaris
-kategori:Category:Octopus cyanea
-kategori:Category:Octopoda
-kategori:Category:Enteroctopus dofleini
-ilk:Octopus
-ilk:Common octopus
-ilk:Octopus vulgaris
-ilk:Giant Pacific octopus
-ilk:Octopus swimming
-ilk:Day octopus
+kategori:Category:Aptenodytes forsteri
+kategori:Category:Huddling emperor penguins
+kategori:Category:Aptenodytes forsteri (chicks)
+ilk:Emperor penguin
+ilk:Emperor Penguin
+ilk:Aptenodytes forsteri
+ilk:Penguin feather
+ilk:Penguin swimming
+kategori:Category:Swimming penguins
+kategori:Category:Penguin feathers
