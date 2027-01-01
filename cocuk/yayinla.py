@@ -18,6 +18,7 @@ def main():
     durum = json.loads(DURUM.read_text(encoding="utf-8")) if DURUM.exists() else {}
     duz = lambda a: json.dumps(a, ensure_ascii=False).lower().replace(" ", "").replace("ı", "i")
     hepsi = [a for a in z.istek("/accounts?platform=youtube")["data"] if a["platform"] == "youtube"]
+    for a in hepsi: print("Bağlı:", {k: a.get(k) for k in ("username", "displayName", "name", "status", "isActive", "profileUrl") if k in a})
     kanal = [a for a in hepsi if "meraklisorular" in duz(a) and "stillunknown" not in duz(a)]
     if len(kanal) != 1:  # yanlış kanala asla yükleme
         raise SystemExit(f"Meraklı Sorular kanalı bulunamadı ya da birden fazla. Bağlı YouTube kanalları: {[a.get('username') or a.get('displayName') for a in hepsi]}")
