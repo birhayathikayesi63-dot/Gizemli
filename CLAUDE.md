@@ -25,6 +25,7 @@ Sahibi Türkçe konuşur, telefondan bağlanır; ona kısa ve sade Türkçe yaz.
 
 ## Yayın saatleri (sahibinin isteği, 2 Ocak 2027)
 - Saatler sabittir: 15:00, 19:00, 23:00 UTC (New York 10:00, 14:00, 18:00 kış saati). Günlük işte değiştirme, boş saat bırakmamaya çalış.
+- Uzun video pazar 15:00 UTC'de çıkar. O pazarın 15:00 Short'u 13:00 UTC'ye alınır: `yayinla.py` içindeki `KAYDIR`.
 - Her pazartesi `durum.json` saatleri ile `rapor/trend.md` izlenmelerini karşılaştır: saat başına video sayısı ve ortanca izlenme. Yayını 48 saati doldurmamış videoları sayma. Sonucu "Öğrenilenler" bölümünde tek satır tut.
 - Saat başına en az 10 video olmadan sonuç çıkarma. Açık fark varsa yeni saati özet mesajında sahibine öner.
 

@@ -5,6 +5,7 @@ import datetime as dt, json, os, pathlib, subprocess, urllib.error, urllib.reque
 
 API = "https://api.zernio.com/v2"
 SAATLER = os.environ.get("SAATLER") or "15:00,19:00,23:00"  # UTC; Türkiye 18:00, 22:00, 02:00
+KAYDIR = {"2027-01-10T15:00:00Z": "2027-01-10T13:00:00Z"}  # uzun video günü: aynı saatte çıkacak Short öne alınır
 ANAHTAR = os.environ.get("ZERNIO_API_KEY", "").strip()
 DEPO = os.environ.get("GITHUB_REPOSITORY", "")
 DURUM = pathlib.Path("durum.json")
@@ -97,7 +98,10 @@ def main():
             h, m = map(int, s.strip().split(":"))
             z = (simdi + dt.timedelta(days=gun)).replace(hour=h, minute=m, second=0, microsecond=0)
             if dt.timedelta(minutes=10) < z - simdi <= dt.timedelta(hours=24):
-                slotlar.append(z.strftime("%Y-%m-%dT%H:%M:%SZ"))
+                y = z.strftime("%Y-%m-%dT%H:%M:%SZ")
+                y = KAYDIR.get(y, y)
+                if y > (simdi + dt.timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M:%SZ"):
+                    slotlar.append(y)
     for slot in [s for s in slotlar if s not in dolu]:
         if not hazir:
             print("::warning::Onaylı hazır video kalmadı.")
