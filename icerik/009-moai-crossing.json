@@ -1,0 +1,59 @@
+{
+ "baslik": "Hundreds of Giant Statues Crossed This Island. How? (Part 1)",
+ "aciklama": "Nearly a thousand moai were made on Easter Island, most of them at a single volcano. Hundreds ended up miles away. People have tried dragging them, rolling them and something much stranger. Part 2 puts the islanders' own answer to the test.",
+ "etiketler": [
+  "easter island",
+  "moai",
+  "rapa nui",
+  "ancient engineering",
+  "archaeology",
+  "shorts"
+ ],
+ "kaynaklar": [
+  "https://www.smithsonianmag.com/travel/the-statues-of-easter-island-11248888/",
+  "https://pbs.org/wgbh/nova/easter/move/past.html",
+  "https://www.newworldencyclopedia.org/entry/Moai",
+  "https://www.nationalgeographic.com/news/2012/6/120622-easter-island-statues-moved-hunt-lipo-science-rocked/"
+ ],
+ "ses": "am_fenrir",
+ "sahneler": [
+  {
+   "soz": "Statues heavier than an elephant crossed this island. There were no wheels, and no horses.",
+   "dosya": "File:Easter Island, Ahu Tongariki (6691207937).jpg",
+   "vurgu": "NO WHEELS",
+   "odak": 0.75
+  },
+  {
+   "soz": "Almost all of Easter Island's moai came from one volcano.",
+   "dosya": "File:Easter Island, Rano Raraku, moais (6686043521).jpg",
+   "vurgu": "95%"
+  },
+  {
+   "soz": "Nearly four hundred never left it.",
+   "dosya": "File:Easter Island, Rano Raraku, moais (6686213531).jpg"
+  },
+  {
+   "soz": "But others stand miles away, on platforms by the sea.",
+   "dosya": "File:Easter Island, Ahu Ko Te Riku (6750450381).jpg"
+  },
+  {
+   "soz": "In the nineteen fifties, explorers tied a ten ton statue to a sledge. It took a hundred and eighty people to pull it.",
+   "dosya": "File:Easter Island, Rano Raraku, moais (6686261735).jpg",
+   "vurgu": "180 PEOPLE"
+  },
+  {
+   "soz": "The islanders had their own story, passed down for generations.",
+   "dosya": "File:Moai, front pages, The Mystery of Easter Island, published 1919.jpg"
+  },
+  {
+   "soz": "The statues walked.",
+   "dosya": "File:Easter Island, Rano Raraku, moai (6686518409).jpg"
+  },
+  {
+   "soz": "So could ten tons of stone really take a step? That's part two.",
+   "dosya": "File:Easter Island, Ahu Tongariki (6696298947).jpg",
+   "odak": 0.3
+  }
+ ],
+ "kapanis": "Part 2: we put the legend to the test."
+}

@@ -1,0 +1,61 @@
+{
+ "baslik": "45 Strange Symbols Stamped in Clay. Nobody Can Read Them.",
+ "aciklama": "The Phaistos Disc was found in a Minoan palace on Crete in 1908. Around 240 signs spiral across its two sides, each one pressed into wet clay with a stamp. Many people have announced a translation. None has been accepted. What is your best guess?",
+ "etiketler": [
+  "phaistos disc",
+  "minoan",
+  "crete",
+  "undeciphered",
+  "archaeology",
+  "shorts"
+ ],
+ "kaynaklar": [
+  "https://en.wikipedia.org/wiki/Phaistos_Disc",
+  "https://www.nationalgeographic.com/history/article/phaistos-clay-disk-minoans-mystery",
+  "https://news.artnet.com/art-world/the-hunt-phaistos-disk-2564109"
+ ],
+ "ses": "bm_george",
+ "sahneler": [
+  {
+   "soz": "This message is over three thousand years old. No one can read it.",
+   "dosya": "File:Diskos von Phaistos (Seite A) 05.jpg",
+   "vurgu": "UNREADABLE"
+  },
+  {
+   "soz": "It's a clay disc, about the size of your hand.",
+   "dosya": "File:Diskos von Phaistos 07.jpg"
+  },
+  {
+   "soz": "Around two hundred and forty signs wind in from the edge.",
+   "dosya": "File:Diskos von Phaistos (Seite B) 04.jpg",
+   "vurgu": "ABOUT 240"
+  },
+  {
+   "soz": "Look closer. Heads, fish, birds, flowers.",
+   "dosya": "File:PhaistosDiskPernier.jpg",
+   "mod": "kart"
+  },
+  {
+   "soz": "Each one was pressed in with its own stamp, like printing.",
+   "dosya": "File:Diskos von Phaistos (Seite A) 11.jpg"
+  },
+  {
+   "soz": "It came from a ruined palace on Crete, in nineteen oh eight.",
+   "dosya": "File:Phaistos 12.jpg",
+   "vurgu": "CRETE, 1908"
+  },
+  {
+   "soz": "Since then it's been called a hymn, a calendar, even a board game.",
+   "dosya": "File:Diskos von Phaistos 05.jpg"
+  },
+  {
+   "soz": "Some called it a fake. Most archaeologists think it's genuine.",
+   "dosya": "File:Diskos von Phaistos (Seite B) 01.jpg"
+  },
+  {
+   "soz": "The real problem? It's too short to crack.",
+   "dosya": "File:Diskos von Phaistos 04a.jpg"
+  }
+ ],
+ "kapanis": "One more disc would change everything."
+}
