@@ -23,7 +23,8 @@
   },
   {
    "soz": "It's a clay disc, about the size of your hand.",
-   "dosya": "File:Diskos von Phaistos 07.jpg"
+   "dosya": "File:Diskos von Phaistos (Seite A) 01.jpg",
+   "mod": "genis"
   },
   {
    "soz": "Around two hundred and forty signs wind in from the edge.",
@@ -33,7 +34,8 @@
   {
    "soz": "Look closer. Heads, fish, birds, flowers.",
    "dosya": "File:PhaistosDiskPernier.jpg",
-   "mod": "kart"
+   "mod": "genis",
+   "odak": 0.05
   },
   {
    "soz": "Each one was pressed in with its own stamp, like printing.",
@@ -50,12 +52,12 @@
   },
   {
    "soz": "Some called it a fake. Most archaeologists think it's genuine.",
-   "dosya": "File:Diskos von Phaistos (Seite B) 01.jpg"
+   "dosya": "File:Diskos von Phaistos 07.jpg"
   },
   {
    "soz": "The real problem? It's too short to crack.",
    "dosya": "File:Diskos von Phaistos 04a.jpg"
   }
  ],
- "kapanis": "One more disc would change everything."
+ "kapanis": "One more disc could crack it."
 }
