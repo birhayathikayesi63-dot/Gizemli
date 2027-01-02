@@ -1,0 +1,106 @@
+{
+ "baslik": "Kediler Neden Mırıldanır?",
+ "aciklama": "Kedinin içinde minik bir motor mu var? Mırıltının nereden geldiğini ve kedinin ne anlatmak istediğini keşfet!",
+ "etiketler": [
+  "kedi",
+  "çocuklar için bilim",
+  "hayvanlar",
+  "meraklı sorular"
+ ],
+ "kaynaklar": [
+  "https://www.loc.gov/everyday-mysteries/zoology/item/why-and-how-do-cats-purr/",
+  "https://www.livescience.com/animals/cats/why-do-cats-purr",
+  "https://www.livescience.com/animals/cats/are-cats-the-only-animals-that-purr",
+  "https://www.discoverwildlife.com/mammals/why-cats-purr"
+ ],
+ "siradaki": "Gökyüzü neden mavi?",
+ "sahneler": [
+  {
+   "soz": "Bu kedinin içinde, minik bir motor mu çalışıyor?",
+   "dosya": "File:Sleeping cat.jpg",
+   "mod": "tam",
+   "bosluk": 0.06,
+   "odak": 0.66
+  },
+  {
+   "soz": "Bil bakalım, mırıltı nereden gelir? Burnundan mı, boğazından mı, yoksa karnından mı?",
+   "dosya": "File:Cat portrait (Unsplash).jpg",
+   "mod": "soru",
+   "bosluk": 1.1,
+   "ust": "NEREDEN GELİR?",
+   "secenek": [
+    [
+     "BURNUNDAN",
+     ""
+    ],
+    [
+     "BOĞAZINDAN",
+     ""
+    ],
+    [
+     "KARNINDAN",
+     ""
+    ]
+   ]
+  },
+  {
+   "soz": "Evet, boğazından!",
+   "dosya": "File:A Kitten Relaxing While Being Petted.jpg",
+   "mod": "tam",
+   "bosluk": 0.06,
+   "parla": [
+    "BOĞAZINDAN!",
+    "boğaz",
+    230
+   ]
+  },
+  {
+   "soz": "Kedi nefes aldıkça, boğazındaki ses telleri titreşir.",
+   "dosya": "File:Cat portrait (45827541185).jpg",
+   "mod": "kart",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Üstelik nefes verirken de, mırıltı devam eder!",
+   "dosya": "File:Felis catus nose 593869418.jpg",
+   "mod": "tam",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Peki neden? Kediler çoğu zaman, keyifli olunca mırıldanır.",
+   "dosya": "File:Paul 2017 (Unsplash).jpg",
+   "mod": "kart",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Ama bazen acıkınca, bazen de sakinleşmek için mırıldanırlar.",
+   "dosya": "File:Felis catus Kiki Constanza blepping.jpg",
+   "mod": "kart",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Yavrular bile, daha birkaç günlükken mırıldanmaya başlar.",
+   "dosya": "File:Mother cat caressing her kittens (33872151474).jpg",
+   "mod": "kart",
+   "bosluk": 0.06
+  },
+  {
+   "soz": "Bir sürpriz daha! Kocaman çita kükreyemez, ama o da mırıldanır.",
+   "dosya": "File:Cheetah (Acinonyx jubatus)3.jpg",
+   "mod": "kart",
+   "bosluk": 0.06,
+   "parla": [
+    "ÇİTA",
+    "çita",
+    230
+   ]
+  },
+  {
+   "soz": "Şimdi bir kedi mırıldanırsa, sence sana ne anlatıyor?",
+   "dosya": "File:Cat unsplash (2016 photo; cropped 2022).jpg",
+   "mod": "tam",
+   "bosluk": 0.06,
+   "odak": 0.45
+  }
+ ]
+}
