@@ -5,3 +5,6 @@
 005-sailing-stones ac1ba03c55
 006-saturn-hexagon e785c90319
 007-pyramid-void 3e6cd36496
+008-phaistos-disc 6ae9c5c2c1
+009-moai-crossing 8c33054e9c
+010-moai-walked 4d0f081c3c

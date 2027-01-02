@@ -45,8 +45,11 @@ Fotoğraf sözle uyuşuyor mu, yanlış nesne/kişi/yer yok mu; yazılar okunuyo
 Commons araması GitHub'dan sık sık "meşgul" döner. Belirli bir konu için `galeri.txt` dosyasına kategori veya dosya adı başlangıcı yazıp gönder; `fotograf/galeri-N.jpg` içinden bakıp `galeri.json` listesindeki tam adı sahnenin `dosya` alanına yaz. En güvenilir yol budur.
 
 ## Öğrenilenler
-Son güncelleme: 1 Ocak 2027. Yalnızca 2 video yayında; bunlar ilk izlenim, kesin sonuç değil.
-- "Romans Made Over 100 of These. Nobody Knows Why." ilk gecesinde 1.093 izlenme, 6 beğeni aldı; şu an en iyisi.
-- "This 2,000-Year-Old Machine Predicted Eclipses" 95 izlenme, 3 beğenide kaldı.
-- Olası ders: elle tutulur tek nesne + rakam + "kimse bilmiyor" başlığı, cevabı başlıkta veren başlıktan iyi açıyor.
-- Sıradaki deneme: çözülmüş gizem (005), uzay (006), gizli oda (007). Sonuçları karşılaştır.
+Son güncelleme: 2 Ocak 2027. 5 video yayında, hepsi 48 saatten yeni; ilk izlenim, kesin sonuç değil.
+- En iyi: "Romans Made Over 100 of These. Nobody Knows Why." 1.270 izlenme, 6 beğeni.
+- Orta: "The Book No One Has Ever Read" 569 izlenme, 7 beğeni (en çok beğeni); "It Flattened 80 Million Trees and Left No Crater" 509 izlenme, 2 beğeni.
+- Zayıf: "This 2,000-Year-Old Machine Predicted Eclipses" 110 izlenme; "Rocks Move Across This Desert. We Finally Know How." 100 izlenme (daha 8 saatlikti, yeniden bak).
+- Olası ders: cevabı açık kalan başlık ("nobody knows", "no one has ever read"), cevabı ya da çözüldüğünü söyleyen başlıktan iyi açıyor; elle tutulur tek nesne + rakam güçlü.
+- Sıradaki deneme: 008 aynı kalıp, tek nesne; 009-010 iki bölümlü seri (2. bölüm 1. bölümden izleyici alıyor mu?); 006 uzay, 007 gizli oda.
+- Saat analizi: saat başına 10 video yok, henüz sonuç yok.
+- Üretim notu: `kapanis` en çok 30 karakter civarı olsun, 37 karakter ekrandan taştı.
