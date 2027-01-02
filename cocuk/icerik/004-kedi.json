@@ -16,14 +16,14 @@
  "siradaki": "Gökyüzü neden mavi?",
  "sahneler": [
   {
-   "soz": "Bu kedinin içinde, minik bir motor mu çalışıyor?",
+   "soz": "Bu kedinin içinde, minik bir motor mu var?",
    "dosya": "File:Sleeping cat.jpg",
    "mod": "tam",
    "bosluk": 0.06,
-   "odak": 0.66
+   "odak": 0.58
   },
   {
-   "soz": "Bil bakalım, mırıltı nereden gelir? Burnundan mı, boğazından mı, yoksa karnından mı?",
+   "soz": "Mırıltı nereden gelir? Burnundan mı, boğazından mı, yoksa karnından mı?",
    "dosya": "File:Cat portrait (Unsplash).jpg",
    "mod": "soru",
    "bosluk": 1.1,
@@ -61,8 +61,8 @@
    "bosluk": 0.06
   },
   {
-   "soz": "Üstelik nefes verirken de, mırıltı devam eder!",
-   "dosya": "File:Felis catus nose 593869418.jpg",
+   "soz": "Nefes verirken de, mırıltı devam eder!",
+   "dosya": "File:Tigger the shorthair 1.jpg",
    "mod": "tam",
    "bosluk": 0.06
   },
@@ -73,19 +73,19 @@
    "bosluk": 0.06
   },
   {
-   "soz": "Ama bazen acıkınca, bazen de sakinleşmek için mırıldanırlar.",
+   "soz": "Ama bazen, acıkınca da mırıldanırlar.",
    "dosya": "File:Felis catus Kiki Constanza blepping.jpg",
    "mod": "kart",
    "bosluk": 0.06
   },
   {
-   "soz": "Yavrular bile, daha birkaç günlükken mırıldanmaya başlar.",
+   "soz": "Yavrular, daha birkaç günlükken mırıldanmaya başlar.",
    "dosya": "File:Mother cat caressing her kittens (33872151474).jpg",
    "mod": "kart",
    "bosluk": 0.06
   },
   {
-   "soz": "Bir sürpriz daha! Kocaman çita kükreyemez, ama o da mırıldanır.",
+   "soz": "Sürpriz! Kocaman çita kükreyemez, ama mırıldanır.",
    "dosya": "File:Cheetah (Acinonyx jubatus)3.jpg",
    "mod": "kart",
    "bosluk": 0.06,
