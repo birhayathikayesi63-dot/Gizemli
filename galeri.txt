@@ -1,33 +1,25 @@
-ilk:Racetrack-Playa
-ilk:Moving rock
-ilk:Sailing Stones
-ilk:Sailing stones
-ilk:Sliding rock
-ilk:Sliding stone
-ilk:Runningrock
-ilk:Racetrackplaya
-ilk:Racetrack playa
-ilk:Racetrack Playa in Death Valley
-kategori:Category:Moving rocks
-kategori:Category:Sailing stones of Racetrack Playa
-kategori:Category:Racetrack Playa moving rocks
-ilk:Death Valley moving
-ilk:The Racetrack
-ilk:Voyager spacecraft
-ilk:Voyager Saturn
-ilk:Saturn (planet)
-ilk:Cassini spacecraft
-ilk:Saturn south pol
-kategori:Category:Interior of the Pyramid of Khufu
-kategori:Category:Grand Gallery (Pyramid of Khufu)
-kategori:Category:Entrance of the Great Pyramid of Giza
-kategori:Category:Interior of the Great Pyramid
-kategori:Category:Grand Gallery of Khufu's Pyramid
-ilk:Great Pyramid
-ilk:Pyramid of Khufu
-ilk:Pyramid of Cheops
-ilk:Inside the Great Pyramid
-ilk:Khufu
-ilk:Cheops
-ilk:King's Chamber
-ilk:Brooklyn Museum Great Pyramid
+kategori:Category:Phaistos Disc
+ilk:Phaistos
+ilk:Disc of Phaistos
+ilk:Phaistos disc
+ilk:Diskos
+ilk:Heraklion Archaeological Museum
+kategori:Category:Ruins of Phaistos
+kategori:Category:Linear A
+ilk:Moai
+ilk:Rano Raraku
+ilk:Ahu Tongariki
+ilk:Easter Island
+ilk:Ahu Akivi
+ilk:Rapa Nui
+kategori:Category:Rano Raraku
+kategori:Category:Unfinished moai
+kategori:Category:Moai on the road
+ilk:Moai Rano
+kategori:Category:Ahu Tongariki
+ilk:Plain of Jars
+kategori:Category:Plain of Jars
+ilk:Blood Falls
+ilk:Wow signal
+ilk:Lycurgus
+ilk:Hoa Hakananai
